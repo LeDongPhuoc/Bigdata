@@ -1,0 +1,387 @@
+.career-workspace {
+  min-width: 0;
+}
+.career-shortcuts .overview-card strong {
+  font-size: 17px;
+}
+.sidebar {
+  overflow-y: auto;
+}
+.career-workspace .panel {
+  margin-bottom: 22px;
+}
+.career-workspace label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  min-width: 0;
+}
+.career-workspace input,
+.career-workspace select,
+.career-workspace textarea {
+  width: 100%;
+  min-width: 0;
+}
+.career-workspace textarea {
+  min-height: 95px;
+}
+.discovery-search {
+  display: grid;
+  grid-template-columns: 2fr 1.1fr 1.1fr auto;
+  align-items: end;
+  gap: 16px;
+}
+.search-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border, #cad8d0);
+  border-radius: 8px;
+  padding-left: 12px;
+}
+.search-input input {
+  border: 0;
+}
+.workspace-actions,
+.workspace-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.workspace-actions {
+  margin: 18px 0;
+}
+.workspace-links a {
+  font-size: 14px;
+  color: var(--primary, #0c5c50);
+}
+.opportunity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.opportunity-card {
+  display: flex;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--border, #dce4dc);
+  border-radius: 14px;
+  padding: 24px;
+  min-width: 0;
+  transition:
+    box-shadow 0.15s,
+    border-color 0.15s;
+}
+.opportunity-card:hover {
+  border-color: #78a48b;
+  box-shadow: 0 5px 18px #123d2310;
+}
+.opportunity-brand {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #edf3e9;
+  color: #0c5c50;
+}
+.opportunity-body {
+  min-width: 0;
+  flex: 1;
+}
+.opportunity-card h3 {
+  margin: 8px 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.opportunity-card p {
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+.opportunity-card .muted {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: 13px;
+}
+.opportunity-card .text-link {
+  margin-top: 12px;
+  display: inline-flex;
+}
+.reference-badge {
+  display: inline-flex;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: #f0f3e7;
+  color: #627044;
+  padding: 4px 9px;
+  border-radius: 5px;
+}
+.salary-label {
+  font-weight: 600;
+  color: #176c55;
+}
+.source-footnote {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #6b7c72;
+  margin: 24px 0;
+}
+.source-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.9;
+}
+.opportunity-heading h1 {
+  margin-top: 16px;
+}
+.opportunity-heading > p {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.opportunity-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.skill-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.skill-chip {
+  display: inline-block;
+  border-radius: 6px;
+  background: #edf4ef;
+  padding: 5px 10px;
+  color: #235d4d;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.match-context p {
+  overflow-wrap: anywhere;
+}
+.match-context h2 {
+  font-size: 20px;
+}
+.saved-preparation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.saved-item h2 {
+  font-size: 20px;
+}
+.resume-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: start;
+}
+.resume-editor > label {
+  margin-bottom: 16px;
+}
+.resume-paper {
+  background: white;
+  padding: 44px;
+  border: 1px solid #dce4dc;
+  min-height: 800px;
+  color: #183b36;
+  overflow-wrap: anywhere;
+}
+.resume-paper header {
+  border-bottom: 3px solid #0d5a4e;
+  padding-bottom: 22px;
+}
+.resume-paper h1 {
+  font-size: 30px;
+}
+.resume-paper h2 {
+  font-size: 19px;
+  font-weight: 500;
+}
+.resume-paper h3 {
+  border-bottom: 1px solid #dce4dc;
+  padding-bottom: 8px;
+  margin-top: 30px;
+  font-size: 17px;
+}
+.resume-paper p {
+  white-space: pre-wrap;
+  line-height: 1.8;
+}
+.resume-paper section > div {
+  margin: 22px 0;
+}
+.resume-sections {
+  border: 0;
+  padding: 18px 0;
+}
+.resume-sections legend {
+  font-weight: 700;
+}
+.resume-section-editor {
+  border: 1px solid #dce4dc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.resume-section-editor label {
+  margin-bottom: 12px;
+}
+.market-bars {
+  display: grid;
+  gap: 18px;
+}
+.market-bars > div > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+.market-bar {
+  height: 9px;
+  background: #eff3ed;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.market-bar span {
+  display: block;
+  height: 100%;
+  background: #328568;
+  border-radius: 6px;
+}
+.skill-pair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+.skill-pair-grid > div {
+  border: 1px solid #e3e9e1;
+  border-radius: 10px;
+  padding: 16px;
+}
+.skill-pair-grid span {
+  display: block;
+  margin-top: 8px;
+  color: #728274;
+  font-size: 12px;
+}
+.processing-flow {
+  background: #edf4ef;
+  padding: 24px;
+  line-height: 2;
+  border-radius: 10px;
+}
+.processing-receipt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.processing-receipt dt {
+  font-size: 12px;
+  color: #6c7c71;
+}
+.processing-receipt dd {
+  margin: 5px 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1200px) {
+  .discovery-search {
+    grid-template-columns: 1fr 1fr;
+  }
+  .opportunity-grid {
+    grid-template-columns: 1fr;
+  }
+  .resume-layout {
+    grid-template-columns: 1fr;
+  }
+  .skill-pair-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .discovery-search,
+  .saved-preparation,
+  .opportunity-detail-grid,
+  .processing-receipt {
+    grid-template-columns: 1fr;
+  }
+  .opportunity-card {
+    padding: 18px;
+    gap: 10px;
+  }
+  .opportunity-brand {
+    flex-basis: 36px;
+    height: 36px;
+  }
+  .resume-paper {
+    padding: 24px;
+    min-height: 600px;
+  }
+  .skill-pair-grid {
+    grid-template-columns: 1fr;
+  }
+  .workspace-actions .button {
+    flex-wrap: wrap;
+  }
+  .career-workspace .section-heading {
+    align-items: flex-start;
+  }
+  .opportunity-card h3 {
+    font-size: 17px;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+  body {
+    background: white !important;
+  }
+  .sidebar,
+  .topbar,
+  .site-footer,
+  .page-footer,
+  .page-heading,
+  .skip-link,
+  .no-print,
+  .career-workspace > .workspace-actions {
+    display: none !important;
+  }
+  .app-shell,
+  .main-shell,
+  .workspace,
+  .main-content,
+  main,
+  .resume-layout {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .resume-paper {
+    border: 0;
+    min-height: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  .resume-paper section {
+    break-inside: avoid;
+  }
+  .career-workspace > p {
+    display: none !important;
+  }
+}

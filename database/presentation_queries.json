@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_quy_mo",
+    "aql": "RETURN {jobs:LENGTH(tn_jobs),skills:LENGTH(tn_skills),industries:LENGTH(tn_industries),locations:LENGTH(tn_locations)}",
+    "bind": {},
+    "expected": {"jobs": 576595, "skills": 63, "industries": 39, "locations": 64}
+  },
+  {
+    "name": "02_document",
+    "aql": "FOR j IN tn_jobs SORT j._key LIMIT 3 RETURN {_id:j._id,title:j.job_title,company:j.company_name,year:j.year,skills:j.skill_ids,location:j.normalized_v2.locations.display}",
+    "bind": {}
+  },
+  {
+    "name": "03_nganh_nam",
+    "aql": "LET by_year=(FOR j IN tn_jobs OPTIONS {indexHint:'idx_tinix_year_keys',forceIndexHint:true} FILTER j.year==@year RETURN CONCAT('tn_jobs/',j._key)) LET by_industry=(FOR e IN tn_job_industries FILTER e._to==@industry RETURN e._from) RETURN {total:LENGTH(INTERSECTION(by_year,by_industry))}",
+    "bind": {"year": 2025, "industry": "tn_industries/accounting"},
+    "expected": {"total": 13273},
+    "expected_plan_node": "IndexNode"
+  },
+  {
+    "name": "04_tim_kiem",
+    "aql": "FOR j IN tn_job_search SEARCH ANALYZER(PHRASE(j.job_title,@keyword) OR PHRASE(j.company_name,@keyword),'job_terms_v1') SORT j._key LIMIT 5 RETURN {title:j.job_title,company:j.company_name}",
+    "bind": {"keyword": "ke toan"},
+    "expected_plan_node": "EnumerateViewNode"
+  },
+  {
+    "name": "05_do_thi_mot_buoc",
+    "aql": "FOR v,e,p IN 1..1 OUTBOUND @root GRAPH 'tinix_network' OPTIONS {order:'bfs',uniqueVertices:'global'} LIMIT 10 RETURN {vertices:(FOR n IN p.vertices RETURN KEEP(n,'_id','_key','label','job_title')),edges:p.edges}",
+    "bind": {"root": "tn_jobs/j14803"},
+    "expected_plan_node": "TraversalNode"
+  },
+  {
+    "name": "06_viec_chung_ky_nang",
+    "aql": "FOR s IN 1..1 OUTBOUND @root tn_job_skills FOR j IN 1..1 INBOUND s tn_job_skills FILTER j._id!=@root LIMIT 10 RETURN {skill:s.label,job:j.job_title,company:j.company_name}",
+    "bind": {"root": "tn_jobs/j14803"},
+    "expected_plan_node": "TraversalNode"
+  }
+]
