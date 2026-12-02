@@ -1,0 +1,728 @@
+{
+  "denominator": 576595,
+  "cohort": "exact-deduplicated historical content, not verified open vacancies",
+  "engine": "Apache Spark",
+  "years": [
+    {
+      "value": 2025,
+      "count": 151280
+    },
+    {
+      "value": 2024,
+      "count": 148283
+    },
+    {
+      "value": 2023,
+      "count": 123505
+    },
+    {
+      "value": 2022,
+      "count": 107016
+    },
+    {
+      "value": 2026,
+      "count": 46511
+    }
+  ],
+  "locations": [
+    {
+      "value": "Hồ Chí Minh",
+      "count": 254971
+    },
+    {
+      "value": "Hà Nội",
+      "count": 150783
+    },
+    {
+      "value": "Bình Dương",
+      "count": 28539
+    },
+    {
+      "value": "Đồng Nai",
+      "count": 12105
+    },
+    {
+      "value": "Đà Nẵng",
+      "count": 10130
+    },
+    {
+      "value": "Long An",
+      "count": 9031
+    },
+    {
+      "value": "Bắc Ninh",
+      "count": 5652
+    },
+    {
+      "value": "Hưng Yên",
+      "count": 5551
+    },
+    {
+      "value": "Hải Phòng",
+      "count": 5242
+    },
+    {
+      "value": "Bình Phước",
+      "count": 3806
+    },
+    {
+      "value": "Cần Thơ",
+      "count": 3694
+    },
+    {
+      "value": "Tây Ninh",
+      "count": 3359
+    },
+    {
+      "value": "Thanh Hóa",
+      "count": 3332
+    },
+    {
+      "value": "Bà Rịa Vũng Tàu",
+      "count": 2535
+    },
+    {
+      "value": "Hải Dương",
+      "count": 1980
+    },
+    {
+      "value": "Khánh Hòa",
+      "count": 1927
+    },
+    {
+      "value": "Nghệ An",
+      "count": 1841
+    },
+    {
+      "value": "Bắc Giang",
+      "count": 1792
+    },
+    {
+      "value": "Thái Bình",
+      "count": 1603
+    },
+    {
+      "value": "Vĩnh Phúc",
+      "count": 1427
+    },
+    {
+      "value": "Lâm Đồng",
+      "count": 1398
+    },
+    {
+      "value": "Đắk Lắk",
+      "count": 1319
+    },
+    {
+      "value": "Hà Nam",
+      "count": 1271
+    },
+    {
+      "value": "Huế",
+      "count": 1252
+    },
+    {
+      "value": "Hòa Bình",
+      "count": 1147
+    },
+    {
+      "value": "Phú Thọ",
+      "count": 1144
+    },
+    {
+      "value": "Quảng Nam",
+      "count": 1123
+    },
+    {
+      "value": "Bến Tre",
+      "count": 1109
+    },
+    {
+      "value": "Ninh Bình",
+      "count": 1023
+    },
+    {
+      "value": "Quảng Ninh",
+      "count": 987
+    },
+    {
+      "value": "Bình Định",
+      "count": 983
+    },
+    {
+      "value": "Tiền Giang",
+      "count": 977
+    },
+    {
+      "value": "Gia Lai",
+      "count": 970
+    },
+    {
+      "value": "Kiên Giang",
+      "count": 920
+    },
+    {
+      "value": "Nam Định",
+      "count": 810
+    },
+    {
+      "value": "Thái Nguyên",
+      "count": 808
+    },
+    {
+      "value": "Vĩnh Long",
+      "count": 776
+    },
+    {
+      "value": "Bình Thuận",
+      "count": 748
+    },
+    {
+      "value": "An Giang",
+      "count": 741
+    },
+    {
+      "value": "Đồng Tháp",
+      "count": 725
+    },
+    {
+      "value": "Quảng Ngãi",
+      "count": 641
+    },
+    {
+      "value": "Hậu Giang",
+      "count": 478
+    },
+    {
+      "value": "Hà Tĩnh",
+      "count": 382
+    },
+    {
+      "value": "Trà Vinh",
+      "count": 332
+    },
+    {
+      "value": "Cà Mau",
+      "count": 316
+    },
+    {
+      "value": "Phú Yên",
+      "count": 308
+    },
+    {
+      "value": "Sóc Trăng",
+      "count": 269
+    },
+    {
+      "value": "Quảng Trị",
+      "count": 242
+    },
+    {
+      "value": "Bạc Liêu",
+      "count": 239
+    },
+    {
+      "value": "Ninh Thuận",
+      "count": 221
+    },
+    {
+      "value": "Lào Cai",
+      "count": 219
+    },
+    {
+      "value": "Kon Tum",
+      "count": 212
+    },
+    {
+      "value": "Lạng Sơn",
+      "count": 212
+    },
+    {
+      "value": "Tuyên Quang",
+      "count": 201
+    },
+    {
+      "value": "Yên Bái",
+      "count": 173
+    },
+    {
+      "value": "Quảng Bình",
+      "count": 160
+    },
+    {
+      "value": "Sơn La",
+      "count": 160
+    },
+    {
+      "value": "Thừa Thiên Huế",
+      "count": 148
+    },
+    {
+      "value": "Đắk Nông",
+      "count": 142
+    },
+    {
+      "value": "Điện Biên",
+      "count": 95
+    },
+    {
+      "value": "Lai Châu",
+      "count": 93
+    },
+    {
+      "value": "Cao Bằng",
+      "count": 88
+    },
+    {
+      "value": "Hà Giang",
+      "count": 83
+    },
+    {
+      "value": "Bắc Kạn",
+      "count": 66
+    }
+  ],
+  "industries": [
+    {
+      "value": "customer_service",
+      "count": 71697
+    },
+    {
+      "value": "sales",
+      "count": 64541
+    },
+    {
+      "value": "accounting",
+      "count": 50661
+    },
+    {
+      "value": "education",
+      "count": 33623
+    },
+    {
+      "value": "construction",
+      "count": 29557
+    },
+    {
+      "value": "maintenance",
+      "count": 29017
+    },
+    {
+      "value": "general_labor",
+      "count": 28048
+    },
+    {
+      "value": "hospitality",
+      "count": 24590
+    },
+    {
+      "value": "engineering",
+      "count": 24291
+    },
+    {
+      "value": "manufacturing",
+      "count": 24234
+    },
+    {
+      "value": "mechanical",
+      "count": 23872
+    },
+    {
+      "value": "administration",
+      "count": 23651
+    },
+    {
+      "value": "other",
+      "count": 22506
+    },
+    {
+      "value": "finance",
+      "count": 21226
+    },
+    {
+      "value": "marketing",
+      "count": 19223
+    },
+    {
+      "value": "retail",
+      "count": 18519
+    },
+    {
+      "value": "translation",
+      "count": 17908
+    },
+    {
+      "value": "logistics",
+      "count": 16583
+    },
+    {
+      "value": "healthcare",
+      "count": 16065
+    },
+    {
+      "value": "electrical",
+      "count": 15535
+    },
+    {
+      "value": "pharmaceutical",
+      "count": 14799
+    },
+    {
+      "value": "hr",
+      "count": 14045
+    },
+    {
+      "value": "real_estate",
+      "count": 11285
+    },
+    {
+      "value": "food",
+      "count": 10939
+    },
+    {
+      "value": "software",
+      "count": 10273
+    },
+    {
+      "value": "banking",
+      "count": 10007
+    },
+    {
+      "value": "transport",
+      "count": 9854
+    },
+    {
+      "value": "architecture",
+      "count": 6432
+    },
+    {
+      "value": "textile",
+      "count": 6105
+    },
+    {
+      "value": "design",
+      "count": 5482
+    },
+    {
+      "value": "legal",
+      "count": 5424
+    },
+    {
+      "value": "quality",
+      "count": 4617
+    },
+    {
+      "value": "project_management",
+      "count": 3681
+    },
+    {
+      "value": "consulting",
+      "count": 988
+    },
+    {
+      "value": "it_infrastructure",
+      "count": 743
+    },
+    {
+      "value": "agriculture",
+      "count": 460
+    },
+    {
+      "value": "insurance",
+      "count": 381
+    },
+    {
+      "value": "security",
+      "count": 260
+    },
+    {
+      "value": "beauty",
+      "count": 38
+    }
+  ],
+  "skills": [
+    {
+      "value": "communication",
+      "count": 234340
+    },
+    {
+      "value": "english",
+      "count": 93874
+    },
+    {
+      "value": "office",
+      "count": 81326
+    },
+    {
+      "value": "excel",
+      "count": 75430
+    },
+    {
+      "value": "planning",
+      "count": 64492
+    },
+    {
+      "value": "negotiation",
+      "count": 62993
+    },
+    {
+      "value": "teamwork",
+      "count": 60576
+    },
+    {
+      "value": "leadership",
+      "count": 36579
+    },
+    {
+      "value": "problem_solving",
+      "count": 35019
+    },
+    {
+      "value": "autocad",
+      "count": 27100
+    },
+    {
+      "value": "accounting_software",
+      "count": 25557
+    },
+    {
+      "value": "chinese",
+      "count": 21880
+    },
+    {
+      "value": "presentation",
+      "count": 17004
+    },
+    {
+      "value": "misa",
+      "count": 16295
+    },
+    {
+      "value": "photoshop",
+      "count": 16057
+    },
+    {
+      "value": "time_management",
+      "count": 15334
+    },
+    {
+      "value": "powerpoint",
+      "count": 13204
+    },
+    {
+      "value": "seo",
+      "count": 9819
+    },
+    {
+      "value": "japanese",
+      "count": 5786
+    },
+    {
+      "value": "erp",
+      "count": 5267
+    },
+    {
+      "value": "cnc",
+      "count": 4985
+    },
+    {
+      "value": "google_ads",
+      "count": 4609
+    },
+    {
+      "value": "crm",
+      "count": 4352
+    },
+    {
+      "value": "revit",
+      "count": 4148
+    },
+    {
+      "value": "facebook_ads",
+      "count": 4022
+    },
+    {
+      "value": "korean",
+      "count": 4011
+    },
+    {
+      "value": "sql",
+      "count": 3664
+    },
+    {
+      "value": "sap",
+      "count": 3610
+    },
+    {
+      "value": "content_writing",
+      "count": 2974
+    },
+    {
+      "value": "word",
+      "count": 2920
+    },
+    {
+      "value": "html",
+      "count": 2495
+    },
+    {
+      "value": "css",
+      "count": 2372
+    },
+    {
+      "value": "python",
+      "count": 2207
+    },
+    {
+      "value": "javascript",
+      "count": 2152
+    },
+    {
+      "value": "solidworks",
+      "count": 1831
+    },
+    {
+      "value": "git",
+      "count": 1793
+    },
+    {
+      "value": "iso9001",
+      "count": 1724
+    },
+    {
+      "value": "mysql",
+      "count": 1703
+    },
+    {
+      "value": "java",
+      "count": 1624
+    },
+    {
+      "value": "haccp",
+      "count": 1588
+    },
+    {
+      "value": "gmp",
+      "count": 1571
+    },
+    {
+      "value": "react",
+      "count": 1552
+    },
+    {
+      "value": "linux",
+      "count": 1380
+    },
+    {
+      "value": "illustrator",
+      "count": 1297
+    },
+    {
+      "value": "docker",
+      "count": 1180
+    },
+    {
+      "value": "aws",
+      "count": 1154
+    },
+    {
+      "value": "power_bi",
+      "count": 1142
+    },
+    {
+      "value": "csharp",
+      "count": 1126
+    },
+    {
+      "value": "postgresql",
+      "count": 1086
+    },
+    {
+      "value": "dotnet",
+      "count": 1083
+    },
+    {
+      "value": "figma",
+      "count": 1019
+    },
+    {
+      "value": "nodejs",
+      "count": 905
+    },
+    {
+      "value": "mongodb",
+      "count": 854
+    },
+    {
+      "value": "azure",
+      "count": 768
+    },
+    {
+      "value": "kubernetes",
+      "count": 716
+    },
+    {
+      "value": "cpp",
+      "count": 630
+    },
+    {
+      "value": "vas",
+      "count": 575
+    },
+    {
+      "value": "typescript",
+      "count": 572
+    },
+    {
+      "value": "tableau",
+      "count": 349
+    },
+    {
+      "value": "ifrs",
+      "count": 190
+    },
+    {
+      "value": "salesforce",
+      "count": 169
+    },
+    {
+      "value": "spark",
+      "count": 38
+    },
+    {
+      "value": "arango",
+      "count": 1
+    }
+  ],
+  "salary_cohorts": [
+    {
+      "currency": "VND",
+      "pay_period": "day",
+      "gross_net": null,
+      "records": 6,
+      "mean_advertised_interval_midpoint": "3583333.3333333333"
+    },
+    {
+      "currency": "USD",
+      "pay_period": "month",
+      "gross_net": null,
+      "records": 5,
+      "mean_advertised_interval_midpoint": "1810.0000000000"
+    },
+    {
+      "currency": "VND",
+      "pay_period": "hour",
+      "gross_net": null,
+      "records": 10,
+      "mean_advertised_interval_midpoint": "4671775.0000000000"
+    },
+    {
+      "currency": "VND",
+      "pay_period": "month",
+      "gross_net": null,
+      "records": 38917,
+      "mean_advertised_interval_midpoint": "13094903.8980394172"
+    }
+  ],
+  "salary_policy": "Only explicit periods with both bounds; grouped by currency, period and gross/net; interval midpoint is not actual salary"
+}

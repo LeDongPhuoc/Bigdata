@@ -1,0 +1,204 @@
+{
+  "requested_source_id": 21885,
+  "representative_id": 14803,
+  "source_ids": [
+    14803,
+    21885
+  ],
+  "source_rows_in_group": 2,
+  "extra_duplicate_rows": 1,
+  "all_13_source_fields_equal": true,
+  "compared_fields": [
+    "job_title",
+    "company_name",
+    "salary",
+    "location",
+    "job_type",
+    "job_industry",
+    "experience_level",
+    "education_level",
+    "job_position",
+    "job_description",
+    "benefits",
+    "requirements",
+    "year"
+  ],
+  "lineage": [
+    {
+      "id": 14803,
+      "representative_id": 14803,
+      "duplicate_count": 2,
+      "content_fingerprint": "5711e6481601da132761237a491def82c662a139894447f6269af3d72b255c4a"
+    },
+    {
+      "id": 21885,
+      "representative_id": 14803,
+      "duplicate_count": 2,
+      "content_fingerprint": "5711e6481601da132761237a491def82c662a139894447f6269af3d72b255c4a"
+    }
+  ],
+  "raw_rows": [
+    {
+      "id": 14803,
+      "job_title": "Chuyên Viên Tư Vấn Tài Chính - Kênh Cao Cấp Lương Cơ Bản 15-33 Triệu",
+      "company_name": "Công Ty TNHH Bảo Hiểm Nhân Thọ Sun Life Việt Nam",
+      "salary": "15000000 - 33000000 VND MONTH",
+      "location": "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City",
+      "job_type": "Toàn thời gian",
+      "job_industry": "Bảo hiểm",
+      "experience_level": "2 năm",
+      "education_level": "Cao đẳng",
+      "job_position": "Nhân viên",
+      "job_description": "* Dịch vụ khách hàng (40%): - Hỗ trợ khách hàng làm dịch vụ tại văn phòng, mang đến cho khách hàng sự thuận tiện và trải nghiệm cao cấp nhất - Xây dựng và duy trì các mối quan hệ với khách hàng và đội ngũ đồng nghiệp để cung cấp các dịch vụ và giải pháp tài chính kịp thời cho khách hàng - Hỗ trợ khách hàng chuẩn bị các giấy tờ cần thiết một cách chính xác nhất để đảm bảo quyền lợi của khách hàng theo đúng quy định của công ty và quy định của pháp luật * Tư vấn tài chính (40%): - Cung cấp và hỗ trợ các giải pháp tài chính chuyên nghiệp cho khách hàng - Tìm kiếm, mở rộng và xây dựng nguồn khách hàng tiềm năng - Trực tiếp tạo ra doanh số bán hàng và đóng góp vào kết quả chung của công ty để đạt được mục tiêu doanh số đã định trước * Xây dựng thương hiệu (10%) - Chú trọng xây dựng thương hiệu cá nhân, thương hiệu công ty trên tất cả các kênh mạng xã hội một cách chuyên nghiệp * Hỗ trợ quản lý các công việc khác (10%) Yêu cầu công việc:",
+      "benefits": "Lương cơ bản: 15 triệu đến 33 triệu/tháng - Hoa hồng từ 15 - 25% doanh số, THƯỞNG tháng - quý - năm - Phụ cấp xăng xe, điện thoại (cố định): 1.800.000 vnd/tháng - Hỗ trợ thu nhập trong 2 tuần đào tạo đầu tiên: 3.000.000 vnd - Được cung cấp IPAD để phục vụ công việc - Được cung cấp thẻ chăm sóc sức khoẻ hằng năm (quyền lợi khám chữa bệnh, nằm viện tại tất cả các bệnh viện trên toàn quốc) - Hỗ trợ ngân sách tiếp khách - Hỗ trợ ngân sách quà tặng khách hàng - Chương trình xây dựng Nhân hiệu - Chương trình Art-xperience - Được tham gia các khoá đào tạo chuyên nghiệp và bài bản từ các chuyên gia đào tạo và quản lý cấp cao - Được làm việc tại môi trường văn phòng hiện đại, sáng tạo, khơi gợi nguồn cảm hứng * Thời gian làm việc: 09:00 - 18:00 từ Thứ 2 đến Thứ 6, Nghỉ Thứ 7-CN",
+      "requirements": "Tốt nghiệp CĐ/ĐH (ưu tiên UV học các chuyên ngành tài chính - ngân hàng, quản trị kinh doanh, kinh tế, quản trị khách sạn, marketing…) từ 24 tuổi trở lên. - Có kĩ năng giao tiếp tốt - Ưu tiên ứng viên có kinh nghiệm làm việc (trên 1 năm) trong các lĩnh vực: Bảo hiểm, Tài chính ngân hàng, Chứng khoán, qũy đầu tư, Bất động sản, Giải pháp giáo dục, Giải pháp thiết kế, Marketing... - Ưu tiên ứng viên có kinh nghiệm bán hàng (trên 1,5 năm) trong các ngành nghề: Sản phẩm y dược, Beauty, Fitness, Quản lý nhà hàng khách sạn, F&B, Nội thất,... - Có kĩ năng sử dụng Mạng xã hội trong việc bán hàng & Xây dựng thương hiệu cá nhân",
+      "year": 2022
+    },
+    {
+      "id": 21885,
+      "job_title": "Chuyên Viên Tư Vấn Tài Chính - Kênh Cao Cấp Lương Cơ Bản 15-33 Triệu",
+      "company_name": "Công Ty TNHH Bảo Hiểm Nhân Thọ Sun Life Việt Nam",
+      "salary": "15000000 - 33000000 VND MONTH",
+      "location": "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City",
+      "job_type": "Toàn thời gian",
+      "job_industry": "Bảo hiểm",
+      "experience_level": "2 năm",
+      "education_level": "Cao đẳng",
+      "job_position": "Nhân viên",
+      "job_description": "* Dịch vụ khách hàng (40%): - Hỗ trợ khách hàng làm dịch vụ tại văn phòng, mang đến cho khách hàng sự thuận tiện và trải nghiệm cao cấp nhất - Xây dựng và duy trì các mối quan hệ với khách hàng và đội ngũ đồng nghiệp để cung cấp các dịch vụ và giải pháp tài chính kịp thời cho khách hàng - Hỗ trợ khách hàng chuẩn bị các giấy tờ cần thiết một cách chính xác nhất để đảm bảo quyền lợi của khách hàng theo đúng quy định của công ty và quy định của pháp luật * Tư vấn tài chính (40%): - Cung cấp và hỗ trợ các giải pháp tài chính chuyên nghiệp cho khách hàng - Tìm kiếm, mở rộng và xây dựng nguồn khách hàng tiềm năng - Trực tiếp tạo ra doanh số bán hàng và đóng góp vào kết quả chung của công ty để đạt được mục tiêu doanh số đã định trước * Xây dựng thương hiệu (10%) - Chú trọng xây dựng thương hiệu cá nhân, thương hiệu công ty trên tất cả các kênh mạng xã hội một cách chuyên nghiệp * Hỗ trợ quản lý các công việc khác (10%) Yêu cầu công việc:",
+      "benefits": "Lương cơ bản: 15 triệu đến 33 triệu/tháng - Hoa hồng từ 15 - 25% doanh số, THƯỞNG tháng - quý - năm - Phụ cấp xăng xe, điện thoại (cố định): 1.800.000 vnd/tháng - Hỗ trợ thu nhập trong 2 tuần đào tạo đầu tiên: 3.000.000 vnd - Được cung cấp IPAD để phục vụ công việc - Được cung cấp thẻ chăm sóc sức khoẻ hằng năm (quyền lợi khám chữa bệnh, nằm viện tại tất cả các bệnh viện trên toàn quốc) - Hỗ trợ ngân sách tiếp khách - Hỗ trợ ngân sách quà tặng khách hàng - Chương trình xây dựng Nhân hiệu - Chương trình Art-xperience - Được tham gia các khoá đào tạo chuyên nghiệp và bài bản từ các chuyên gia đào tạo và quản lý cấp cao - Được làm việc tại môi trường văn phòng hiện đại, sáng tạo, khơi gợi nguồn cảm hứng * Thời gian làm việc: 09:00 - 18:00 từ Thứ 2 đến Thứ 6, Nghỉ Thứ 7-CN",
+      "requirements": "Tốt nghiệp CĐ/ĐH (ưu tiên UV học các chuyên ngành tài chính - ngân hàng, quản trị kinh doanh, kinh tế, quản trị khách sạn, marketing…) từ 24 tuổi trở lên. - Có kĩ năng giao tiếp tốt - Ưu tiên ứng viên có kinh nghiệm làm việc (trên 1 năm) trong các lĩnh vực: Bảo hiểm, Tài chính ngân hàng, Chứng khoán, qũy đầu tư, Bất động sản, Giải pháp giáo dục, Giải pháp thiết kế, Marketing... - Ưu tiên ứng viên có kinh nghiệm bán hàng (trên 1,5 năm) trong các ngành nghề: Sản phẩm y dược, Beauty, Fitness, Quản lý nhà hàng khách sạn, F&B, Nội thất,... - Có kĩ năng sử dụng Mạng xã hội trong việc bán hàng & Xây dựng thương hiệu cá nhân",
+      "year": 2022
+    }
+  ],
+  "normalized_representative": {
+    "id": 14803,
+    "duplicate_count": 2,
+    "normalized": {
+      "title": "Chuyên Viên Tư Vấn Tài Chính - Kênh Cao Cấp Lương Cơ Bản 15-33 Triệu",
+      "company_label": "Công Ty TNHH Bảo Hiểm Nhân Thọ Sun Life Việt Nam",
+      "company_label_id": "085799507a4a8e86519f8224610c2480",
+      "locations": {
+        "segments": [
+          "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City"
+        ],
+        "ids": [],
+        "labels": [],
+        "display": "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City",
+        "status": "unresolved"
+      },
+      "industries": {
+        "ids": [],
+        "status": "unresolved"
+      },
+      "experience": {
+        "min_years": "2.00",
+        "max_years": null,
+        "lower_inclusive": true,
+        "upper_inclusive": null,
+        "status": "lower_bound_from_label"
+      },
+      "salary": {
+        "min_original": null,
+        "max_original": null,
+        "min_vnd": null,
+        "max_vnd": null,
+        "min_million_vnd": null,
+        "max_million_vnd": null,
+        "currency": "VND",
+        "pay_period": null,
+        "gross_net": null,
+        "status": "unresolved",
+        "fx_status": "not_applicable",
+        "lower_inclusive": null,
+        "upper_inclusive": null
+      },
+      "job_type": {
+        "contract_type": "full_time",
+        "work_mode": null,
+        "status": "mapped"
+      },
+      "education": "Cao đẳng",
+      "position": "Nhân viên",
+      "quality_flags": [
+        "location_unresolved",
+        "industry_unresolved",
+        "salary_unresolved",
+        "salary_period_unknown"
+      ]
+    },
+    "normalized_v2": {
+      "locations": {
+        "segments": [
+          "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City"
+        ],
+        "ids": [
+          "12edbf4d533bd5b899368d6302dd2d2f"
+        ],
+        "labels": [
+          "Hồ Chí Minh"
+        ],
+        "evidence": [
+          "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City => Hồ Chí Minh"
+        ],
+        "display": "Ho Chi Minh City Tầng L29, Tòa nhà Vietcombank. Số 5 Công trường Mê Linh, Phường Bến Nghé, Quận 1, Tp. Hồ Chí Minh Ho Chi Minh City",
+        "status": "resolved_explicit"
+      },
+      "industries": {
+        "ids": [
+          "insurance"
+        ],
+        "source_tokens": [
+          "Bảo hiểm"
+        ],
+        "unresolved_tokens": [],
+        "status": "mapped"
+      },
+      "salary": {
+        "min_original": "15000000.00",
+        "max_original": "33000000.00",
+        "min_vnd": "15000000.00",
+        "max_vnd": "33000000.00",
+        "min_million_vnd": "15.000000",
+        "max_million_vnd": "33.000000",
+        "currency": "VND",
+        "pay_period": "month",
+        "gross_net": null,
+        "status": "range",
+        "fx_status": "not_required",
+        "lower_inclusive": true,
+        "upper_inclusive": true
+      },
+      "experience": {
+        "min_years": "2.00",
+        "max_years": null,
+        "lower_inclusive": true,
+        "upper_inclusive": null,
+        "status": "lower_bound_from_label"
+      },
+      "job_type": {
+        "contract_types": [
+          "full_time"
+        ],
+        "work_modes": [],
+        "status": "mapped"
+      },
+      "skills": [
+        {
+          "skill_id": "communication",
+          "field": "requirements",
+          "alias": "giao tiếp",
+          "snippet": "hách sạn, marketing…) từ 24 tuổi trở lên. - Có kĩ năng giao tiếp tốt - Ưu tiên ứng viên có kinh nghiệm làm việc (trên 1 năm) trong các",
+          "polarity": "mention",
+          "start": 168,
+          "end": 177
+        }
+      ],
+      "skill_status": "dictionary_mentions_found"
+    },
+    "positive_skill_ids": [
+      "communication"
+    ]
+  },
+  "interpretation": "All source members map to this existing normalization; raw is preserved. No Spark rerun or database write."
+}

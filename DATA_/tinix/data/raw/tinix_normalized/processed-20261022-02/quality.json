@@ -1,0 +1,218 @@
+{
+  "scope": "full_representative_contents",
+  "denominator": 576595,
+  "counts": {
+    "rows": 576595,
+    "distinct_ids": 576595,
+    "positive_skill_pairs": 996073,
+    "jobs_with_skill_mentions": 420048
+  },
+  "distributions": {
+    "normalized_v2.locations.status": [
+      {
+        "value": "resolved_explicit",
+        "count": 268098
+      },
+      {
+        "value": "partial",
+        "count": 244390
+      },
+      {
+        "value": "unresolved",
+        "count": 48696
+      },
+      {
+        "value": "ambiguous",
+        "count": 15402
+      },
+      {
+        "value": "missing",
+        "count": 9
+      }
+    ],
+    "normalized_v2.industries.status": [
+      {
+        "value": "mapped",
+        "count": 539606
+      },
+      {
+        "value": "missing",
+        "count": 24211
+      },
+      {
+        "value": "partial",
+        "count": 10143
+      },
+      {
+        "value": "unresolved",
+        "count": 2635
+      }
+    ],
+    "normalized_v2.salary.status": [
+      {
+        "value": "range",
+        "count": 554735
+      },
+      {
+        "value": "negotiable_or_unspecified",
+        "count": 8907
+      },
+      {
+        "value": "nonpositive_bound",
+        "count": 7487
+      },
+      {
+        "value": "unknown_currency",
+        "count": 2114
+      },
+      {
+        "value": "single_value",
+        "count": 2006
+      },
+      {
+        "value": "unresolved",
+        "count": 939
+      },
+      {
+        "value": "one_sided",
+        "count": 346
+      },
+      {
+        "value": "ambiguous_bounds",
+        "count": 52
+      },
+      {
+        "value": "reversed_bounds",
+        "count": 5
+      },
+      {
+        "value": "ambiguous_separators",
+        "count": 2
+      },
+      {
+        "value": "ambiguous_period",
+        "count": 1
+      },
+      {
+        "value": "missing",
+        "count": 1
+      }
+    ],
+    "normalized_v2.salary.pay_period": [
+      {
+        "value": null,
+        "count": 537004
+      },
+      {
+        "value": "month",
+        "count": 39508
+      },
+      {
+        "value": "day",
+        "count": 45
+      },
+      {
+        "value": "hour",
+        "count": 37
+      },
+      {
+        "value": "year",
+        "count": 1
+      }
+    ],
+    "normalized_v2.salary.fx_status": [
+      {
+        "value": "not_required",
+        "count": 556901
+      },
+      {
+        "value": "not_applicable",
+        "count": 19508
+      },
+      {
+        "value": "pending_rate_confirmation",
+        "count": 186
+      }
+    ],
+    "normalized_v2.job_type.status": [
+      {
+        "value": "mapped",
+        "count": 564023
+      },
+      {
+        "value": "unresolved",
+        "count": 8741
+      },
+      {
+        "value": "missing",
+        "count": 3831
+      }
+    ],
+    "normalized_v2.skill_status": [
+      {
+        "value": "dictionary_mentions_found",
+        "count": 420048
+      },
+      {
+        "value": "no_positive_dictionary_match",
+        "count": 156547
+      }
+    ]
+  },
+  "graph": {
+    "vertices": 685958,
+    "edges": 2798733,
+    "duplicate_vertices": 0,
+    "duplicate_edges": 0,
+    "missing_from": 0,
+    "missing_to": 0,
+    "invalid_vertex_keys": 0,
+    "nodes_by_collection": [
+      {
+        "value": "tn_jobs",
+        "count": 576595
+      },
+      {
+        "value": "tn_company_labels",
+        "count": 109197
+      },
+      {
+        "value": "tn_locations",
+        "count": 64
+      },
+      {
+        "value": "tn_skills",
+        "count": 63
+      },
+      {
+        "value": "tn_industries",
+        "count": 39
+      }
+    ],
+    "edges_by_collection": [
+      {
+        "value": "tn_job_skills",
+        "count": 996073
+      },
+      {
+        "value": "tn_job_industries",
+        "count": 691160
+      },
+      {
+        "value": "tn_job_company_labels",
+        "count": 576489
+      },
+      {
+        "value": "tn_job_locations",
+        "count": 535011
+      }
+    ]
+  },
+  "limitations": [
+    "rule-based extraction, no measured population precision/recall",
+    "no match is not no skill required",
+    "historical locations, no geocoding",
+    "source company labels are not verified companies",
+    "unknown recruitment status"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "version": "tinix-silver-core-v1",
+  "industry_aliases": {
+    "sales": [
+      "Bán hàng - Kinh doanh",
+      "Bán hàng – Kinh doanh",
+      "Nhân viên kinh doanh"
+    ],
+    "customer_service": [
+      "Chăm sóc khách hàng"
+    ],
+    "accounting": [
+      "Kế toán / Kiểm toán",
+      "Kế toán/Kiểm toán",
+      "Kế toán - Kiểm toán"
+    ],
+    "construction": [
+      "Xây dựng"
+    ],
+    "engineering": [
+      "Khoa học - Kỹ thuật"
+    ],
+    "education": [
+      "Giáo dục - Đào tạo"
+    ],
+    "software": [
+      "IT phần mềm",
+      "Công nghệ thông tin"
+    ],
+    "marketing": [
+      "Marketing - PR"
+    ],
+    "consulting": [
+      "Tư vấn"
+    ],
+    "manufacturing": [
+      "Sản xuất - Lắp ráp - Chế biến"
+    ],
+    "mechanical": [
+      "Cơ khí - Ô tô - Tự động hóa"
+    ],
+    "general_labor": [
+      "Lao động phổ thông"
+    ],
+    "other": [
+      "Nghề nghiệp khác"
+    ],
+    "finance": [
+      "Ngân hàng",
+      "Tài chính / Đầu tư",
+      "Tài chính - Đầu tư"
+    ],
+    "hr": [
+      "Nhân sự"
+    ]
+  },
+  "location_aliases": {
+    "hà nội": "Hà Nội",
+    "hồ chí minh": "Hồ Chí Minh",
+    "hải phòng": "Hải Phòng",
+    "đà nẵng": "Đà Nẵng",
+    "cần thơ": "Cần Thơ",
+    "thừa thiên huế": "Thừa Thiên Huế",
+    "huế": "Huế",
+    "an giang": "An Giang",
+    "bà rịa vũng tàu": "Bà Rịa Vũng Tàu",
+    "bắc giang": "Bắc Giang",
+    "bắc kạn": "Bắc Kạn",
+    "bạc liêu": "Bạc Liêu",
+    "bắc ninh": "Bắc Ninh",
+    "bến tre": "Bến Tre",
+    "bình định": "Bình Định",
+    "bình dương": "Bình Dương",
+    "bình phước": "Bình Phước",
+    "bình thuận": "Bình Thuận",
+    "cà mau": "Cà Mau",
+    "cao bằng": "Cao Bằng",
+    "đắk lắk": "Đắk Lắk",
+    "đắk nông": "Đắk Nông",
+    "điện biên": "Điện Biên",
+    "đồng nai": "Đồng Nai",
+    "đồng tháp": "Đồng Tháp",
+    "gia lai": "Gia Lai",
+    "hà giang": "Hà Giang",
+    "hà nam": "Hà Nam",
+    "hà tĩnh": "Hà Tĩnh",
+    "hải dương": "Hải Dương",
+    "hậu giang": "Hậu Giang",
+    "hòa bình": "Hòa Bình",
+    "hưng yên": "Hưng Yên",
+    "khánh hòa": "Khánh Hòa",
+    "kiên giang": "Kiên Giang",
+    "kon tum": "Kon Tum",
+    "lai châu": "Lai Châu",
+    "lâm đồng": "Lâm Đồng",
+    "lạng sơn": "Lạng Sơn",
+    "lào cai": "Lào Cai",
+    "long an": "Long An",
+    "nam định": "Nam Định",
+    "nghệ an": "Nghệ An",
+    "ninh bình": "Ninh Bình",
+    "ninh thuận": "Ninh Thuận",
+    "phú thọ": "Phú Thọ",
+    "phú yên": "Phú Yên",
+    "quảng bình": "Quảng Bình",
+    "quảng nam": "Quảng Nam",
+    "quảng ngãi": "Quảng Ngãi",
+    "quảng ninh": "Quảng Ninh",
+    "quảng trị": "Quảng Trị",
+    "sóc trăng": "Sóc Trăng",
+    "sơn la": "Sơn La",
+    "tây ninh": "Tây Ninh",
+    "thái bình": "Thái Bình",
+    "thái nguyên": "Thái Nguyên",
+    "thanh hóa": "Thanh Hóa",
+    "tiền giang": "Tiền Giang",
+    "trà vinh": "Trà Vinh",
+    "tuyên quang": "Tuyên Quang",
+    "vĩnh long": "Vĩnh Long",
+    "vĩnh phúc": "Vĩnh Phúc",
+    "yên bái": "Yên Bái",
+    "hcm": "Hồ Chí Minh",
+    "tp.hcm": "Hồ Chí Minh",
+    "tp hcm": "Hồ Chí Minh",
+    "tp. hồ chí minh": "Hồ Chí Minh",
+    "tp hồ chí minh": "Hồ Chí Minh",
+    "hanoi": "Hà Nội",
+    "ha noi": "Hà Nội",
+    "hn": "Hà Nội",
+    "bà rịa - vũng tàu": "Bà Rịa Vũng Tàu",
+    "bà rịa-vũng tàu": "Bà Rịa Vũng Tàu",
+    "hoà bình": "Hòa Bình",
+    "thanh hoá": "Thanh Hóa"
+  },
+  "location_separator": ";",
+  "location_codes": "internal historical source-label IDs, not official administrative codes",
+  "fx_policy": "USD preserved; conversion pending explicit rate confirmation",
+  "skill_policy": "not extracted in core run; no invented required/preferred/proficiency"
+}

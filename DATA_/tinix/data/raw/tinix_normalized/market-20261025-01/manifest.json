@@ -1,0 +1,31 @@
+{
+  "status": "validated_market_v1",
+  "engine": "Apache Spark",
+  "spark_version": "4.2.0",
+  "application_id": "local-1792942960282",
+  "master": "local[2]",
+  "source_manifest_sha256": "85994fcd875447d637a3c3922af8e814ade2ec7e0ce30339aad2db89c82658cf",
+  "source_raw_sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+  "source_run": "processed-20261022-02",
+  "source_rows": 576595,
+  "distinct_ids": 576595,
+  "source_parts_verified": 32,
+  "industry_year_groups": 186,
+  "skill_pairs": 1577,
+  "market_sha256": "173357841a3877bcfb90fe9d389f0c9693f630bdee1aba42f1717c798b6135e0",
+  "created_at": "2026-10-25T15:43:17.832106+00:00",
+  "duration_seconds": 59.594,
+  "operations": [
+    "Parquet column projection",
+    "array_distinct",
+    "explode",
+    "groupBy countDistinct",
+    "skill co-mentions and Jaccard"
+  ],
+  "not_inferred": [
+    "job_is_open",
+    "mandatory_skills",
+    "verified_company",
+    "causal_skill_requirement"
+  ]
+}

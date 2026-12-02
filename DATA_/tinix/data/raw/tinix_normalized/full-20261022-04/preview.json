@@ -1,0 +1,1656 @@
+{
+  "run_id": "full-20261022-04",
+  "purpose": "Illustrative raw versus normalized values, not a representative evaluation sample",
+  "selection": "First observed distinct status combinations, at most 24",
+  "engine": "PyArrow read of Spark-validated output; no population statistics",
+  "records": [
+    {
+      "id": 33,
+      "job_title": "Nhân Viên Tư Vấn Khóa Học MBA (Data Có Sẵn) - FPT Education",
+      "company_name": "PHÂN HIỆU TRƯỜNG ĐẠI HỌC FPT TẠI THÀNH PHỐ HỒ CHÍ MINH",
+      "salary": "Đang cập nhật",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Tư vấn/ Chăm sóc khách hàng",
+      "experience_level": "1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Nhân Viên Tư Vấn Khóa Học MBA (Data Có Sẵn) - FPT Education",
+        "company_label": "PHÂN HIỆU TRƯỜNG ĐẠI HỌC FPT TẠI THÀNH PHỐ HỒ CHÍ MINH",
+        "company_label_id": "02e4b21e90ba90cbe716a05986769feb",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "consulting",
+            "customer_service"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "salary_negotiable_or_unspecified",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:33"
+    },
+    {
+      "id": 171,
+      "job_title": "Kỹ Sư Chất Lượng (Quality Engineer) - QA/QC - Tại KCN Điện Nam - Điện Ngọc",
+      "company_name": "CÔNG TY TNHH HASEGAWA VIỆT NAM",
+      "salary": "Đang cập nhật",
+      "location": "Đà Nẵng",
+      "job_industry": "QA-QC/ Thẩm định/ Giám định",
+      "experience_level": "1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Kỹ Sư Chất Lượng (Quality Engineer) - QA/QC - Tại KCN Điện Nam - Điện Ngọc",
+        "company_label": "CÔNG TY TNHH HASEGAWA VIỆT NAM",
+        "company_label_id": "f8b8e6748af838257c9694a3e5b6c143",
+        "locations": {
+          "segments": [
+            "Đà Nẵng"
+          ],
+          "ids": [
+            "7425964aa234b00966101e911db99981"
+          ],
+          "labels": [
+            "Đà Nẵng"
+          ],
+          "display": "Đà Nẵng",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "industry_unresolved",
+          "salary_negotiable_or_unspecified",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:171"
+    },
+    {
+      "id": 208,
+      "job_title": "Spa Therapist – Kỹ thuật viên Spa",
+      "company_name": "TUI BLUE TUY HOA HOTEL",
+      "salary": "Đang cập nhật",
+      "location": "Tuy Hòa, Phú Yên",
+      "job_industry": "Làm đẹp/ Thể lực/ Spa",
+      "experience_level": "Không",
+      "job_type": "Theo ca",
+      "year": 2026,
+      "normalized": {
+        "title": "Spa Therapist – Kỹ thuật viên Spa",
+        "company_label": "TUI BLUE TUY HOA HOTEL",
+        "company_label_id": "2aa86ee4bf85fa1b899fed3079c2020b",
+        "locations": {
+          "segments": [
+            "Tuy Hòa, Phú Yên"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Tuy Hòa, Phú Yên",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": null,
+          "work_mode": null,
+          "status": "unresolved"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "experience_missing",
+          "salary_negotiable_or_unspecified",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:208"
+    },
+    {
+      "id": 224,
+      "job_title": "Nhân Viên Tiếng Nhật",
+      "company_name": "CÔNG TY TNHH PERSOLKELLY VIỆT NAM",
+      "salary": "13 - 17 triệu",
+      "location": "Quận 1, Hồ Chí Minh",
+      "job_industry": "Phiên dịch/ Ngoại ngữ",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Nhân Viên Tiếng Nhật",
+        "company_label": "CÔNG TY TNHH PERSOLKELLY VIỆT NAM",
+        "company_label_id": "c9d7af233575416bfc50c2edb5075262",
+        "locations": {
+          "segments": [
+            "Quận 1, Hồ Chí Minh"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Quận 1, Hồ Chí Minh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "13000000.00",
+          "max_original": "17000000.00",
+          "min_vnd": "13000000.00",
+          "max_vnd": "17000000.00",
+          "min_million_vnd": "13.000000",
+          "max_million_vnd": "17.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "experience_missing",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:224"
+    },
+    {
+      "id": 232,
+      "job_title": "Scrum Master",
+      "company_name": "CÔNG TY TNHH CÔNG NGHỆ TRUNG SƠN",
+      "salary": "20 - 45 triệu",
+      "location": "Tân Bình, Hồ Chí Minh",
+      "job_industry": "IT phần mềm",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Scrum Master",
+        "company_label": "CÔNG TY TNHH CÔNG NGHỆ TRUNG SƠN",
+        "company_label_id": "8f44b39448313df118c4d61089bafd49",
+        "locations": {
+          "segments": [
+            "Tân Bình, Hồ Chí Minh"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Tân Bình, Hồ Chí Minh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "software"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "20000000.00",
+          "max_original": "45000000.00",
+          "min_vnd": "20000000.00",
+          "max_vnd": "45000000.00",
+          "min_million_vnd": "20.000000",
+          "max_million_vnd": "45.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Chứng chỉ",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "location_unresolved",
+          "experience_missing",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:232"
+    },
+    {
+      "id": 262,
+      "job_title": "[JHN0037803] Design Assistant Manager",
+      "company_name": "ICONIC CO.,LTD",
+      "salary": "37 - 43 triệu",
+      "location": "Hà Nội",
+      "job_industry": "Thiết kế - Mỹ thuật",
+      "experience_level": "4 - 10 Năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "[JHN0037803] Design Assistant Manager",
+        "company_label": "ICONIC CO.,LTD",
+        "company_label_id": "563cd2d9fe3aade8c7c13ee5f3331349",
+        "locations": {
+          "segments": [
+            "Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "display": "Hà Nội",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": "10.00",
+          "lower_inclusive": true,
+          "upper_inclusive": true,
+          "status": "range"
+        },
+        "salary": {
+          "min_original": "37000000.00",
+          "max_original": "43000000.00",
+          "min_vnd": "37000000.00",
+          "max_vnd": "43000000.00",
+          "min_million_vnd": "37.000000",
+          "max_million_vnd": "43.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Trưởng Nhóm / Giám Sát",
+        "quality_flags": [
+          "industry_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:262"
+    },
+    {
+      "id": 416,
+      "job_title": "SALES MANAGER (PLASTICS & CHEMICALS) USD 1,500-2,500",
+      "company_name": "CÔNG TY TNHH WAH LEE VIỆT NAM",
+      "salary": "1500 - 2500 usd",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Nhân viên kinh doanh",
+      "experience_level": "3 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "SALES MANAGER (PLASTICS & CHEMICALS) USD 1,500-2,500",
+        "company_label": "CÔNG TY TNHH WAH LEE VIỆT NAM",
+        "company_label_id": "bb3eea58f69ff1eb1e2e72dd66bba625",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "salary": {
+          "min_original": "1500.00",
+          "max_original": "2500.00",
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "USD",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "pending_rate_confirmation",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Trưởng/Phó Phòng",
+        "quality_flags": [
+          "salary_period_unknown",
+          "salary_fx_pending"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:416"
+    },
+    {
+      "id": 501,
+      "job_title": "129238 - [Ha Noi] Business Development Staff (Purchasing) - Trading",
+      "company_name": "RGF HR AGENT VIETNAM CO. LTD",
+      "salary": "20 - 35 triệu",
+      "location": "Bắc Ninh",
+      "job_industry": "Nhân viên kinh doanh",
+      "experience_level": "2 - 3 Năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "129238 - [Ha Noi] Business Development Staff (Purchasing) - Trading",
+        "company_label": "RGF HR AGENT VIETNAM CO. LTD",
+        "company_label_id": "2516161d7679b5c54df6eff5cb91d83a",
+        "locations": {
+          "segments": [
+            "Bắc Ninh"
+          ],
+          "ids": [
+            "574742694f2dd87e2a8a7518bd0fb580"
+          ],
+          "labels": [
+            "Bắc Ninh"
+          ],
+          "display": "Bắc Ninh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": "3.00",
+          "lower_inclusive": true,
+          "upper_inclusive": true,
+          "status": "range"
+        },
+        "salary": {
+          "min_original": "20000000.00",
+          "max_original": "35000000.00",
+          "min_vnd": "20000000.00",
+          "max_vnd": "35000000.00",
+          "min_million_vnd": "20.000000",
+          "max_million_vnd": "35.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:501"
+    },
+    {
+      "id": 616,
+      "job_title": "Cộng Tác Viên Tuyển Dụng _ Trả Phí Theo Kết Quả",
+      "company_name": "CÔNG TY TNHH DREAM TALENT",
+      "salary": "1000 nghìn/tuần",
+      "location": "Cần Thơ; Hồ Chí Minh",
+      "job_industry": "Làm bán thời gian",
+      "experience_level": "Dưới 1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Cộng Tác Viên Tuyển Dụng _ Trả Phí Theo Kết Quả",
+        "company_label": "CÔNG TY TNHH DREAM TALENT",
+        "company_label_id": "1a2d6749010741c3ebcdd76471b36f04",
+        "locations": {
+          "segments": [
+            "Cần Thơ",
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "9cbe800d3c15d3b9f9691f992673c6c2",
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Cần Thơ",
+            "Hồ Chí Minh"
+          ],
+          "display": "Cần Thơ; Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": "1.00",
+          "lower_inclusive": null,
+          "upper_inclusive": false,
+          "status": "upper_bound"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unknown_currency",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "industry_unresolved",
+          "salary_unknown_currency",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:616"
+    },
+    {
+      "id": 631,
+      "job_title": "Cộng Tác Viên Tuyển Dụng - Onsite - Tân Bình HCM (Sl : 10 Bạn)",
+      "company_name": "CÔNG TY CỔ PHẦN KẾT NỐI NHÂN LỰC WORKLINK VIỆT NAM",
+      "salary": "2 triệu/tuần",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Tư vấn/ Chăm sóc khách hàng",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Cộng Tác Viên Tuyển Dụng - Onsite - Tân Bình HCM (Sl : 10 Bạn)",
+        "company_label": "CÔNG TY CỔ PHẦN KẾT NỐI NHÂN LỰC WORKLINK VIỆT NAM",
+        "company_label_id": "16076402eaa0f3bb136d6967ae38bd1d",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "consulting",
+            "customer_service"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unresolved",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "experience_missing",
+          "salary_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:631"
+    },
+    {
+      "id": 670,
+      "job_title": "[HOT] General Accounting (FMCG)",
+      "company_name": "HUONG THUY MANUFACTURE SERVICE TRADING CORPORATION",
+      "salary": "40 triệu",
+      "location": "Nhà Bè, Hồ Chí Minh",
+      "job_industry": "Kế toán - Kiểm toán",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "[HOT] General Accounting (FMCG)",
+        "company_label": "HUONG THUY MANUFACTURE SERVICE TRADING CORPORATION",
+        "company_label_id": "1386bd8d5178f26ecd99d8dd2a7cd9ba",
+        "locations": {
+          "segments": [
+            "Nhà Bè, Hồ Chí Minh"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Nhà Bè, Hồ Chí Minh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "accounting"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "40000000.00",
+          "max_original": "40000000.00",
+          "min_vnd": "40000000.00",
+          "max_vnd": "40000000.00",
+          "min_million_vnd": "40.000000",
+          "max_million_vnd": "40.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "location_unresolved",
+          "experience_missing",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:670"
+    },
+    {
+      "id": 747,
+      "job_title": "Kế toán Kiểm toán Doanh thu (Income Auditor)",
+      "company_name": "RADISSON RESORT MUINE",
+      "salary": "Đang cập nhật",
+      "location": "Phan Thiết, Bình Thuận",
+      "job_industry": "Kế toán - Kiểm toán",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Kế toán Kiểm toán Doanh thu (Income Auditor)",
+        "company_label": "RADISSON RESORT MUINE",
+        "company_label_id": "bdb3e71732daea063aaba7bd6ae4366d",
+        "locations": {
+          "segments": [
+            "Phan Thiết, Bình Thuận"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Phan Thiết, Bình Thuận",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "accounting"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Trưởng Ca/ Giám Sát",
+        "quality_flags": [
+          "location_unresolved",
+          "experience_missing",
+          "salary_negotiable_or_unspecified",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:747"
+    },
+    {
+      "id": 1479,
+      "job_title": "Kỹ Sư Nông Nghiệp/ Lâm Nghiệp - Vùng Nguyên Liệu",
+      "company_name": "CÔNG TY CỔ PHẦN NÔNG LÂM NGHIỆP ĐỨC PHÚ",
+      "salary": "8 triệu",
+      "location": "Hà Nội",
+      "job_industry": "Nông - Lâm - Ngư nghiệp",
+      "experience_level": "Dưới 1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Kỹ Sư Nông Nghiệp/ Lâm Nghiệp - Vùng Nguyên Liệu",
+        "company_label": "CÔNG TY CỔ PHẦN NÔNG LÂM NGHIỆP ĐỨC PHÚ",
+        "company_label_id": "21519ea24a787cbe0133bb2c40d486b5",
+        "locations": {
+          "segments": [
+            "Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "display": "Hà Nội",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": "1.00",
+          "lower_inclusive": null,
+          "upper_inclusive": false,
+          "status": "upper_bound"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "8000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "8000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "8.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "industry_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:1479"
+    },
+    {
+      "id": 1636,
+      "job_title": "Kỹ Sư Hóa Học (Chemical Engineer) - Có Đào Tạo, Nhận Việc Ngay",
+      "company_name": "CÔNG TY TNHH SX & TM THANH LUÂN",
+      "salary": "11 triệu",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Giáo dục - Đào tạo",
+      "experience_level": "1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Kỹ Sư Hóa Học (Chemical Engineer) - Có Đào Tạo, Nhận Việc Ngay",
+        "company_label": "CÔNG TY TNHH SX & TM THANH LUÂN",
+        "company_label_id": "65c10bfdf39eae15498839a8fd2d09cd",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "education"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "salary": {
+          "min_original": "11000000.00",
+          "max_original": "11000000.00",
+          "min_vnd": "11000000.00",
+          "max_vnd": "11000000.00",
+          "min_million_vnd": "11.000000",
+          "max_million_vnd": "11.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:1636"
+    },
+    {
+      "id": 2023,
+      "job_title": "Thiết Kế Đồ Họa",
+      "company_name": "CÔNG TY TNHH ILABY VIỆT NAM",
+      "salary": "13 triệu",
+      "location": "Thanh Xuân, Hà Nội",
+      "job_industry": "Thiết kế đồ họa - Web",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Thiết Kế Đồ Họa",
+        "company_label": "CÔNG TY TNHH ILABY VIỆT NAM",
+        "company_label_id": "9c357270853563e044a6ac1330977830",
+        "locations": {
+          "segments": [
+            "Thanh Xuân, Hà Nội"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Thanh Xuân, Hà Nội",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "13000000.00",
+          "max_original": "13000000.00",
+          "min_vnd": "13000000.00",
+          "max_vnd": "13000000.00",
+          "min_million_vnd": "13.000000",
+          "max_million_vnd": "13.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "experience_missing",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:2023"
+    },
+    {
+      "id": 5081,
+      "job_title": "Project Coordinator",
+      "company_name": "CÔNG TY CỔ PHẦN MINH HƯNG M&C",
+      "salary": "1000 - 1500 usd",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Hoạch định - Dự án",
+      "experience_level": "3 - 10 Năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Project Coordinator",
+        "company_label": "CÔNG TY CỔ PHẦN MINH HƯNG M&C",
+        "company_label_id": "122cf8739b72895e075e3de94f5b4234",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": "10.00",
+          "lower_inclusive": true,
+          "upper_inclusive": true,
+          "status": "range"
+        },
+        "salary": {
+          "min_original": "1000.00",
+          "max_original": "1500.00",
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "USD",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "pending_rate_confirmation",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "industry_unresolved",
+          "salary_period_unknown",
+          "salary_fx_pending"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:5081"
+    },
+    {
+      "id": 6291,
+      "job_title": "Senior Sales Specialist/ Sales Manager",
+      "company_name": "LONG HẢI SECURITAS",
+      "salary": "1000 usd",
+      "location": "Hà Nội",
+      "job_industry": "Nhân viên kinh doanh",
+      "experience_level": "2 - 15 Năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Senior Sales Specialist/ Sales Manager",
+        "company_label": "LONG HẢI SECURITAS",
+        "company_label_id": "825093b65b3f11c2e42a9b9bf9b8fda3",
+        "locations": {
+          "segments": [
+            "Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "display": "Hà Nội",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": "15.00",
+          "lower_inclusive": true,
+          "upper_inclusive": true,
+          "status": "range"
+        },
+        "salary": {
+          "min_original": "1000.00",
+          "max_original": "1000.00",
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "USD",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "pending_rate_confirmation",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Đại học",
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "salary_period_unknown",
+          "salary_fx_pending"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:6291"
+    },
+    {
+      "id": 7336,
+      "job_title": "[HCM] Tập Đoàn Công Nghệ Đa Quốc Gia ANYMIND Group Tuyển Dụng KOL Engagement Intern, Procurement 2026 (Hỗ Trợ 3 500 000VND/Tháng)",
+      "company_name": "NGOC LINH (E)",
+      "salary": "1000 - 4000 nghìn/tuần",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Tư vấn/ Chăm sóc khách hàng",
+      "experience_level": "Không",
+      "job_type": "Thực tập",
+      "year": 2026,
+      "normalized": {
+        "title": "[HCM] Tập Đoàn Công Nghệ Đa Quốc Gia ANYMIND Group Tuyển Dụng KOL Engagement Intern, Procurement 2026 (Hỗ Trợ 3 500 000VND/Tháng)",
+        "company_label": "NGOC LINH (E)",
+        "company_label_id": "d7a27d24256680c64ecd6e0c1d8217c9",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [
+            "consulting",
+            "customer_service"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unknown_currency",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "internship",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân Viên",
+        "quality_flags": [
+          "experience_missing",
+          "salary_unknown_currency",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:7336"
+    },
+    {
+      "id": 9485,
+      "job_title": "Nhân Viên Kinh Doanh Thu Nhập Cao",
+      "company_name": "Công Ty Tài Chính TNHH MTV Shinhan Việt Nam",
+      "salary": "10000000 - 15000000 VND MONTH",
+      "location": "Ho Chi Minh City PICO PLAZA, 20 CỘNG HÒA, P6, QUẬN TÂN BÌNH, TP.HCM Ho Chi Minh City",
+      "job_industry": "Bán hàng - Kinh doanh",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Nhân Viên Kinh Doanh Thu Nhập Cao",
+        "company_label": "Công Ty Tài Chính TNHH MTV Shinhan Việt Nam",
+        "company_label_id": "2a89ac719eddfec18574c0dff215f42c",
+        "locations": {
+          "segments": [
+            "Ho Chi Minh City PICO PLAZA, 20 CỘNG HÒA, P6, QUẬN TÂN BÌNH, TP.HCM Ho Chi Minh City"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Ho Chi Minh City PICO PLAZA, 20 CỘNG HÒA, P6, QUẬN TÂN BÌNH, TP.HCM Ho Chi Minh City",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "status": "mapped"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unresolved",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Chứng chỉ",
+        "position": null,
+        "quality_flags": [
+          "location_unresolved",
+          "experience_missing",
+          "salary_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:9485"
+    },
+    {
+      "id": 9577,
+      "job_title": "Nhân Viên Hành Chính Văn Phòng",
+      "company_name": "Công Ty TNHH DVTM Dược Phẩm Chánh Đức",
+      "salary": "7000000 - 10000000 VND MONTH",
+      "location": "Ho Chi Minh City 41 Lê Trung Nghĩa Phường 12 Quận Tân Bình TP.HCM Ho Chi Minh City",
+      "job_industry": "Hành chính - Thư ký",
+      "experience_level": "Dưới 1 năm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Nhân Viên Hành Chính Văn Phòng",
+        "company_label": "Công Ty TNHH DVTM Dược Phẩm Chánh Đức",
+        "company_label_id": "273f1573f0898d1f932d0d80794e549b",
+        "locations": {
+          "segments": [
+            "Ho Chi Minh City 41 Lê Trung Nghĩa Phường 12 Quận Tân Bình TP.HCM Ho Chi Minh City"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Ho Chi Minh City 41 Lê Trung Nghĩa Phường 12 Quận Tân Bình TP.HCM Ho Chi Minh City",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": "1.00",
+          "lower_inclusive": null,
+          "upper_inclusive": false,
+          "status": "upper_bound"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unresolved",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Cao đẳng",
+        "position": "Nhân viên",
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "salary_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:9577"
+    },
+    {
+      "id": 10189,
+      "job_title": "Thực Tập Sinh Digital Marketing",
+      "company_name": "CÔNG TY TNHH TRUYỀN THÔNG VÀ CÔNG NGHỆ GO MEDIA",
+      "salary": "2 triệu/tuần",
+      "location": "Đà Nẵng",
+      "job_industry": "Thực tập",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Thực Tập Sinh Digital Marketing",
+        "company_label": "CÔNG TY TNHH TRUYỀN THÔNG VÀ CÔNG NGHỆ GO MEDIA",
+        "company_label_id": "1d1e50e754e298c38355136b0df4cd45",
+        "locations": {
+          "segments": [
+            "Đà Nẵng"
+          ],
+          "ids": [
+            "7425964aa234b00966101e911db99981"
+          ],
+          "labels": [
+            "Đà Nẵng"
+          ],
+          "display": "Đà Nẵng",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unresolved",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Thực Tập Sinh",
+        "quality_flags": [
+          "industry_unresolved",
+          "experience_missing",
+          "salary_unresolved",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:10189"
+    },
+    {
+      "id": 18897,
+      "job_title": "Senior Platform Architect – React, Next.js | Remote",
+      "company_name": "Switch Supply Pty Ltd",
+      "salary": "You'll love it",
+      "location": "Australia",
+      "job_industry": "Retail and Wholesale",
+      "experience_level": "Không",
+      "job_type": "Chưa xác định",
+      "year": 2026,
+      "normalized": {
+        "title": "Senior Platform Architect – React, Next.js | Remote",
+        "company_label": "Switch Supply Pty Ltd",
+        "company_label_id": "b74f48b76241eae37234ce9595af2629",
+        "locations": {
+          "segments": [
+            "Australia"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Australia",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unknown_currency",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": null,
+          "work_mode": null,
+          "status": "unresolved"
+        },
+        "education": null,
+        "position": null,
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "experience_missing",
+          "salary_unknown_currency",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:18897"
+    },
+    {
+      "id": 44900,
+      "job_title": "OPERATOR",
+      "company_name": "Sagamore Supply Chain Co.,ltd",
+      "salary": "1,500 triệu - 1,800 triệu",
+      "location": "Bến Thành, Hồ Chí Minh",
+      "job_industry": "Xuất nhập khẩu / Ngoại thương , Vận chuyển / Giao thông / Kho bãi , Tư vấn logistics / marketing / thương mại",
+      "experience_level": "2 - 5 năm kinh nghiệm",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "OPERATOR",
+        "company_label": "Sagamore Supply Chain Co.,ltd",
+        "company_label_id": "e3a7d38793a9b4e642ee22e8071e51fd",
+        "locations": {
+          "segments": [
+            "Bến Thành, Hồ Chí Minh"
+          ],
+          "ids": [],
+          "labels": [],
+          "display": "Bến Thành, Hồ Chí Minh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "status": "unresolved"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "ambiguous_separators",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": "Cử nhân",
+        "position": "Nhân viên",
+        "quality_flags": [
+          "location_unresolved",
+          "industry_unresolved",
+          "experience_unresolved",
+          "salary_ambiguous_separators",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:44900"
+    },
+    {
+      "id": 50547,
+      "job_title": "Nhân viên Xử lý khiếu nại",
+      "company_name": "CÔNG TY TNHH J&T EXPRESS VIỆT NAM",
+      "salary": "THỎA THUẬN",
+      "location": "Hồ Chí Minh",
+      "job_industry": "Chưa xác định",
+      "experience_level": "Không",
+      "job_type": "Toàn thời gian",
+      "year": 2026,
+      "normalized": {
+        "title": "Nhân viên Xử lý khiếu nại",
+        "company_label": "CÔNG TY TNHH J&T EXPRESS VIỆT NAM",
+        "company_label_id": "8ad77b5940ddf79ed5a68e771ea89e3b",
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_labels"
+        },
+        "industries": {
+          "ids": [],
+          "status": "missing"
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "job_type": {
+          "contract_type": "full_time",
+          "work_mode": null,
+          "status": "mapped"
+        },
+        "education": null,
+        "position": "Nhân viên",
+        "quality_flags": [
+          "industry_missing",
+          "experience_missing",
+          "salary_negotiable_or_unspecified",
+          "salary_period_unknown"
+        ]
+      },
+      "duplicate_count": 1,
+      "source_record_id": "tinix:679c3a17347ff6ce769d9bf510c122a087493cf6:50547"
+    }
+  ]
+}

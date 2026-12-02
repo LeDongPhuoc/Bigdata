@@ -1,0 +1,6060 @@
+{
+  "reason": "user requested cleanup after full processing",
+  "final_verified_before_cleanup": true,
+  "raw_preserved": true,
+  "old_runs": [
+    {
+      "run": "full-20261022-01",
+      "retention": "removed generated pilot/failed data after final verification",
+      "failure.json": {
+        "status": "failed_unpublished",
+        "error_type": "Py4JJavaError",
+        "message": "An error occurred while calling o179.getResult.\n: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:126)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:122)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:842)\r\nCaused by: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.api.python.PythonRDD$.$anonfun$toLocalIteratorAndServe$2(PythonRDD.scala:294)\r\n\tat scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)\r\n\tat org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1337)"
+      },
+      "failure.json_sha256": "9c62403997e4e90dd34e279ef1613dc3e2c5d02ff00f04fee20f5a1dfaafa805",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45"
+    },
+    {
+      "run": "full-20261022-02",
+      "retention": "removed generated pilot/failed data after final verification",
+      "failure.json": {
+        "status": "failed_unpublished",
+        "error_type": "Py4JJavaError",
+        "message": "An error occurred while calling o182.getResult.\n: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:126)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:122)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:842)\r\nCaused by: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.api.python.PythonRDD$.$anonfun$toLocalIteratorAndServe$2(PythonRDD.scala:294)\r\n\tat scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)\r\n\tat org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1337)"
+      },
+      "failure.json_sha256": "04b90f300f12936b13130821160cffb5e8079208a5b8a4c12f6e66d936175aeb",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45"
+    },
+    {
+      "run": "full-20261022-03",
+      "retention": "removed generated pilot/failed data after final verification",
+      "failure.json": {
+        "status": "failed_unpublished",
+        "error_type": "Py4JJavaError",
+        "message": "An error occurred while calling o182.getResult.\n: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:126)\r\n\tat org.apache.spark.security.SocketAuthServer.getResult(SocketAuthServer.scala:122)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:842)\r\nCaused by: org.apache.spark.SparkException: Exception thrown in awaitResult: \r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)\r\n\tat org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)\r\n\tat org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)\r\n\tat org.apache.spark.api.python.PythonRDD$.$anonfun$toLocalIteratorAndServe$2(PythonRDD.scala:294)\r\n\tat scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)\r\n\tat org.apache.spark.util.Utils$.tryWithSafeFinallyAndFailureCallbacks(Utils.scala:1337)"
+      },
+      "failure.json_sha256": "a10531d8a0a4b4c6941d86a7206df9fc401472c58106ada5639bf1c787234530",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45"
+    },
+    {
+      "run": "pilot-20261022-01",
+      "retention": "removed generated pilot/failed data after final verification",
+      "manifest.json": {
+        "status": "validated_silver_core",
+        "publishable": false,
+        "not_complete": [
+          "skill extraction/evaluation",
+          "full geographic/entity resolution",
+          "graph export/import",
+          "API/UI integration",
+          "USD conversion"
+        ],
+        "source": {
+          "path": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_Data.parquet",
+          "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+          "revision": "679c3a17347ff6ce769d9bf510c122a087493cf6"
+        },
+        "run_id": "pilot-20261022-01",
+        "rules_version": "tinix-silver-core-v1",
+        "scope": "pilot",
+        "source_rows": 200,
+        "representative_contents": 200,
+        "files": {
+          "jobs.parquet": {
+            "rows": 200,
+            "bytes": 243134,
+            "sha256": "b25102f22d0b49e04d7be6f9b6732f062d8715bf3a45db8b891fa998d8a22c28"
+          },
+          "lineage.parquet": {
+            "rows": 200,
+            "bytes": 10918,
+            "sha256": "9424ee7347968173d34b2daa6ae16402ecc519974b04c12d548c29a803524789"
+          },
+          "quality.json": {
+            "sha256": "e139690aff1fa51e81f5912825297dfc73a5ab25eb014b8eb39a43d45174b040",
+            "bytes": 2227
+          },
+          "rules.json": {
+            "sha256": "2cedbf55ad2a2396752d5d0547d0507d7c6d251032536a7f3761d812f7b5123c",
+            "bytes": 4182
+          }
+        },
+        "raw_unchanged": true,
+        "database_written": false,
+        "spark_version": "4.2.0",
+        "python_version": "3.13.0",
+        "java_version": "17.0.19",
+        "writer": "PyArrow bounded local export of Spark-computed rows (no DuckDB)",
+        "duration_seconds": 45.428,
+        "completed_at": "2026-10-22T16:00:05.418093+07:00"
+      },
+      "manifest.json_sha256": "c9bee1859231d0d2f74274222bd8875c25a9cc3b6e2e6d9b9642589f6a4ea69b",
+      "quality.json": {
+        "rows_raw": 200,
+        "representative_contents": 200,
+        "duplicate_extra_rows": 0,
+        "counts": {
+          "jobs": 200,
+          "distinct_ids": 200,
+          "search_eligible": 200
+        },
+        "lineage_rows": 200,
+        "dangling_lineage": 0,
+        "source_nulls": {
+          "id": 0,
+          "job_title": 0,
+          "company_name": 0,
+          "salary": 0,
+          "location": 0,
+          "job_type": 0,
+          "job_industry": 0,
+          "experience_level": 0,
+          "education_level": 0,
+          "job_position": 0,
+          "job_description": 0,
+          "benefits": 24,
+          "requirements": 48,
+          "year": 0
+        },
+        "representative_distributions": {
+          "year": [
+            {
+              "value": 2026,
+              "count": 200
+            }
+          ],
+          "normalized.salary.status": [
+            {
+              "value": "negotiable_or_unspecified",
+              "count": 97
+            },
+            {
+              "value": "range",
+              "count": 73
+            },
+            {
+              "value": "single_value",
+              "count": 29
+            },
+            {
+              "value": "unknown_currency",
+              "count": 1
+            }
+          ],
+          "normalized.salary.fx_status": [
+            {
+              "value": "not_applicable",
+              "count": 98
+            },
+            {
+              "value": "not_required",
+              "count": 97
+            },
+            {
+              "value": "pending_rate_confirmation",
+              "count": 5
+            }
+          ],
+          "normalized.salary.pay_period": [
+            {
+              "value": null,
+              "count": 200
+            }
+          ],
+          "normalized.locations.status": [
+            {
+              "value": "resolved_labels",
+              "count": 172
+            },
+            {
+              "value": "unresolved",
+              "count": 28
+            }
+          ],
+          "normalized.industries.status": [
+            {
+              "value": "mapped",
+              "count": 108
+            },
+            {
+              "value": "unresolved",
+              "count": 92
+            }
+          ],
+          "normalized.experience.status": [
+            {
+              "value": "lower_bound_from_label",
+              "count": 90
+            },
+            {
+              "value": "missing",
+              "count": 65
+            },
+            {
+              "value": "range",
+              "count": 33
+            },
+            {
+              "value": "unresolved",
+              "count": 7
+            },
+            {
+              "value": "upper_bound",
+              "count": 5
+            }
+          ]
+        }
+      },
+      "quality.json_sha256": "e139690aff1fa51e81f5912825297dfc73a5ab25eb014b8eb39a43d45174b040",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45",
+      "rules.json": {
+        "version": "tinix-silver-core-v1",
+        "industry_aliases": {
+          "sales": [
+            "Bán hàng - Kinh doanh",
+            "Bán hàng – Kinh doanh",
+            "Nhân viên kinh doanh"
+          ],
+          "customer_service": [
+            "Chăm sóc khách hàng"
+          ],
+          "accounting": [
+            "Kế toán / Kiểm toán",
+            "Kế toán/Kiểm toán",
+            "Kế toán - Kiểm toán"
+          ],
+          "construction": [
+            "Xây dựng"
+          ],
+          "engineering": [
+            "Khoa học - Kỹ thuật"
+          ],
+          "education": [
+            "Giáo dục - Đào tạo"
+          ],
+          "software": [
+            "IT phần mềm",
+            "Công nghệ thông tin"
+          ],
+          "marketing": [
+            "Marketing - PR"
+          ],
+          "consulting": [
+            "Tư vấn"
+          ],
+          "manufacturing": [
+            "Sản xuất - Lắp ráp - Chế biến"
+          ],
+          "mechanical": [
+            "Cơ khí - Ô tô - Tự động hóa"
+          ],
+          "general_labor": [
+            "Lao động phổ thông"
+          ],
+          "other": [
+            "Nghề nghiệp khác"
+          ],
+          "finance": [
+            "Ngân hàng",
+            "Tài chính / Đầu tư",
+            "Tài chính - Đầu tư"
+          ],
+          "hr": [
+            "Nhân sự"
+          ]
+        },
+        "location_aliases": {
+          "hà nội": "Hà Nội",
+          "hồ chí minh": "Hồ Chí Minh",
+          "hải phòng": "Hải Phòng",
+          "đà nẵng": "Đà Nẵng",
+          "cần thơ": "Cần Thơ",
+          "thừa thiên huế": "Thừa Thiên Huế",
+          "huế": "Huế",
+          "an giang": "An Giang",
+          "bà rịa vũng tàu": "Bà Rịa Vũng Tàu",
+          "bắc giang": "Bắc Giang",
+          "bắc kạn": "Bắc Kạn",
+          "bạc liêu": "Bạc Liêu",
+          "bắc ninh": "Bắc Ninh",
+          "bến tre": "Bến Tre",
+          "bình định": "Bình Định",
+          "bình dương": "Bình Dương",
+          "bình phước": "Bình Phước",
+          "bình thuận": "Bình Thuận",
+          "cà mau": "Cà Mau",
+          "cao bằng": "Cao Bằng",
+          "đắk lắk": "Đắk Lắk",
+          "đắk nông": "Đắk Nông",
+          "điện biên": "Điện Biên",
+          "đồng nai": "Đồng Nai",
+          "đồng tháp": "Đồng Tháp",
+          "gia lai": "Gia Lai",
+          "hà giang": "Hà Giang",
+          "hà nam": "Hà Nam",
+          "hà tĩnh": "Hà Tĩnh",
+          "hải dương": "Hải Dương",
+          "hậu giang": "Hậu Giang",
+          "hòa bình": "Hòa Bình",
+          "hưng yên": "Hưng Yên",
+          "khánh hòa": "Khánh Hòa",
+          "kiên giang": "Kiên Giang",
+          "kon tum": "Kon Tum",
+          "lai châu": "Lai Châu",
+          "lâm đồng": "Lâm Đồng",
+          "lạng sơn": "Lạng Sơn",
+          "lào cai": "Lào Cai",
+          "long an": "Long An",
+          "nam định": "Nam Định",
+          "nghệ an": "Nghệ An",
+          "ninh bình": "Ninh Bình",
+          "ninh thuận": "Ninh Thuận",
+          "phú thọ": "Phú Thọ",
+          "phú yên": "Phú Yên",
+          "quảng bình": "Quảng Bình",
+          "quảng nam": "Quảng Nam",
+          "quảng ngãi": "Quảng Ngãi",
+          "quảng ninh": "Quảng Ninh",
+          "quảng trị": "Quảng Trị",
+          "sóc trăng": "Sóc Trăng",
+          "sơn la": "Sơn La",
+          "tây ninh": "Tây Ninh",
+          "thái bình": "Thái Bình",
+          "thái nguyên": "Thái Nguyên",
+          "thanh hóa": "Thanh Hóa",
+          "tiền giang": "Tiền Giang",
+          "trà vinh": "Trà Vinh",
+          "tuyên quang": "Tuyên Quang",
+          "vĩnh long": "Vĩnh Long",
+          "vĩnh phúc": "Vĩnh Phúc",
+          "yên bái": "Yên Bái",
+          "hcm": "Hồ Chí Minh",
+          "tp.hcm": "Hồ Chí Minh",
+          "tp hcm": "Hồ Chí Minh",
+          "tp. hồ chí minh": "Hồ Chí Minh",
+          "tp hồ chí minh": "Hồ Chí Minh",
+          "hanoi": "Hà Nội",
+          "ha noi": "Hà Nội",
+          "hn": "Hà Nội",
+          "bà rịa - vũng tàu": "Bà Rịa Vũng Tàu",
+          "bà rịa-vũng tàu": "Bà Rịa Vũng Tàu",
+          "hoà bình": "Hòa Bình",
+          "thanh hoá": "Thanh Hóa"
+        },
+        "location_separator": ";",
+        "location_codes": "internal historical source-label IDs, not official administrative codes",
+        "fx_policy": "USD preserved; conversion pending explicit rate confirmation",
+        "skill_policy": "not extracted in core run; no invented required/preferred/proficiency"
+      },
+      "rules.json_sha256": "2cedbf55ad2a2396752d5d0547d0507d7c6d251032536a7f3761d812f7b5123c"
+    },
+    {
+      "run": "pilot-20261022-02",
+      "retention": "removed generated pilot/failed data after final verification",
+      "failure.json": {
+        "status": "failed_unpublished",
+        "error_type": "Py4JJavaError",
+        "message": "An error occurred while calling o216.parquet.\n: java.lang.UnsatisfiedLinkError: 'boolean org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(java.lang.String, int)'\r\n\tat org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(Native Method)\r\n\tat org.apache.hadoop.io.nativeio.NativeIO$Windows.access(NativeIO.java:817)\r\n\tat org.apache.hadoop.fs.FileUtil.canRead(FileUtil.java:1415)\r\n\tat org.apache.hadoop.fs.FileUtil.list(FileUtil.java:1620)\r\n\tat org.apache.hadoop.fs.RawLocalFileSystem.listStatus(RawLocalFileSystem.java:802)\r\n\tat org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2079)\r\n\tat org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2123)\r\n\tat org.apache.hadoop.fs.ChecksumFileSystem.listStatus(ChecksumFileSystem.java:1020)\r\n\tat org.apache.spark.util.HadoopFSUtils$.listLeafFiles(HadoopFSUtils.scala:218)\r\n\tat org.apache.spark.util.HadoopFSUtils$.$anonfun$parallelListLeafFilesInternal$1(HadoopFSUtils.scala:132)\r\n\tat scala.collection.immutable.List.map(List.scala:236)\r\n\tat scala.collection.immutable.List.map(List.scala:79)\r\n\tat org.apache.spark.util.HadoopFSUtils$.parallelListLeafFilesInternal(HadoopFSUtils.scala:122)\r\n\tat org.apache.spark.util.HadoopFSUtils$.parallelListLeafFiles(HadoopFSUtils.scala:72)\r\n\tat org.apache.spark.sql.execution.datasources.InMemoryFileIndex$.bulkListLeafFiles(InMemoryFileIndex.scala:179)\r\n\tat org.apache.spark.sql.execution.datasources.InMemoryFileIndex.listLeafFiles(InMemoryFileIndex.scala:135)\r\n\tat org.apache.spark.sql.execution.datasources.InMemoryFileIndex.refresh0(InMemoryFileIndex.scala:98)\r\n\tat org.apache.spark.sql.execution.datasources.InMemoryFileIndex.<init>(InMemoryFileIndex.scala:70)\r\n\tat org.apache.spark.sql.execution.datasources.DataSource.createInMemoryFileIndex(DataSource.scala:581)\r\n\tat org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:437)\r\n\tat org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1Bat"
+      },
+      "failure.json_sha256": "9ff8b01244e4e6421f1d57a53ae63e5d178b3c188c92cd9a388815375af6a628",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45"
+    },
+    {
+      "run": "pilot-20261022-03",
+      "retention": "removed generated pilot/failed data after final verification",
+      "manifest.json": {
+        "status": "validated_silver_core",
+        "publishable": false,
+        "not_complete": [
+          "skill extraction/evaluation",
+          "full geographic/entity resolution",
+          "graph export/import",
+          "API/UI integration",
+          "USD conversion"
+        ],
+        "source": {
+          "path": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_Data.parquet",
+          "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+          "revision": "679c3a17347ff6ce769d9bf510c122a087493cf6"
+        },
+        "run_id": "pilot-20261022-03",
+        "rules_version": "tinix-silver-core-v1",
+        "scope": "pilot",
+        "source_rows": 200,
+        "representative_contents": 200,
+        "files": {
+          "jobs.parquet": {
+            "format": "parquet_dataset",
+            "rows": 200,
+            "bytes": 511862,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 20,
+                "bytes": 59117,
+                "sha256": "f2fd06d62b5f4f39da0f28672150e8754802a5433519c2c89bf061724a479cd1"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 31,
+                "bytes": 72092,
+                "sha256": "5926a72c36d317b6758a4bb7e1e04b44cb657b8cdf4e164e3e333a94a92c7e5e"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 21,
+                "bytes": 56198,
+                "sha256": "03b832fca8d2bc604674c6b0bb15a83f7fd10647d6746adbc332e1806f585e23"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 26,
+                "bytes": 71895,
+                "sha256": "e0c89ca1aad45abbbb2d6d393a2e0836f46368e72ff4e3dd9c59035919d4c87a"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 25,
+                "bytes": 60688,
+                "sha256": "cfef3c8efe10bca4db132c4be8b9bad29f8e918f481979e174cf44b469f6666d"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 18,
+                "bytes": 57268,
+                "sha256": "4149123ab60249f8adf09e7f7b10d56b4f9aa3c1f041f9954ab64d9fad052302"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 30,
+                "bytes": 66303,
+                "sha256": "57e9a0fa1d526d7e4c0e98c90aa800c2c4032c0eb6eb2160c0aa3051d9c79b41"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 29,
+                "bytes": 68301,
+                "sha256": "800267707f1a98687c1337af1730fffe3daaa05ca7049ce2a6ec4c6cbfe0f988"
+              }
+            ],
+            "sha256": "a1a0657784e55f3f65c6c695b4f0a0e7ff7364b63fcafb9daa83748dcb7fabeb"
+          },
+          "lineage.parquet": {
+            "format": "parquet_dataset",
+            "rows": 200,
+            "bytes": 45212,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 8,
+                "bytes": 2614,
+                "sha256": "48b994fed5f69f4b1b7052312081211ab0924bdb756a3a3e7246d0d025ed5dd7"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 16,
+                "bytes": 2978,
+                "sha256": "e01c53e88b5077e0d1049e541820b33cc33228091bde5c596a4ef1e69b401a7b"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 9,
+                "bytes": 2675,
+                "sha256": "8d26fc737924ec6a8cf2b18da509385880b0a87a411aa50ae2b8466b1d0e64c5"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 10,
+                "bytes": 2719,
+                "sha256": "a92eafee773f25d5c436c1cd459fb58d31893f51a1cc2d6c21d539f1308748a5"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 13,
+                "bytes": 2847,
+                "sha256": "e1e4f8c0efb2a0ab96e99a06ffa8e187368f7bdf4f63d9dd034f924f2b889840"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 11,
+                "bytes": 2760,
+                "sha256": "816aa14813ba7283a674b184d77205f8f0c0598033c17da531352d7ea3685d70"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 13,
+                "bytes": 2848,
+                "sha256": "b354bbbcd76d6b69286bafb1112e7262e3aa5e7e6d84c3928be1e156ad836f9d"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 17,
+                "bytes": 3046,
+                "sha256": "47498c6d1781eb9cced30af49e5afaa5bc82df7af7254aed72535492beb93080"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 12,
+                "bytes": 2804,
+                "sha256": "33e9047db2747021f36a953065bb30b55e57910cb1484a29cedcd123c63ab5a5"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 15,
+                "bytes": 2933,
+                "sha256": "f4da1b5d54f3311f764035d91b71a3a09c64dbf3c994bf74110946602bd18e0a"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 12,
+                "bytes": 2804,
+                "sha256": "f65a3101d61f66d907759d3ebd31038b1dce42a457134e8041de1d29e68a3a89"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 16,
+                "bytes": 2975,
+                "sha256": "dde3f55ad6029edd9f19a482a02de4ff4e87cdc7f16facae8c60d745f27a9ca3"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 12,
+                "bytes": 2803,
+                "sha256": "17fe8cc1c87d849e08c51a6a158a9b19a066ecc70149bde27a324b219a5cbdb1"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 7,
+                "bytes": 2564,
+                "sha256": "c55d30c8e54bceda8f26252bbb5fc92612577cfa01cc53d8c2db67b664712c9e"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 17,
+                "bytes": 3041,
+                "sha256": "17967ab55b259f3395bf867bb1199308aa0eeff1fe0677b52b229a412d1b03fb"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 12,
+                "bytes": 2801,
+                "sha256": "44959e15361ebac8c61a20a0a74207b278543f56de5f90af41885593bbb4fcbb"
+              }
+            ],
+            "sha256": "7aa62fa0ab1558e2800e87b1addcdbf96a984457ade180183c4da76fea7f236f"
+          },
+          "quality.json": {
+            "sha256": "7678ddf8b8d335278606acca0d260029ef1cb8d702d945c591f8d5bbe674e619",
+            "bytes": 2267
+          },
+          "rules.json": {
+            "sha256": "2cedbf55ad2a2396752d5d0547d0507d7c6d251032536a7f3761d812f7b5123c",
+            "bytes": 4182
+          }
+        },
+        "raw_unchanged": true,
+        "database_written": false,
+        "spark_version": "4.2.0",
+        "python_version": "3.13.0",
+        "java_version": "17.0.19",
+        "writer": "PyArrow local worker partitions; driver receives metadata only",
+        "export_partitions": 8,
+        "scratch": "E:\\Hoc BigData\\bigdata\\bigdata\\build\\spark-temp\\pilot-20261022-03",
+        "duration_seconds": 89.896,
+        "completed_at": "2026-10-22T17:20:08.447439+07:00"
+      },
+      "manifest.json_sha256": "001dfa1512cb9719fd32c4744090291e1e58626c86534e8ace99e54becdc6438",
+      "quality.json": {
+        "rows_raw": 200,
+        "representative_contents": 200,
+        "duplicate_extra_rows": 0,
+        "counts": {
+          "jobs": 200,
+          "distinct_ids": 200,
+          "search_eligible": 200,
+          "source_rows_via_duplicates": 200
+        },
+        "lineage_rows": 200,
+        "dangling_lineage": 0,
+        "source_nulls": {
+          "id": 0,
+          "job_title": 0,
+          "company_name": 0,
+          "salary": 0,
+          "location": 0,
+          "job_type": 0,
+          "job_industry": 0,
+          "experience_level": 0,
+          "education_level": 0,
+          "job_position": 0,
+          "job_description": 0,
+          "benefits": 24,
+          "requirements": 48,
+          "year": 0
+        },
+        "representative_distributions": {
+          "year": [
+            {
+              "value": 2026,
+              "count": 200
+            }
+          ],
+          "normalized.salary.status": [
+            {
+              "value": "negotiable_or_unspecified",
+              "count": 97
+            },
+            {
+              "value": "range",
+              "count": 73
+            },
+            {
+              "value": "single_value",
+              "count": 29
+            },
+            {
+              "value": "unknown_currency",
+              "count": 1
+            }
+          ],
+          "normalized.salary.fx_status": [
+            {
+              "value": "not_applicable",
+              "count": 98
+            },
+            {
+              "value": "not_required",
+              "count": 97
+            },
+            {
+              "value": "pending_rate_confirmation",
+              "count": 5
+            }
+          ],
+          "normalized.salary.pay_period": [
+            {
+              "value": null,
+              "count": 200
+            }
+          ],
+          "normalized.locations.status": [
+            {
+              "value": "resolved_labels",
+              "count": 172
+            },
+            {
+              "value": "unresolved",
+              "count": 28
+            }
+          ],
+          "normalized.industries.status": [
+            {
+              "value": "mapped",
+              "count": 108
+            },
+            {
+              "value": "unresolved",
+              "count": 92
+            }
+          ],
+          "normalized.experience.status": [
+            {
+              "value": "lower_bound_from_label",
+              "count": 90
+            },
+            {
+              "value": "missing",
+              "count": 65
+            },
+            {
+              "value": "range",
+              "count": 33
+            },
+            {
+              "value": "unresolved",
+              "count": 7
+            },
+            {
+              "value": "upper_bound",
+              "count": 5
+            }
+          ]
+        }
+      },
+      "quality.json_sha256": "7678ddf8b8d335278606acca0d260029ef1cb8d702d945c591f8d5bbe674e619",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-silver-core-v1"
+      },
+      "run_started.json_sha256": "0e2ec496698a9d8e52fe98512138009d18a59a31d0a42a01bd045cf383479e45",
+      "rules.json": {
+        "version": "tinix-silver-core-v1",
+        "industry_aliases": {
+          "sales": [
+            "Bán hàng - Kinh doanh",
+            "Bán hàng – Kinh doanh",
+            "Nhân viên kinh doanh"
+          ],
+          "customer_service": [
+            "Chăm sóc khách hàng"
+          ],
+          "accounting": [
+            "Kế toán / Kiểm toán",
+            "Kế toán/Kiểm toán",
+            "Kế toán - Kiểm toán"
+          ],
+          "construction": [
+            "Xây dựng"
+          ],
+          "engineering": [
+            "Khoa học - Kỹ thuật"
+          ],
+          "education": [
+            "Giáo dục - Đào tạo"
+          ],
+          "software": [
+            "IT phần mềm",
+            "Công nghệ thông tin"
+          ],
+          "marketing": [
+            "Marketing - PR"
+          ],
+          "consulting": [
+            "Tư vấn"
+          ],
+          "manufacturing": [
+            "Sản xuất - Lắp ráp - Chế biến"
+          ],
+          "mechanical": [
+            "Cơ khí - Ô tô - Tự động hóa"
+          ],
+          "general_labor": [
+            "Lao động phổ thông"
+          ],
+          "other": [
+            "Nghề nghiệp khác"
+          ],
+          "finance": [
+            "Ngân hàng",
+            "Tài chính / Đầu tư",
+            "Tài chính - Đầu tư"
+          ],
+          "hr": [
+            "Nhân sự"
+          ]
+        },
+        "location_aliases": {
+          "hà nội": "Hà Nội",
+          "hồ chí minh": "Hồ Chí Minh",
+          "hải phòng": "Hải Phòng",
+          "đà nẵng": "Đà Nẵng",
+          "cần thơ": "Cần Thơ",
+          "thừa thiên huế": "Thừa Thiên Huế",
+          "huế": "Huế",
+          "an giang": "An Giang",
+          "bà rịa vũng tàu": "Bà Rịa Vũng Tàu",
+          "bắc giang": "Bắc Giang",
+          "bắc kạn": "Bắc Kạn",
+          "bạc liêu": "Bạc Liêu",
+          "bắc ninh": "Bắc Ninh",
+          "bến tre": "Bến Tre",
+          "bình định": "Bình Định",
+          "bình dương": "Bình Dương",
+          "bình phước": "Bình Phước",
+          "bình thuận": "Bình Thuận",
+          "cà mau": "Cà Mau",
+          "cao bằng": "Cao Bằng",
+          "đắk lắk": "Đắk Lắk",
+          "đắk nông": "Đắk Nông",
+          "điện biên": "Điện Biên",
+          "đồng nai": "Đồng Nai",
+          "đồng tháp": "Đồng Tháp",
+          "gia lai": "Gia Lai",
+          "hà giang": "Hà Giang",
+          "hà nam": "Hà Nam",
+          "hà tĩnh": "Hà Tĩnh",
+          "hải dương": "Hải Dương",
+          "hậu giang": "Hậu Giang",
+          "hòa bình": "Hòa Bình",
+          "hưng yên": "Hưng Yên",
+          "khánh hòa": "Khánh Hòa",
+          "kiên giang": "Kiên Giang",
+          "kon tum": "Kon Tum",
+          "lai châu": "Lai Châu",
+          "lâm đồng": "Lâm Đồng",
+          "lạng sơn": "Lạng Sơn",
+          "lào cai": "Lào Cai",
+          "long an": "Long An",
+          "nam định": "Nam Định",
+          "nghệ an": "Nghệ An",
+          "ninh bình": "Ninh Bình",
+          "ninh thuận": "Ninh Thuận",
+          "phú thọ": "Phú Thọ",
+          "phú yên": "Phú Yên",
+          "quảng bình": "Quảng Bình",
+          "quảng nam": "Quảng Nam",
+          "quảng ngãi": "Quảng Ngãi",
+          "quảng ninh": "Quảng Ninh",
+          "quảng trị": "Quảng Trị",
+          "sóc trăng": "Sóc Trăng",
+          "sơn la": "Sơn La",
+          "tây ninh": "Tây Ninh",
+          "thái bình": "Thái Bình",
+          "thái nguyên": "Thái Nguyên",
+          "thanh hóa": "Thanh Hóa",
+          "tiền giang": "Tiền Giang",
+          "trà vinh": "Trà Vinh",
+          "tuyên quang": "Tuyên Quang",
+          "vĩnh long": "Vĩnh Long",
+          "vĩnh phúc": "Vĩnh Phúc",
+          "yên bái": "Yên Bái",
+          "hcm": "Hồ Chí Minh",
+          "tp.hcm": "Hồ Chí Minh",
+          "tp hcm": "Hồ Chí Minh",
+          "tp. hồ chí minh": "Hồ Chí Minh",
+          "tp hồ chí minh": "Hồ Chí Minh",
+          "hanoi": "Hà Nội",
+          "ha noi": "Hà Nội",
+          "hn": "Hà Nội",
+          "bà rịa - vũng tàu": "Bà Rịa Vũng Tàu",
+          "bà rịa-vũng tàu": "Bà Rịa Vũng Tàu",
+          "hoà bình": "Hòa Bình",
+          "thanh hoá": "Thanh Hóa"
+        },
+        "location_separator": ";",
+        "location_codes": "internal historical source-label IDs, not official administrative codes",
+        "fx_policy": "USD preserved; conversion pending explicit rate confirmation",
+        "skill_policy": "not extracted in core run; no invented required/preferred/proficiency"
+      },
+      "rules.json_sha256": "2cedbf55ad2a2396752d5d0547d0507d7c6d251032536a7f3761d812f7b5123c"
+    },
+    {
+      "run": "enriched-pilot-20261022-01",
+      "retention": "removed generated pilot/failed data after final verification",
+      "manifest.json": {
+        "status": "validated_enriched_graph",
+        "scope": "pilot",
+        "publishable": false,
+        "ready_for_staging": false,
+        "database_written": false,
+        "rules_version": "tinix-enriched-v1",
+        "source_raw_sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+        "base": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04",
+        "base_manifest_sha256": "624005a6f04dc3628a2196ede06cf25c464022f5d51fd822a15b4240bae05313",
+        "lineage": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04\\lineage.parquet",
+        "rows": 300,
+        "files": {
+          "jobs.parquet": {
+            "format": "parquet_dataset",
+            "rows": 300,
+            "bytes": 622234,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 74,
+                "bytes": 144997,
+                "sha256": "79304b83ddbdc6fd60bc0dedf24dbac8dc04a2cf4435a970b54a679beb24547b"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 73,
+                "bytes": 162351,
+                "sha256": "a1805e39826ac4b5fbf08a27d78d1e2bb3d216b315cececfbfb3b9b0dcdf484b"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 71,
+                "bytes": 149452,
+                "sha256": "bb25a67dce065704d12f5928e05fc140a8f6a5638d58a7428c634c1db4abf58d"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 82,
+                "bytes": 165434,
+                "sha256": "80fd348ef4d76fc0d01819713db0ee0b0cdcdb2e738f3cbc55c53dec68758454"
+              }
+            ],
+            "sha256": "8696695bdc25035db9a78ca10818fe71bb82028ff9bfd4e5043640084d0457a5"
+          },
+          "vertices.parquet": {
+            "format": "parquet_dataset",
+            "rows": 713,
+            "bytes": 67756,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 55,
+                "bytes": 4655,
+                "sha256": "93aa2f0dec0ffeefe328c0f4ebefac4f07a6db0a013b957feec1687048ee9554"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 51,
+                "bytes": 4353,
+                "sha256": "00e266ecf708455a4e5292230e1a9d434e664320fab5c5f54a435314ae099ede"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 32,
+                "bytes": 3678,
+                "sha256": "5894b45cc50d3902287a6c973b5d7af35e48ef6f3f2401e10957a1c843ae8dd1"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 50,
+                "bytes": 4339,
+                "sha256": "d321792d53efb1e8ee4b3760074a448abe9fff99d56234319b9057c827dde2da"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 51,
+                "bytes": 4493,
+                "sha256": "6d19341a956365dc5ce0fcce438282a413e29e8ba276943cf47957508641709e"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 34,
+                "bytes": 3874,
+                "sha256": "5d6af336f5c9df59a47d04a0fa80e6e0739d1f2aad911a5b91967c32ed3136e0"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 47,
+                "bytes": 4167,
+                "sha256": "26b357f786be44c688e5358de659007ff54487fef8313e277040a838dbf89d9e"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 41,
+                "bytes": 4256,
+                "sha256": "7b5e501aecc528e2fdad3c671e8822166e54c84178982713b4fea725a5490a62"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 50,
+                "bytes": 4576,
+                "sha256": "f28b33ef2dbb91af8bfdfc3e1b042a657ce059b71cd657cfa2ac75133301ae0c"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 54,
+                "bytes": 4463,
+                "sha256": "f628598ad8843b9bc0f6c8a184b281387ad15c335ee875ce2a0d801aa5cef200"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 47,
+                "bytes": 4090,
+                "sha256": "e31784fc49bd26506ca62ed44d6fada2be63c89afb434909126aa965bb9bd09c"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 39,
+                "bytes": 3963,
+                "sha256": "84ce6523fae762bc721ac5516f5369e914481334916587266933aecbc85131ba"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 48,
+                "bytes": 4345,
+                "sha256": "1e21405a407e25c6295ea591d77c6581a217d50c27c00168b9eb4ea23998a7c6"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 40,
+                "bytes": 4159,
+                "sha256": "f0c01b9e652ec161f4923abe2e297652f339b930e146182ce5c5f8ed67f8cc5d"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 39,
+                "bytes": 4486,
+                "sha256": "5bcac1920ec46627af30a2e26c6b25eb5c79c24713f515525505c9cab736ac0e"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 35,
+                "bytes": 3859,
+                "sha256": "11e7c582a034ad09f385928c1fbe77e9f1d23e32984680d28bc7628b2480e0e7"
+              }
+            ],
+            "sha256": "2b25b5b891fdc3065fe71dd4fbeeec4359ef44818a1aea2366c60049d8e51f66"
+          },
+          "edges.parquet": {
+            "format": "parquet_dataset",
+            "rows": 1897,
+            "bytes": 128100,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 124,
+                "bytes": 8238,
+                "sha256": "16eb7d406597d23a437c14f0b21126c3303a2364d17337ffc4b6e05f9f373058"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 123,
+                "bytes": 8269,
+                "sha256": "1c23ba6f81fc5d0ec1f901a36f330b6fa9342901d927f3e7e4f03a3e73c2d72f"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 117,
+                "bytes": 7963,
+                "sha256": "383693a5e3fc512d13b73300180c7b45607b5a80718846546627ccdd3b523579"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 126,
+                "bytes": 8230,
+                "sha256": "3f2985a12716d437d54af53a1232a8c063cc52401237f268a4432c41ac892f7d"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 92,
+                "bytes": 6775,
+                "sha256": "db57ecb046985fa8a8cb64a4582b3df0e1b67bfa0039f914bcd4101d890fa64e"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 147,
+                "bytes": 9247,
+                "sha256": "716b11976318351ed3b6bd9a1b85c048ac9693cb6c8c4e6b8ad8124d1e421e76"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 107,
+                "bytes": 7453,
+                "sha256": "754d892e9c82048536c104d5be7830424e0559611b92a11ed815b507cb5ff796"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 106,
+                "bytes": 7381,
+                "sha256": "8d547febf241941600681b251e10bb67daee26bb57c7da2fe9d5d25e2b5a629a"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 113,
+                "bytes": 7781,
+                "sha256": "06bc02680c79d82f2de91fe4a1fc3bb18531003b3fd13ea9404ac40e8dd0690a"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 110,
+                "bytes": 7624,
+                "sha256": "56fa64782746a6ef8fa52720b89256248b9fa7c0e4218d76f6ae0e8d12664978"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 113,
+                "bytes": 7777,
+                "sha256": "bba2cb9814f4a3909525b61e2a8de7bbfd83fa7180014b59cd66b66686924a24"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 128,
+                "bytes": 8442,
+                "sha256": "b8474896b5ad555c5ae69c5583dd23b985c194bca26292e45c97559616125214"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 109,
+                "bytes": 7763,
+                "sha256": "27eebce45c39008128ebd136a6d09a40a9d0595fbfeb52a892f3ed7c8e69f069"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 132,
+                "bytes": 8580,
+                "sha256": "8819a3a7bebe0e8227c11a1ceb015221dc485b5dbb83c5515e8c8a396076d05d"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 115,
+                "bytes": 7736,
+                "sha256": "3bc709e97030aac259b0b8290c455d0b698572b9c6c92e04074d0a8c3078cc51"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 135,
+                "bytes": 8841,
+                "sha256": "57a298988de68af6974c999a8cf36251b38dc03aa3e442a602148985a86e8e30"
+              }
+            ],
+            "sha256": "672c0fd224eb448c46c10f7c6cdeed0d086ab4643ca13c812676601ea8422a31"
+          },
+          "quality.json": {
+            "sha256": "26bd5a06cabcf7177202f9e7fccaabf6d0270800ba0a7a6dfcbb6c08a7925c8a",
+            "bytes": 3126
+          },
+          "statistics.json": {
+            "sha256": "467d284f264d6070b83239c692eb972e2a4533eb032f83741de8616dfcb21514",
+            "bytes": 7147
+          },
+          "review_sample.json": {
+            "sha256": "29005c1fa5c11b608b3897b5d64e16513a32286f7aa11ee18846f9a3dda65d31",
+            "bytes": 45594
+          },
+          "rules.json": {
+            "sha256": "bcf2b36b704c716501a03e41b201a66ecfb96b0d6c7c604dda9c7ef2290b76dc",
+            "bytes": 11897
+          },
+          "profile_skill_adapter.json": {
+            "sha256": "eb9551dfd4df313b070fed9aa4479523013ba98bc9ffa754f31da7af2a1c422f",
+            "bytes": 351
+          }
+        },
+        "spark_version": "4.2.0",
+        "duration_seconds": 216.178,
+        "not_complete": [
+          "manual extraction accuracy evaluation",
+          "ArangoDB import/staging integration",
+          "API/UI adapter"
+        ]
+      },
+      "manifest.json_sha256": "60d097ea789ee34c5a892c44f4437112d8ea0c2b184133a662478d3cca8a5f44",
+      "quality.json": {
+        "scope": "pilot",
+        "denominator": 300,
+        "counts": {
+          "rows": 300,
+          "distinct_ids": 300,
+          "positive_skill_pairs": 982,
+          "jobs_with_skill_mentions": 268
+        },
+        "distributions": {
+          "normalized_v2.locations.status": [
+            {
+              "value": "resolved_explicit",
+              "count": 297
+            },
+            {
+              "value": "partial",
+              "count": 2
+            },
+            {
+              "value": "ambiguous",
+              "count": 1
+            }
+          ],
+          "normalized_v2.industries.status": [
+            {
+              "value": "mapped",
+              "count": 273
+            },
+            {
+              "value": "unresolved",
+              "count": 23
+            },
+            {
+              "value": "partial",
+              "count": 4
+            }
+          ],
+          "normalized_v2.salary.status": [
+            {
+              "value": "negotiable_or_unspecified",
+              "count": 163
+            },
+            {
+              "value": "range",
+              "count": 101
+            },
+            {
+              "value": "single_value",
+              "count": 34
+            },
+            {
+              "value": "unknown_currency",
+              "count": 2
+            }
+          ],
+          "normalized_v2.salary.pay_period": [
+            {
+              "value": null,
+              "count": 300
+            }
+          ],
+          "normalized_v2.salary.fx_status": [
+            {
+              "value": "not_applicable",
+              "count": 165
+            },
+            {
+              "value": "not_required",
+              "count": 128
+            },
+            {
+              "value": "pending_rate_confirmation",
+              "count": 7
+            }
+          ],
+          "normalized_v2.job_type.status": [
+            {
+              "value": "mapped",
+              "count": 278
+            },
+            {
+              "value": "missing",
+              "count": 22
+            }
+          ],
+          "normalized_v2.skill_status": [
+            {
+              "value": "dictionary_mentions_found",
+              "count": 268
+            },
+            {
+              "value": "no_positive_dictionary_match",
+              "count": 32
+            }
+          ]
+        },
+        "graph": {
+          "vertices": 713,
+          "edges": 1897,
+          "duplicate_vertices": 0,
+          "duplicate_edges": 0,
+          "missing_from": 0,
+          "missing_to": 0,
+          "invalid_vertex_keys": 0,
+          "nodes_by_collection": [
+            {
+              "value": "tn_jobs",
+              "count": 300
+            },
+            {
+              "value": "tn_company_labels",
+              "count": 247
+            },
+            {
+              "value": "tn_locations",
+              "count": 64
+            },
+            {
+              "value": "tn_skills",
+              "count": 63
+            },
+            {
+              "value": "tn_industries",
+              "count": 39
+            }
+          ],
+          "edges_by_collection": [
+            {
+              "value": "tn_job_skills",
+              "count": 982
+            },
+            {
+              "value": "tn_job_locations",
+              "count": 312
+            },
+            {
+              "value": "tn_job_industries",
+              "count": 303
+            },
+            {
+              "value": "tn_job_company_labels",
+              "count": 300
+            }
+          ]
+        },
+        "limitations": [
+          "rule-based extraction, no measured population precision/recall",
+          "no match is not no skill required",
+          "historical locations, no geocoding",
+          "source company labels are not verified companies",
+          "unknown recruitment status"
+        ]
+      },
+      "quality.json_sha256": "26bd5a06cabcf7177202f9e7fccaabf6d0270800ba0a7a6dfcbb6c08a7925c8a",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-enriched-v1"
+      },
+      "run_started.json_sha256": "f4432d8360d9861d536ebb281b27f7e8e48e363956c7f319fb12a5114131d424",
+      "rules.json": {
+        "version": "tinix-enriched-v1",
+        "regions": {
+          "ha noi": "Hà Nội",
+          "ho chi minh": "Hồ Chí Minh",
+          "hai phong": "Hải Phòng",
+          "da nang": "Đà Nẵng",
+          "can tho": "Cần Thơ",
+          "thua thien hue": "Thừa Thiên Huế",
+          "hue": "Huế",
+          "an giang": "An Giang",
+          "ba ria vung tau": "Bà Rịa Vũng Tàu",
+          "bac giang": "Bắc Giang",
+          "bac kan": "Bắc Kạn",
+          "bac lieu": "Bạc Liêu",
+          "bac ninh": "Bắc Ninh",
+          "ben tre": "Bến Tre",
+          "binh dinh": "Bình Định",
+          "binh duong": "Bình Dương",
+          "binh phuoc": "Bình Phước",
+          "binh thuan": "Bình Thuận",
+          "ca mau": "Cà Mau",
+          "cao bang": "Cao Bằng",
+          "dak lak": "Đắk Lắk",
+          "dak nong": "Đắk Nông",
+          "dien bien": "Điện Biên",
+          "dong nai": "Đồng Nai",
+          "dong thap": "Đồng Tháp",
+          "gia lai": "Gia Lai",
+          "ha giang": "Hà Giang",
+          "ha nam": "Hà Nam",
+          "ha tinh": "Hà Tĩnh",
+          "hai duong": "Hải Dương",
+          "hau giang": "Hậu Giang",
+          "hoa binh": "Hòa Bình",
+          "hung yen": "Hưng Yên",
+          "khanh hoa": "Khánh Hòa",
+          "kien giang": "Kiên Giang",
+          "kon tum": "Kon Tum",
+          "lai chau": "Lai Châu",
+          "lam dong": "Lâm Đồng",
+          "lang son": "Lạng Sơn",
+          "lao cai": "Lào Cai",
+          "long an": "Long An",
+          "nam dinh": "Nam Định",
+          "nghe an": "Nghệ An",
+          "ninh binh": "Ninh Bình",
+          "ninh thuan": "Ninh Thuận",
+          "phu tho": "Phú Thọ",
+          "phu yen": "Phú Yên",
+          "quang binh": "Quảng Bình",
+          "quang nam": "Quảng Nam",
+          "quang ngai": "Quảng Ngãi",
+          "quang ninh": "Quảng Ninh",
+          "quang tri": "Quảng Trị",
+          "soc trang": "Sóc Trăng",
+          "son la": "Sơn La",
+          "tay ninh": "Tây Ninh",
+          "thai binh": "Thái Bình",
+          "thai nguyen": "Thái Nguyên",
+          "thanh hoa": "Thanh Hóa",
+          "tien giang": "Tiền Giang",
+          "tra vinh": "Trà Vinh",
+          "tuyen quang": "Tuyên Quang",
+          "vinh long": "Vĩnh Long",
+          "vinh phuc": "Vĩnh Phúc",
+          "yen bai": "Yên Bái",
+          "hcm": "Hồ Chí Minh",
+          "tp.hcm": "Hồ Chí Minh",
+          "tp hcm": "Hồ Chí Minh",
+          "tp. ho chi minh": "Hồ Chí Minh",
+          "tp ho chi minh": "Hồ Chí Minh",
+          "hanoi": "Hà Nội",
+          "hn": "Hà Nội",
+          "ba ria - vung tau": "Bà Rịa Vũng Tàu",
+          "ba ria-vung tau": "Bà Rịa Vũng Tàu",
+          "tphcm": "Hồ Chí Minh",
+          "tp. hcm": "Hồ Chí Minh",
+          "sai gon": "Hồ Chí Minh"
+        },
+        "sectors": {
+          "sales": [
+            "Bán hàng - Kinh doanh",
+            "Bán hàng",
+            "Kinh doanh",
+            "Nhân viên kinh doanh",
+            "Phát triển thị trường",
+            "Kinh doanh/Bán hàng"
+          ],
+          "customer_service": [
+            "Chăm sóc khách hàng",
+            "Tư vấn dịch vụ khách hàng",
+            "Dịch vụ khách hàng"
+          ],
+          "accounting": [
+            "Kế toán",
+            "Kiểm toán",
+            "Kế toán - Kiểm toán"
+          ],
+          "construction": [
+            "Xây dựng"
+          ],
+          "engineering": [
+            "Khoa học - Kỹ thuật",
+            "Kỹ thuật",
+            "Tư vấn kỹ thuật"
+          ],
+          "education": [
+            "Giáo dục - Đào tạo",
+            "Giáo dục",
+            "Đào tạo"
+          ],
+          "software": [
+            "IT Phần mềm",
+            "Công nghệ thông tin",
+            "Việc làm IT",
+            "Software Engineering",
+            "Software Engineer",
+            "Backend Developer",
+            "Frontend Developer",
+            "Fullstack Developer",
+            "Mobile Developer",
+            "Software Testing",
+            "Manual Tester",
+            "Software Tester (Automation & Manual)",
+            "Software Design",
+            "Sales IT Phần mềm",
+            "Kinh doanh phần mềm"
+          ],
+          "marketing": [
+            "Marketing",
+            "PR",
+            "Quảng cáo",
+            "Marketing - PR",
+            "Tiếp thị",
+            "Tiếp thị - Quảng cáo",
+            "Thông tin - Truyền thông - Quảng cáo"
+          ],
+          "consulting": [
+            "Tư vấn"
+          ],
+          "manufacturing": [
+            "Sản xuất - Lắp ráp - Chế biến",
+            "Công nghiệp"
+          ],
+          "mechanical": [
+            "Cơ khí - Ô tô - Tự động hóa"
+          ],
+          "general_labor": [
+            "Lao động phổ thông"
+          ],
+          "other": [
+            "Nghề nghiệp khác"
+          ],
+          "finance": [
+            "Tài chính",
+            "Đầu tư",
+            "Tài chính - Đầu tư - Chứng Khoán",
+            "Chứng khoán",
+            "Tài chính - Đầu tư"
+          ],
+          "hr": [
+            "Nhân sự"
+          ],
+          "banking": [
+            "Ngân hàng"
+          ],
+          "translation": [
+            "Biên phiên dịch",
+            "Biên dịch",
+            "Phiên dịch"
+          ],
+          "administration": [
+            "Hành chính - Thư ký",
+            "Thư ký - Trợ lý",
+            "Hành chính - Văn phòng",
+            "Hành chính",
+            "Thư ký"
+          ],
+          "healthcare": [
+            "Y tế - Chăm sóc sức khỏe",
+            "Y tế",
+            "Chăm sóc sức khỏe",
+            "Y tế - Dược"
+          ],
+          "pharmaceutical": [
+            "Dược phẩm",
+            "Dược",
+            "Sinh học"
+          ],
+          "maintenance": [
+            "Vận hành - Bảo trì - Bảo dưỡng",
+            "Bảo trì",
+            "Bảo dưỡng"
+          ],
+          "electrical": [
+            "Điện - Điện tử - Điện lạnh",
+            "Điện",
+            "Điện tử",
+            "Điện lạnh"
+          ],
+          "hospitality": [
+            "Khách sạn - Nhà hàng - Du lịch",
+            "Khách sạn - Nhà hàng",
+            "Nhà hàng",
+            "Khách sạn",
+            "Du lịch"
+          ],
+          "retail": [
+            "Bán sỉ - Bán lẻ - Quản lý cửa hàng",
+            "Bán lẻ",
+            "Bán sỉ",
+            "Quản lý cửa hàng"
+          ],
+          "real_estate": [
+            "Bất động sản"
+          ],
+          "food": [
+            "Thực phẩm - Đồ uống",
+            "Công nghệ thực phẩm - Dinh dưỡng",
+            "Thực phẩm",
+            "Đồ uống"
+          ],
+          "transport": [
+            "Vận Tải - Lái xe - Giao nhận",
+            "Giao nhận",
+            "Vận chuyển",
+            "Kho bãi",
+            "Lái xe",
+            "Vận tải"
+          ],
+          "logistics": [
+            "Xuất Nhập Khẩu",
+            "Thu mua - Kho Vận - Chuỗi cung ứng",
+            "Thu mua",
+            "Kho vận",
+            "Chuỗi cung ứng",
+            "Logistics",
+            "Vật tư",
+            "Thiết bị",
+            "Mua hàng"
+          ],
+          "textile": [
+            "Dệt may - Da giày - Thời trang",
+            "Dệt may",
+            "Thời trang",
+            "Da giày"
+          ],
+          "architecture": [
+            "Kiến trúc - Thiết kế nội ngoại thất",
+            "Kiến trúc - Thiết kế nội thất",
+            "Kiến trúc"
+          ],
+          "legal": [
+            "Luật - Pháp Lý - Tuân thủ",
+            "Luật",
+            "Pháp luật",
+            "Pháp lý",
+            "Tuân thủ"
+          ],
+          "quality": [
+            "Quản lý tiêu chuẩn và chất lượng",
+            "QA-QC",
+            "Thẩm định",
+            "Giám định"
+          ],
+          "design": [
+            "Thiết kế - Sáng tạo nghệ thuật",
+            "Thiết kế - Mỹ thuật",
+            "Thiết kế đồ họa - Web",
+            "Thiết kế",
+            "Sáng tạo",
+            "Thiết kế đồ họa (Graphic Design)",
+            "Thiết kế đồ hoạ",
+            "Giao diện",
+            "Trải nghiệm"
+          ],
+          "project_management": [
+            "Quản lý dự án"
+          ],
+          "it_infrastructure": [
+            "IT Phần cứng - Mạng",
+            "IT Infrastructure and Operations",
+            "IT Helpdesk",
+            "IT support"
+          ],
+          "agriculture": [
+            "Nông - Lâm - Ngư nghiệp",
+            "Nông nghiệp",
+            "Lâm nghiệp",
+            "Ngư nghiệp"
+          ],
+          "beauty": [
+            "Làm đẹp",
+            "Thể lực",
+            "Spa"
+          ],
+          "insurance": [
+            "Bảo hiểm"
+          ],
+          "security": [
+            "An ninh - Bảo vệ",
+            "An ninh",
+            "Bảo vệ"
+          ]
+        },
+        "skills": {
+          "python": [
+            "Python"
+          ],
+          "sql": [
+            "SQL"
+          ],
+          "arango": [
+            "ArangoDB",
+            "Arango"
+          ],
+          "react": [
+            "React",
+            "ReactJS",
+            "React.js"
+          ],
+          "javascript": [
+            "JavaScript"
+          ],
+          "typescript": [
+            "TypeScript"
+          ],
+          "java": [
+            "Java"
+          ],
+          "csharp": [
+            "C#"
+          ],
+          "cpp": [
+            "C++"
+          ],
+          "dotnet": [
+            ".NET",
+            "ASP.NET"
+          ],
+          "nodejs": [
+            "Node.js",
+            "NodeJS"
+          ],
+          "html": [
+            "HTML",
+            "HTML5"
+          ],
+          "css": [
+            "CSS",
+            "CSS3"
+          ],
+          "git": [
+            "Git"
+          ],
+          "docker": [
+            "Docker"
+          ],
+          "kubernetes": [
+            "Kubernetes",
+            "K8s"
+          ],
+          "spark": [
+            "Apache Spark",
+            "PySpark"
+          ],
+          "excel": [
+            "Excel",
+            "Microsoft Excel",
+            "MS Excel"
+          ],
+          "word": [
+            "Microsoft Word",
+            "MS Word"
+          ],
+          "powerpoint": [
+            "PowerPoint"
+          ],
+          "office": [
+            "Microsoft Office",
+            "MS Office",
+            "tin học văn phòng"
+          ],
+          "power_bi": [
+            "Power BI",
+            "PowerBI"
+          ],
+          "tableau": [
+            "Tableau"
+          ],
+          "mysql": [
+            "MySQL"
+          ],
+          "postgresql": [
+            "PostgreSQL",
+            "Postgres"
+          ],
+          "mongodb": [
+            "MongoDB"
+          ],
+          "aws": [
+            "AWS",
+            "Amazon Web Services"
+          ],
+          "azure": [
+            "Azure"
+          ],
+          "linux": [
+            "Linux"
+          ],
+          "english": [
+            "tiếng Anh",
+            "English"
+          ],
+          "chinese": [
+            "tiếng Trung",
+            "Chinese",
+            "tiếng Hoa"
+          ],
+          "japanese": [
+            "tiếng Nhật",
+            "Japanese"
+          ],
+          "korean": [
+            "tiếng Hàn",
+            "Korean"
+          ],
+          "communication": [
+            "giao tiếp",
+            "communication skills"
+          ],
+          "teamwork": [
+            "làm việc nhóm",
+            "teamwork",
+            "team player"
+          ],
+          "negotiation": [
+            "đàm phán",
+            "negotiation"
+          ],
+          "presentation": [
+            "thuyết trình",
+            "presentation skills"
+          ],
+          "problem_solving": [
+            "giải quyết vấn đề",
+            "problem-solving",
+            "problem solving"
+          ],
+          "time_management": [
+            "quản lý thời gian",
+            "time management"
+          ],
+          "leadership": [
+            "lãnh đạo",
+            "leadership"
+          ],
+          "planning": [
+            "lập kế hoạch",
+            "planning skills"
+          ],
+          "autocad": [
+            "AutoCAD"
+          ],
+          "revit": [
+            "Revit"
+          ],
+          "solidworks": [
+            "SolidWorks"
+          ],
+          "photoshop": [
+            "Photoshop"
+          ],
+          "illustrator": [
+            "Adobe Illustrator"
+          ],
+          "figma": [
+            "Figma"
+          ],
+          "sap": [
+            "SAP"
+          ],
+          "erp": [
+            "ERP"
+          ],
+          "crm": [
+            "CRM"
+          ],
+          "salesforce": [
+            "Salesforce"
+          ],
+          "accounting_software": [
+            "phần mềm kế toán",
+            "accounting software"
+          ],
+          "misa": [
+            "MISA"
+          ],
+          "ifrs": [
+            "IFRS"
+          ],
+          "vas": [
+            "chuẩn mực kế toán Việt Nam",
+            "Vietnamese Accounting Standards"
+          ],
+          "iso9001": [
+            "ISO 9001",
+            "ISO9001"
+          ],
+          "haccp": [
+            "HACCP"
+          ],
+          "gmp": [
+            "GMP"
+          ],
+          "cnc": [
+            "CNC"
+          ],
+          "seo": [
+            "SEO"
+          ],
+          "google_ads": [
+            "Google Ads",
+            "Google Adwords"
+          ],
+          "facebook_ads": [
+            "Facebook Ads"
+          ],
+          "content_writing": [
+            "viết nội dung",
+            "content writing"
+          ]
+        },
+        "skill_relation": "mentions_skill, never required/preferred or proficiency",
+        "salary_period_policy": "explicit periods, including MONTH suffix; USD unconverted",
+        "location_policy": "semicolon/pipe separate segments; commas retained; ambiguous provinces not selected"
+      },
+      "rules.json_sha256": "bcf2b36b704c716501a03e41b201a66ecfb96b0d6c7c604dda9c7ef2290b76dc"
+    },
+    {
+      "run": "processed-20261022-01",
+      "retention": "removed generated pilot/failed data after final verification",
+      "manifest.json": {
+        "status": "validated_enriched_graph",
+        "scope": "full_source",
+        "publishable": false,
+        "ready_for_staging": true,
+        "database_written": false,
+        "rules_version": "tinix-enriched-v1",
+        "source_raw_sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+        "base": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04",
+        "base_manifest_sha256": "624005a6f04dc3628a2196ede06cf25c464022f5d51fd822a15b4240bae05313",
+        "lineage": "E:\\Hoc BigData\\bigdata\\bigdata\\DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04\\lineage.parquet",
+        "rows": 576595,
+        "files": {
+          "jobs.parquet": {
+            "format": "parquet_dataset",
+            "rows": 576595,
+            "bytes": 612372226,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 18015,
+                "bytes": 19162628,
+                "sha256": "45f90881d0590c42adb4ac189f5c176d9a56c6e0de9e91306aa1da41155fcc2d"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 17927,
+                "bytes": 18981026,
+                "sha256": "e614a2c4c57865b0950b394397db19d2319b8b98525ebd9cc941dcca14f9ea8c"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 18109,
+                "bytes": 19296939,
+                "sha256": "e2a3fcc652a732b21ae2f2eebd665dd016de427580025c6a742b96b04addb2b6"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 18147,
+                "bytes": 19344192,
+                "sha256": "ba1ba7826e432b9921838887559f9960f4175b1172247030a6a0e523ef1d4b25"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 18174,
+                "bytes": 19405528,
+                "sha256": "bed2fa53665b3b8f751d2049b19cdef1fa6beefad6870822358737cf7c034f61"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 18007,
+                "bytes": 19151292,
+                "sha256": "fb89580117c160990e461cd5311d2a1829064d091744efea006f3d6f168dac9c"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 18016,
+                "bytes": 19092247,
+                "sha256": "445fad28284e23fd02a64ce406c03e15186696a76e3849daaae56661257af8bc"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 18156,
+                "bytes": 19279121,
+                "sha256": "afba840b76f5b47c77bdf8884286655374afc6ca83525d5dead57c25c0d6864d"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 18014,
+                "bytes": 19131599,
+                "sha256": "a0ce89dca228fbcd0969f6a2507685f2a4861700dc0543ce601d6f80c5391652"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 17993,
+                "bytes": 19196175,
+                "sha256": "a9004a5eb4143d9af617926922af9afd7f5159d95446588c3168c93543842a84"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 17872,
+                "bytes": 18917097,
+                "sha256": "e4f6308dee161947100bdcd14cff2b1382c7bbc7208ec6ec2c704ccd9401961d"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 18207,
+                "bytes": 19267203,
+                "sha256": "be6beb076509a02f0a39ae37364ba95e99a49e982898118960ce9e1bad25068b"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 17817,
+                "bytes": 18808116,
+                "sha256": "8bc6f6b7d425dde97a5534b412d138f3f53b9aed9ca13131ae7c258ed02c9bc1"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 18264,
+                "bytes": 19472812,
+                "sha256": "9c5550e1e58e45fb65be303b626fa4f401617fe038f55441fe388302915b7afd"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 17949,
+                "bytes": 19039812,
+                "sha256": "84dd5b187e5abf5d7edf6aadb32df848264292af8d80684819623c81537d713e"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 17934,
+                "bytes": 18987932,
+                "sha256": "239c0dccfae817291075004f0522f75c6f10cba4b734b8ffc1722baab23b529b"
+              },
+              {
+                "name": "part-00016.parquet",
+                "rows": 18147,
+                "bytes": 19294412,
+                "sha256": "d2cc8cc317ccc1359acacb094cd902ad55e851c87c53cdf8110ba3baf4c56229"
+              },
+              {
+                "name": "part-00017.parquet",
+                "rows": 17924,
+                "bytes": 19010617,
+                "sha256": "2aa6c92c1716c35cfac4cd11d009eb6da304ee655b2a02ae833ad1af5782046c"
+              },
+              {
+                "name": "part-00018.parquet",
+                "rows": 17808,
+                "bytes": 18894391,
+                "sha256": "114ae926fe751da362a4adfa588642407c8919062b85845ab1c303399da292f2"
+              },
+              {
+                "name": "part-00019.parquet",
+                "rows": 17926,
+                "bytes": 19039049,
+                "sha256": "b72993692222885b1b9a86b410a3a5f06590102968451232336c8509232db85e"
+              },
+              {
+                "name": "part-00020.parquet",
+                "rows": 17857,
+                "bytes": 18901040,
+                "sha256": "19fbffe896d3164db780ca619b85ee3150b4944b72ff0f8cb7d7129c4a1a9242"
+              },
+              {
+                "name": "part-00021.parquet",
+                "rows": 17833,
+                "bytes": 18950470,
+                "sha256": "c530af1a86dec25bcce41006492cee0c4b27db03c9260957b6cce9801772c177"
+              },
+              {
+                "name": "part-00022.parquet",
+                "rows": 18019,
+                "bytes": 19171128,
+                "sha256": "6dca8ad5f0001528c8426cc8d0a7786563f2ddc3de8c85ff16d2d1153b3a6818"
+              },
+              {
+                "name": "part-00023.parquet",
+                "rows": 17958,
+                "bytes": 18967487,
+                "sha256": "2e9942337dcdd54c048b59085f2c47b8bdd36c4afb087ab6da8c09f8792913f0"
+              },
+              {
+                "name": "part-00024.parquet",
+                "rows": 18059,
+                "bytes": 19172899,
+                "sha256": "aca4c7c860f635c937b3cec42a4ac549b2b508f1212867ff93ffdecf768fbee4"
+              },
+              {
+                "name": "part-00025.parquet",
+                "rows": 17892,
+                "bytes": 19046364,
+                "sha256": "a01b8bd157aaff30cfbbf0e171be4ba672498fd2330ce7c43994c4a57ac1b543"
+              },
+              {
+                "name": "part-00026.parquet",
+                "rows": 17960,
+                "bytes": 19121868,
+                "sha256": "aca10d617ea5623aa3f4597e084c14be9c0e9484dee766eb5db86681eb1b7223"
+              },
+              {
+                "name": "part-00027.parquet",
+                "rows": 18057,
+                "bytes": 19172773,
+                "sha256": "92b3ecfa4c9eff1a8646d83bcec298864e5cf99ef1eeb32cea14b423a173d10e"
+              },
+              {
+                "name": "part-00028.parquet",
+                "rows": 17965,
+                "bytes": 19089533,
+                "sha256": "7b70fae628c7e091a817848e3de36216feac39c96f014c565ab89be189354999"
+              },
+              {
+                "name": "part-00029.parquet",
+                "rows": 18292,
+                "bytes": 19467255,
+                "sha256": "d087b207f3bef06400f8799ee77654c3e8df02b12d37b6d00ba01858674e6efd"
+              },
+              {
+                "name": "part-00030.parquet",
+                "rows": 18213,
+                "bytes": 19323528,
+                "sha256": "5ba42a93005cb3aef2cb676b2ca41a7712bc482ed837559bb6921cf7eb10ad54"
+              },
+              {
+                "name": "part-00031.parquet",
+                "rows": 18084,
+                "bytes": 19215693,
+                "sha256": "5790ad665aa76435b478732acdfcf14abd79f592954f81b5cabd74cf8ca92270"
+              }
+            ],
+            "sha256": "daaeef68979cd2debda830b73d47e8170b7129b1b3cd82853d3841beaae0a001"
+          },
+          "vertices.parquet": {
+            "format": "parquet_dataset",
+            "rows": 685958,
+            "bytes": 20028830,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 43211,
+                "bytes": 1262931,
+                "sha256": "a19b7f44cfeddbcd2f954f78846e9c333f191c5b2ad975d024cbf3c3d8973973"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 42813,
+                "bytes": 1250730,
+                "sha256": "986a7340f5248553c6560e77d984411852d679296510445c16df74521a2b1108"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 42977,
+                "bytes": 1253526,
+                "sha256": "a6a511e374b79c1c960967666506091639a417b5e73cef5ffd530ce2767e0d8b"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 42835,
+                "bytes": 1247202,
+                "sha256": "3e0b18d5507cc9c9ec349aa4d8c4e1826ec750e63c6df1c98c6d9fe30f61eaba"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 42837,
+                "bytes": 1254469,
+                "sha256": "10cd1fd143186f275a4d23e91e574d9639b82e8e1bdab358e22efeadbdfbdbaa"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 42791,
+                "bytes": 1248902,
+                "sha256": "b8d327b522d181f7db6f27678c1302cd759c78b8ac725379f03508436a42945f"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 42908,
+                "bytes": 1250024,
+                "sha256": "95c76424beb915600c6794e06241ed409f5a9c0e000f0b46937b569648d3ea8f"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 42410,
+                "bytes": 1234048,
+                "sha256": "1182cd98df2b0c5c038e872f56b6c9b227c933de166ff82ed8f8763845e04988"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 43046,
+                "bytes": 1261533,
+                "sha256": "a19016ccf09fedafe662c770ba94812d3dfd0a9c07f34941b0b506f9c150bdaf"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 43007,
+                "bytes": 1259009,
+                "sha256": "7cfce0bae46b786b3dbcb493258256a6f832bbd554e520b21bedcec76c7ce4e0"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 43073,
+                "bytes": 1261038,
+                "sha256": "ecb74b2c6686fe73b6e2890708933d23553f797c1b573ec31aad588fd34cef92"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 42714,
+                "bytes": 1247537,
+                "sha256": "72c2bf6e6bd6e1fa52c8123af28f470d16526be2f0aa98a21648694fdd91e433"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 42748,
+                "bytes": 1247403,
+                "sha256": "831a959c04a8bc756eb52487f3213c6a5562fc10a94355db09a0d3137a986e3b"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 42958,
+                "bytes": 1252812,
+                "sha256": "fc66ef15be24ab943113961e3810f5fdaa9effecacc31da9addfac7f08b23ea3"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 42860,
+                "bytes": 1246732,
+                "sha256": "c1bdb42b95f4006461d930f0de28e55dca2b0c7fc94606df45dc9bdf8d1de07c"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 42770,
+                "bytes": 1250934,
+                "sha256": "9ef5e3467c30dfd8274fb75329096034e3f0068c34a857cfd74aa74ab9b49352"
+              }
+            ],
+            "sha256": "a8e189fa04f383080e653bc441f4dd810b311525f85c30d8e0fdf4a14f9d0b20"
+          },
+          "edges.parquet": {
+            "format": "parquet_dataset",
+            "rows": 2796346,
+            "bytes": 127286686,
+            "parts": [
+              {
+                "name": "part-00000.parquet",
+                "rows": 174982,
+                "bytes": 7963076,
+                "sha256": "7e8929a831d83dae2eec9617c3a9a2e722f1370e4ec49dd7b7be172d09f5109e"
+              },
+              {
+                "name": "part-00001.parquet",
+                "rows": 175071,
+                "bytes": 7967966,
+                "sha256": "4cd5ef2533684bd897b6d223e9b6eb0a372a26809c7a4f181800dd2c6107860d"
+              },
+              {
+                "name": "part-00002.parquet",
+                "rows": 174837,
+                "bytes": 7962760,
+                "sha256": "7b00a2112f8e4634fa00ba272d763585a5326c0cb20d8c5ab92a4972f8bf794a"
+              },
+              {
+                "name": "part-00003.parquet",
+                "rows": 174936,
+                "bytes": 7970439,
+                "sha256": "e8ad8100a1b0b5acaf108aed1025b0ced82fa1056123b3da4960730cccd95350"
+              },
+              {
+                "name": "part-00004.parquet",
+                "rows": 174505,
+                "bytes": 7943037,
+                "sha256": "b03415eb53360cd1c758f3517121983358c10ec2a83bb56360582d5b6f259f43"
+              },
+              {
+                "name": "part-00005.parquet",
+                "rows": 174796,
+                "bytes": 7951375,
+                "sha256": "ebcf2394e810905296bd818029c2b0ede0f77be34f3635ee860ce55bcd064d92"
+              },
+              {
+                "name": "part-00006.parquet",
+                "rows": 175163,
+                "bytes": 7974501,
+                "sha256": "2317fb1736e2f3f81c1f6658161bc481179c01f3d8d6750318998ef6aa75876c"
+              },
+              {
+                "name": "part-00007.parquet",
+                "rows": 174693,
+                "bytes": 7953015,
+                "sha256": "884b6ae67771d4619d8af631030d55b7576eff6b83f9a7d2017093ba5649298f"
+              },
+              {
+                "name": "part-00008.parquet",
+                "rows": 175573,
+                "bytes": 7997500,
+                "sha256": "320eda79fbf14099525ba75e19b57fb22ab4df8d9b52a3ff26af10897bd378c9"
+              },
+              {
+                "name": "part-00009.parquet",
+                "rows": 174963,
+                "bytes": 7950690,
+                "sha256": "4b770ec2c875beb021dc6ff91e45df694e325ba01113e380e7020bcc0353d232"
+              },
+              {
+                "name": "part-00010.parquet",
+                "rows": 174242,
+                "bytes": 7936916,
+                "sha256": "3c7d37204e88a3745621b0ee4cfac1ce94aa0ffd90e6379f8b059425309fda43"
+              },
+              {
+                "name": "part-00011.parquet",
+                "rows": 174534,
+                "bytes": 7933196,
+                "sha256": "13f106cc61c972f429bb2bae298d3aa96ce18fe8cad8250cdcfc69c470088c19"
+              },
+              {
+                "name": "part-00012.parquet",
+                "rows": 174536,
+                "bytes": 7954482,
+                "sha256": "3c2ecec5ae98242c23e5a141754cf643c6d7787f87f13dcab39b43d88a6b77a0"
+              },
+              {
+                "name": "part-00013.parquet",
+                "rows": 174471,
+                "bytes": 7936575,
+                "sha256": "e21f8b99292491c29cf1c286058052cb0bd65f6bb6f399c9183fd84c3d93b942"
+              },
+              {
+                "name": "part-00014.parquet",
+                "rows": 174374,
+                "bytes": 7944243,
+                "sha256": "9fae4aa59eedeca9042b81b390e707dc6f3b8166c33080b7da65268b9b405e2a"
+              },
+              {
+                "name": "part-00015.parquet",
+                "rows": 174670,
+                "bytes": 7946915,
+                "sha256": "67e1c6eb30b0a781a918e20a6a2e66faac969919639a543e2a75054328309d94"
+              }
+            ],
+            "sha256": "9e5b1d545d4e6c1a3fc6c9b10190b295e4d3b308ab744fe2ec02714f48463fcc"
+          },
+          "quality.json": {
+            "sha256": "6dd510b7f4eae3fd58a81d3bddeb52b9bbf4aa7dd14b55f05a940179965ecafe",
+            "bytes": 4401
+          },
+          "statistics.json": {
+            "sha256": "3f4a5e8c9ce97b8c1d2a4a59b13bca726d0af9456ce843cce8f0bf079746358e",
+            "bytes": 12227
+          },
+          "review_sample.json": {
+            "sha256": "23190d20f3126ed193c6d4566de8f4fb74452631622d063a2c241eadc9cd284d",
+            "bytes": 154474
+          },
+          "rules.json": {
+            "sha256": "bcf2b36b704c716501a03e41b201a66ecfb96b0d6c7c604dda9c7ef2290b76dc",
+            "bytes": 11897
+          },
+          "profile_skill_adapter.json": {
+            "sha256": "eb9551dfd4df313b070fed9aa4479523013ba98bc9ffa754f31da7af2a1c422f",
+            "bytes": 351
+          }
+        },
+        "spark_version": "4.2.0",
+        "duration_seconds": 573.713,
+        "not_complete": [
+          "manual extraction accuracy evaluation",
+          "ArangoDB import/staging integration",
+          "API/UI adapter"
+        ]
+      },
+      "manifest.json_sha256": "dfc2262c3f346b7ede510e2330072e6d747513b412a28faee7bc126301295897",
+      "quality.json": {
+        "scope": "full_representative_contents",
+        "denominator": 576595,
+        "counts": {
+          "rows": 576595,
+          "distinct_ids": 576595,
+          "positive_skill_pairs": 996073,
+          "jobs_with_skill_mentions": 420048
+        },
+        "distributions": {
+          "normalized_v2.locations.status": [
+            {
+              "value": "resolved_explicit",
+              "count": 266255
+            },
+            {
+              "value": "partial",
+              "count": 242874
+            },
+            {
+              "value": "unresolved",
+              "count": 48076
+            },
+            {
+              "value": "ambiguous",
+              "count": 19381
+            },
+            {
+              "value": "missing",
+              "count": 9
+            }
+          ],
+          "normalized_v2.industries.status": [
+            {
+              "value": "mapped",
+              "count": 539606
+            },
+            {
+              "value": "missing",
+              "count": 24211
+            },
+            {
+              "value": "partial",
+              "count": 10143
+            },
+            {
+              "value": "unresolved",
+              "count": 2635
+            }
+          ],
+          "normalized_v2.salary.status": [
+            {
+              "value": "range",
+              "count": 554735
+            },
+            {
+              "value": "negotiable_or_unspecified",
+              "count": 8907
+            },
+            {
+              "value": "nonpositive_bound",
+              "count": 7487
+            },
+            {
+              "value": "unknown_currency",
+              "count": 2114
+            },
+            {
+              "value": "single_value",
+              "count": 2006
+            },
+            {
+              "value": "unresolved",
+              "count": 939
+            },
+            {
+              "value": "one_sided",
+              "count": 346
+            },
+            {
+              "value": "ambiguous_bounds",
+              "count": 52
+            },
+            {
+              "value": "reversed_bounds",
+              "count": 5
+            },
+            {
+              "value": "ambiguous_separators",
+              "count": 2
+            },
+            {
+              "value": "ambiguous_period",
+              "count": 1
+            },
+            {
+              "value": "missing",
+              "count": 1
+            }
+          ],
+          "normalized_v2.salary.pay_period": [
+            {
+              "value": null,
+              "count": 537004
+            },
+            {
+              "value": "month",
+              "count": 39508
+            },
+            {
+              "value": "day",
+              "count": 45
+            },
+            {
+              "value": "hour",
+              "count": 37
+            },
+            {
+              "value": "year",
+              "count": 1
+            }
+          ],
+          "normalized_v2.salary.fx_status": [
+            {
+              "value": "not_required",
+              "count": 556901
+            },
+            {
+              "value": "not_applicable",
+              "count": 19508
+            },
+            {
+              "value": "pending_rate_confirmation",
+              "count": 186
+            }
+          ],
+          "normalized_v2.job_type.status": [
+            {
+              "value": "mapped",
+              "count": 564023
+            },
+            {
+              "value": "unresolved",
+              "count": 8741
+            },
+            {
+              "value": "missing",
+              "count": 3831
+            }
+          ],
+          "normalized_v2.skill_status": [
+            {
+              "value": "dictionary_mentions_found",
+              "count": 420048
+            },
+            {
+              "value": "no_positive_dictionary_match",
+              "count": 156547
+            }
+          ]
+        },
+        "graph": {
+          "vertices": 685958,
+          "edges": 2796346,
+          "duplicate_vertices": 0,
+          "duplicate_edges": 0,
+          "missing_from": 0,
+          "missing_to": 0,
+          "invalid_vertex_keys": 0,
+          "nodes_by_collection": [
+            {
+              "value": "tn_jobs",
+              "count": 576595
+            },
+            {
+              "value": "tn_company_labels",
+              "count": 109197
+            },
+            {
+              "value": "tn_locations",
+              "count": 64
+            },
+            {
+              "value": "tn_skills",
+              "count": 63
+            },
+            {
+              "value": "tn_industries",
+              "count": 39
+            }
+          ],
+          "edges_by_collection": [
+            {
+              "value": "tn_job_skills",
+              "count": 996073
+            },
+            {
+              "value": "tn_job_industries",
+              "count": 691160
+            },
+            {
+              "value": "tn_job_company_labels",
+              "count": 576489
+            },
+            {
+              "value": "tn_job_locations",
+              "count": 532624
+            }
+          ]
+        },
+        "limitations": [
+          "rule-based extraction, no measured population precision/recall",
+          "no match is not no skill required",
+          "historical locations, no geocoding",
+          "source company labels are not verified companies",
+          "unknown recruitment status"
+        ]
+      },
+      "quality.json_sha256": "6dd510b7f4eae3fd58a81d3bddeb52b9bbf4aa7dd14b55f05a940179965ecafe",
+      "run_started.json": {
+        "status": "started",
+        "rules_version": "tinix-enriched-v1"
+      },
+      "run_started.json_sha256": "f4432d8360d9861d536ebb281b27f7e8e48e363956c7f319fb12a5114131d424",
+      "rules.json": {
+        "version": "tinix-enriched-v1",
+        "regions": {
+          "ha noi": "Hà Nội",
+          "ho chi minh": "Hồ Chí Minh",
+          "hai phong": "Hải Phòng",
+          "da nang": "Đà Nẵng",
+          "can tho": "Cần Thơ",
+          "thua thien hue": "Thừa Thiên Huế",
+          "hue": "Huế",
+          "an giang": "An Giang",
+          "ba ria vung tau": "Bà Rịa Vũng Tàu",
+          "bac giang": "Bắc Giang",
+          "bac kan": "Bắc Kạn",
+          "bac lieu": "Bạc Liêu",
+          "bac ninh": "Bắc Ninh",
+          "ben tre": "Bến Tre",
+          "binh dinh": "Bình Định",
+          "binh duong": "Bình Dương",
+          "binh phuoc": "Bình Phước",
+          "binh thuan": "Bình Thuận",
+          "ca mau": "Cà Mau",
+          "cao bang": "Cao Bằng",
+          "dak lak": "Đắk Lắk",
+          "dak nong": "Đắk Nông",
+          "dien bien": "Điện Biên",
+          "dong nai": "Đồng Nai",
+          "dong thap": "Đồng Tháp",
+          "gia lai": "Gia Lai",
+          "ha giang": "Hà Giang",
+          "ha nam": "Hà Nam",
+          "ha tinh": "Hà Tĩnh",
+          "hai duong": "Hải Dương",
+          "hau giang": "Hậu Giang",
+          "hoa binh": "Hòa Bình",
+          "hung yen": "Hưng Yên",
+          "khanh hoa": "Khánh Hòa",
+          "kien giang": "Kiên Giang",
+          "kon tum": "Kon Tum",
+          "lai chau": "Lai Châu",
+          "lam dong": "Lâm Đồng",
+          "lang son": "Lạng Sơn",
+          "lao cai": "Lào Cai",
+          "long an": "Long An",
+          "nam dinh": "Nam Định",
+          "nghe an": "Nghệ An",
+          "ninh binh": "Ninh Bình",
+          "ninh thuan": "Ninh Thuận",
+          "phu tho": "Phú Thọ",
+          "phu yen": "Phú Yên",
+          "quang binh": "Quảng Bình",
+          "quang nam": "Quảng Nam",
+          "quang ngai": "Quảng Ngãi",
+          "quang ninh": "Quảng Ninh",
+          "quang tri": "Quảng Trị",
+          "soc trang": "Sóc Trăng",
+          "son la": "Sơn La",
+          "tay ninh": "Tây Ninh",
+          "thai binh": "Thái Bình",
+          "thai nguyen": "Thái Nguyên",
+          "thanh hoa": "Thanh Hóa",
+          "tien giang": "Tiền Giang",
+          "tra vinh": "Trà Vinh",
+          "tuyen quang": "Tuyên Quang",
+          "vinh long": "Vĩnh Long",
+          "vinh phuc": "Vĩnh Phúc",
+          "yen bai": "Yên Bái",
+          "hcm": "Hồ Chí Minh",
+          "tp.hcm": "Hồ Chí Minh",
+          "tp hcm": "Hồ Chí Minh",
+          "tp. ho chi minh": "Hồ Chí Minh",
+          "tp ho chi minh": "Hồ Chí Minh",
+          "hanoi": "Hà Nội",
+          "hn": "Hà Nội",
+          "ba ria - vung tau": "Bà Rịa Vũng Tàu",
+          "ba ria-vung tau": "Bà Rịa Vũng Tàu",
+          "tphcm": "Hồ Chí Minh",
+          "tp. hcm": "Hồ Chí Minh",
+          "sai gon": "Hồ Chí Minh"
+        },
+        "sectors": {
+          "sales": [
+            "Bán hàng - Kinh doanh",
+            "Bán hàng",
+            "Kinh doanh",
+            "Nhân viên kinh doanh",
+            "Phát triển thị trường",
+            "Kinh doanh/Bán hàng"
+          ],
+          "customer_service": [
+            "Chăm sóc khách hàng",
+            "Tư vấn dịch vụ khách hàng",
+            "Dịch vụ khách hàng"
+          ],
+          "accounting": [
+            "Kế toán",
+            "Kiểm toán",
+            "Kế toán - Kiểm toán"
+          ],
+          "construction": [
+            "Xây dựng"
+          ],
+          "engineering": [
+            "Khoa học - Kỹ thuật",
+            "Kỹ thuật",
+            "Tư vấn kỹ thuật"
+          ],
+          "education": [
+            "Giáo dục - Đào tạo",
+            "Giáo dục",
+            "Đào tạo"
+          ],
+          "software": [
+            "IT Phần mềm",
+            "Công nghệ thông tin",
+            "Việc làm IT",
+            "Software Engineering",
+            "Software Engineer",
+            "Backend Developer",
+            "Frontend Developer",
+            "Fullstack Developer",
+            "Mobile Developer",
+            "Software Testing",
+            "Manual Tester",
+            "Software Tester (Automation & Manual)",
+            "Software Design",
+            "Sales IT Phần mềm",
+            "Kinh doanh phần mềm"
+          ],
+          "marketing": [
+            "Marketing",
+            "PR",
+            "Quảng cáo",
+            "Marketing - PR",
+            "Tiếp thị",
+            "Tiếp thị - Quảng cáo",
+            "Thông tin - Truyền thông - Quảng cáo"
+          ],
+          "consulting": [
+            "Tư vấn"
+          ],
+          "manufacturing": [
+            "Sản xuất - Lắp ráp - Chế biến",
+            "Công nghiệp"
+          ],
+          "mechanical": [
+            "Cơ khí - Ô tô - Tự động hóa"
+          ],
+          "general_labor": [
+            "Lao động phổ thông"
+          ],
+          "other": [
+            "Nghề nghiệp khác"
+          ],
+          "finance": [
+            "Tài chính",
+            "Đầu tư",
+            "Tài chính - Đầu tư - Chứng Khoán",
+            "Chứng khoán",
+            "Tài chính - Đầu tư"
+          ],
+          "hr": [
+            "Nhân sự"
+          ],
+          "banking": [
+            "Ngân hàng"
+          ],
+          "translation": [
+            "Biên phiên dịch",
+            "Biên dịch",
+            "Phiên dịch"
+          ],
+          "administration": [
+            "Hành chính - Thư ký",
+            "Thư ký - Trợ lý",
+            "Hành chính - Văn phòng",
+            "Hành chính",
+            "Thư ký"
+          ],
+          "healthcare": [
+            "Y tế - Chăm sóc sức khỏe",
+            "Y tế",
+            "Chăm sóc sức khỏe",
+            "Y tế - Dược"
+          ],
+          "pharmaceutical": [
+            "Dược phẩm",
+            "Dược",
+            "Sinh học"
+          ],
+          "maintenance": [
+            "Vận hành - Bảo trì - Bảo dưỡng",
+            "Bảo trì",
+            "Bảo dưỡng"
+          ],
+          "electrical": [
+            "Điện - Điện tử - Điện lạnh",
+            "Điện",
+            "Điện tử",
+            "Điện lạnh"
+          ],
+          "hospitality": [
+            "Khách sạn - Nhà hàng - Du lịch",
+            "Khách sạn - Nhà hàng",
+            "Nhà hàng",
+            "Khách sạn",
+            "Du lịch"
+          ],
+          "retail": [
+            "Bán sỉ - Bán lẻ - Quản lý cửa hàng",
+            "Bán lẻ",
+            "Bán sỉ",
+            "Quản lý cửa hàng"
+          ],
+          "real_estate": [
+            "Bất động sản"
+          ],
+          "food": [
+            "Thực phẩm - Đồ uống",
+            "Công nghệ thực phẩm - Dinh dưỡng",
+            "Thực phẩm",
+            "Đồ uống"
+          ],
+          "transport": [
+            "Vận Tải - Lái xe - Giao nhận",
+            "Giao nhận",
+            "Vận chuyển",
+            "Kho bãi",
+            "Lái xe",
+            "Vận tải"
+          ],
+          "logistics": [
+            "Xuất Nhập Khẩu",
+            "Thu mua - Kho Vận - Chuỗi cung ứng",
+            "Thu mua",
+            "Kho vận",
+            "Chuỗi cung ứng",
+            "Logistics",
+            "Vật tư",
+            "Thiết bị",
+            "Mua hàng"
+          ],
+          "textile": [
+            "Dệt may - Da giày - Thời trang",
+            "Dệt may",
+            "Thời trang",
+            "Da giày"
+          ],
+          "architecture": [
+            "Kiến trúc - Thiết kế nội ngoại thất",
+            "Kiến trúc - Thiết kế nội thất",
+            "Kiến trúc"
+          ],
+          "legal": [
+            "Luật - Pháp Lý - Tuân thủ",
+            "Luật",
+            "Pháp luật",
+            "Pháp lý",
+            "Tuân thủ"
+          ],
+          "quality": [
+            "Quản lý tiêu chuẩn và chất lượng",
+            "QA-QC",
+            "Thẩm định",
+            "Giám định"
+          ],
+          "design": [
+            "Thiết kế - Sáng tạo nghệ thuật",
+            "Thiết kế - Mỹ thuật",
+            "Thiết kế đồ họa - Web",
+            "Thiết kế",
+            "Sáng tạo",
+            "Thiết kế đồ họa (Graphic Design)",
+            "Thiết kế đồ hoạ",
+            "Giao diện",
+            "Trải nghiệm"
+          ],
+          "project_management": [
+            "Quản lý dự án"
+          ],
+          "it_infrastructure": [
+            "IT Phần cứng - Mạng",
+            "IT Infrastructure and Operations",
+            "IT Helpdesk",
+            "IT support"
+          ],
+          "agriculture": [
+            "Nông - Lâm - Ngư nghiệp",
+            "Nông nghiệp",
+            "Lâm nghiệp",
+            "Ngư nghiệp"
+          ],
+          "beauty": [
+            "Làm đẹp",
+            "Thể lực",
+            "Spa"
+          ],
+          "insurance": [
+            "Bảo hiểm"
+          ],
+          "security": [
+            "An ninh - Bảo vệ",
+            "An ninh",
+            "Bảo vệ"
+          ]
+        },
+        "skills": {
+          "python": [
+            "Python"
+          ],
+          "sql": [
+            "SQL"
+          ],
+          "arango": [
+            "ArangoDB",
+            "Arango"
+          ],
+          "react": [
+            "React",
+            "ReactJS",
+            "React.js"
+          ],
+          "javascript": [
+            "JavaScript"
+          ],
+          "typescript": [
+            "TypeScript"
+          ],
+          "java": [
+            "Java"
+          ],
+          "csharp": [
+            "C#"
+          ],
+          "cpp": [
+            "C++"
+          ],
+          "dotnet": [
+            ".NET",
+            "ASP.NET"
+          ],
+          "nodejs": [
+            "Node.js",
+            "NodeJS"
+          ],
+          "html": [
+            "HTML",
+            "HTML5"
+          ],
+          "css": [
+            "CSS",
+            "CSS3"
+          ],
+          "git": [
+            "Git"
+          ],
+          "docker": [
+            "Docker"
+          ],
+          "kubernetes": [
+            "Kubernetes",
+            "K8s"
+          ],
+          "spark": [
+            "Apache Spark",
+            "PySpark"
+          ],
+          "excel": [
+            "Excel",
+            "Microsoft Excel",
+            "MS Excel"
+          ],
+          "word": [
+            "Microsoft Word",
+            "MS Word"
+          ],
+          "powerpoint": [
+            "PowerPoint"
+          ],
+          "office": [
+            "Microsoft Office",
+            "MS Office",
+            "tin học văn phòng"
+          ],
+          "power_bi": [
+            "Power BI",
+            "PowerBI"
+          ],
+          "tableau": [
+            "Tableau"
+          ],
+          "mysql": [
+            "MySQL"
+          ],
+          "postgresql": [
+            "PostgreSQL",
+            "Postgres"
+          ],
+          "mongodb": [
+            "MongoDB"
+          ],
+          "aws": [
+            "AWS",
+            "Amazon Web Services"
+          ],
+          "azure": [
+            "Azure"
+          ],
+          "linux": [
+            "Linux"
+          ],
+          "english": [
+            "tiếng Anh",
+            "English"
+          ],
+          "chinese": [
+            "tiếng Trung",
+            "Chinese",
+            "tiếng Hoa"
+          ],
+          "japanese": [
+            "tiếng Nhật",
+            "Japanese"
+          ],
+          "korean": [
+            "tiếng Hàn",
+            "Korean"
+          ],
+          "communication": [
+            "giao tiếp",
+            "communication skills"
+          ],
+          "teamwork": [
+            "làm việc nhóm",
+            "teamwork",
+            "team player"
+          ],
+          "negotiation": [
+            "đàm phán",
+            "negotiation"
+          ],
+          "presentation": [
+            "thuyết trình",
+            "presentation skills"
+          ],
+          "problem_solving": [
+            "giải quyết vấn đề",
+            "problem-solving",
+            "problem solving"
+          ],
+          "time_management": [
+            "quản lý thời gian",
+            "time management"
+          ],
+          "leadership": [
+            "lãnh đạo",
+            "leadership"
+          ],
+          "planning": [
+            "lập kế hoạch",
+            "planning skills"
+          ],
+          "autocad": [
+            "AutoCAD"
+          ],
+          "revit": [
+            "Revit"
+          ],
+          "solidworks": [
+            "SolidWorks"
+          ],
+          "photoshop": [
+            "Photoshop"
+          ],
+          "illustrator": [
+            "Adobe Illustrator"
+          ],
+          "figma": [
+            "Figma"
+          ],
+          "sap": [
+            "SAP"
+          ],
+          "erp": [
+            "ERP"
+          ],
+          "crm": [
+            "CRM"
+          ],
+          "salesforce": [
+            "Salesforce"
+          ],
+          "accounting_software": [
+            "phần mềm kế toán",
+            "accounting software"
+          ],
+          "misa": [
+            "MISA"
+          ],
+          "ifrs": [
+            "IFRS"
+          ],
+          "vas": [
+            "chuẩn mực kế toán Việt Nam",
+            "Vietnamese Accounting Standards"
+          ],
+          "iso9001": [
+            "ISO 9001",
+            "ISO9001"
+          ],
+          "haccp": [
+            "HACCP"
+          ],
+          "gmp": [
+            "GMP"
+          ],
+          "cnc": [
+            "CNC"
+          ],
+          "seo": [
+            "SEO"
+          ],
+          "google_ads": [
+            "Google Ads",
+            "Google Adwords"
+          ],
+          "facebook_ads": [
+            "Facebook Ads"
+          ],
+          "content_writing": [
+            "viết nội dung",
+            "content writing"
+          ]
+        },
+        "skill_relation": "mentions_skill, never required/preferred or proficiency",
+        "salary_period_policy": "explicit periods, including MONTH suffix; USD unconverted",
+        "location_policy": "semicolon/pipe separate segments; commas retained; ambiguous provinces not selected"
+      },
+      "rules.json_sha256": "bcf2b36b704c716501a03e41b201a66ecfb96b0d6c7c604dda9c7ef2290b76dc"
+    }
+  ],
+  "prior_verification_summaries": [
+    {
+      "artifact": "database-after-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T09:10:02.725368+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-after-enrichment-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T11:18:46.494858+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-after-full02-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T09:45:45.388219+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-after-full03-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T10:11:10.229322+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-after-full04-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T10:25:32.223105+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-before-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T09:03:18.568836+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-before-full02-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T09:38:13.717272+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-before-full04-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T10:20:24.612263+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "database-during-full03-20261022.json",
+      "contents": {
+        "checked_at": "2026-10-22T10:07:13.730842+00:00",
+        "database": "job_referral",
+        "collections": [
+          {
+            "name": "applications",
+            "type": "document",
+            "count": 1,
+            "seed_count": 1
+          },
+          {
+            "name": "audit_logs",
+            "type": "document",
+            "count": 22,
+            "seed_count": 7
+          },
+          {
+            "name": "auth_credentials",
+            "type": "document",
+            "count": 3,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_families",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "auth_sessions",
+            "type": "document",
+            "count": 7,
+            "seed_count": 0
+          },
+          {
+            "name": "companies",
+            "type": "document",
+            "count": 3,
+            "seed_count": 3
+          },
+          {
+            "name": "connection_controls",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "connections",
+            "type": "edge",
+            "count": 18,
+            "seed_count": 18
+          },
+          {
+            "name": "has_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 4
+          },
+          {
+            "name": "idempotency_records",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "job_at_company",
+            "type": "edge",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "job_requires_skill",
+            "type": "edge",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "jobs",
+            "type": "document",
+            "count": 6,
+            "seed_count": 6
+          },
+          {
+            "name": "migration_locks",
+            "type": "document",
+            "count": 0,
+            "seed_count": 0
+          },
+          {
+            "name": "notifications",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "rate_limits",
+            "type": "document",
+            "count": 11,
+            "seed_count": 0
+          },
+          {
+            "name": "referral_requests",
+            "type": "document",
+            "count": 7,
+            "seed_count": 7
+          },
+          {
+            "name": "schema_migrations",
+            "type": "document",
+            "count": 5,
+            "seed_count": 0
+          },
+          {
+            "name": "skills",
+            "type": "document",
+            "count": 4,
+            "seed_count": 4
+          },
+          {
+            "name": "users",
+            "type": "document",
+            "count": 27,
+            "seed_count": 24
+          },
+          {
+            "name": "works_at",
+            "type": "edge",
+            "count": 12,
+            "seed_count": 12
+          }
+        ],
+        "graphs": [
+          {
+            "name": "jobReferralGraph",
+            "edges": [
+              {
+                "edge_collection": "connections",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "users"
+                ]
+              },
+              {
+                "edge_collection": "has_skill",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "job_at_company",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              },
+              {
+                "edge_collection": "job_requires_skill",
+                "from_vertex_collections": [
+                  "jobs"
+                ],
+                "to_vertex_collections": [
+                  "skills"
+                ]
+              },
+              {
+                "edge_collection": "works_at",
+                "from_vertex_collections": [
+                  "users"
+                ],
+                "to_vertex_collections": [
+                  "companies"
+                ]
+              }
+            ]
+          }
+        ],
+        "catalog": {
+          "total": 5,
+          "seed": 5,
+          "public": 0
+        },
+        "seed_fingerprints": {
+          "applications": "9601e647a996aac89114cd1e97a2fe6e62e4d9c205cb2475d309c9ae85563f4c",
+          "audit_logs": "ed4aabe502d783535ae5e6d3f1688cbf3f56dc35e4963b8d5425a8a973cc561d",
+          "companies": "c5145bbe6bc384d0d2c0dc4300fa3cb6e8b2c7ce36fcbc3e1e870822833caaee",
+          "connections": "c1612dcdad8d643eb1e887645135efe1bbccd9559de903a0a5547b40ee34c77c",
+          "has_skill": "57822f6e069025f022b5c711ac214be2c6589cb1da65de788fa258b017955b25",
+          "job_at_company": "3f39da8c65d4f513493a66e3b0977f8c9ef7668c89f5fcda930b4383a652ce1f",
+          "job_requires_skill": "50e0ef7ce4c94b35a6b721384d9307517201f76b6693f005eddea30e2dc57abe",
+          "jobs": "234c2bcefd5b308a74d751e8ff9f410917d46df7a05ef2af44baf500af654aea",
+          "notifications": "62ea1eda9c5e886ce48ef1b76918c80ae2b587717c43fb8bde094ac69a68d201",
+          "referral_requests": "23e60f6596e451a05505fda480ffbaf6b11adf45c38ebb62c4ad2e5e7a2dcc4b",
+          "skills": "946c774fa9a2ef7e931f6f7c7820b24edc9af9feda8d188f6235c0bcb36ce6dd",
+          "users": "1e816521a7420987c8a8027a92ca86d780ae84b88e5fd8e55e0d285c22077ff3",
+          "works_at": "5d0c71c431b2ec1d64e5a54653cc8b87ea62904331adefba105177f388b39538"
+        },
+        "sample_field_names": {
+          "jobs": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "title",
+            "description",
+            "status",
+            "location",
+            "work_mode",
+            "level",
+            "min_experience_years",
+            "salary_min",
+            "salary_max",
+            "salary_currency",
+            "published_at"
+          ],
+          "skills": [
+            "_key",
+            "_id",
+            "_rev",
+            "created_at",
+            "updated_at",
+            "name",
+            "normalized_name",
+            "category",
+            "status"
+          ]
+        }
+      }
+    },
+    {
+      "artifact": "enrichment-input-profile.json",
+      "scope": "576595 representative contents from full04; local Arrow profiling only",
+      "observed_industry_strings": 4358,
+      "frequent_salary_formats": [
+        [
+          "10000000 - 15000000 VND MONTH",
+          4879
+        ],
+        [
+          "7000000 - 10000000 VND MONTH",
+          4676
+        ],
+        [
+          "10000000 - 12000000 VND MONTH",
+          1808
+        ],
+        [
+          "15000000 - 20000000 VND MONTH",
+          1783
+        ],
+        [
+          "8000000 - 12000000 VND MONTH",
+          1421
+        ],
+        [
+          "8000000 - 10000000 VND MONTH",
+          1280
+        ],
+        [
+          "8000000 - 15000000 VND MONTH",
+          1152
+        ],
+        [
+          "5000000 - 7000000 VND MONTH",
+          1072
+        ],
+        [
+          "10000000 - 20000000 VND MONTH",
+          1025
+        ],
+        [
+          "12000000 - 15000000 VND MONTH",
+          982
+        ]
+      ]
+    },
+    {
+      "artifact": "final-preservation-check.json",
+      "contents": {
+        "raw_hashes_unchanged": {
+          "DATA_/tinix/data/raw/tinix_Data.parquet": true,
+          "DATA_/vietjobs-network/data/raw/vietjobs/VietJobs.csv": true
+        },
+        "database_collections_catalog_seed_fingerprints_equal": true
+      }
+    },
+    {
+      "artifact": "full04-preservation-check.json",
+      "contents": {
+        "raw_hashes_unchanged": {
+          "DATA_/tinix/data/raw/tinix_Data.parquet": true,
+          "DATA_/vietjobs-network/data/raw/vietjobs/VietJobs.csv": true
+        },
+        "database_collections_catalog_seed_fingerprints_equal": true
+      }
+    },
+    {
+      "artifact": "refresh-semantic-check.json",
+      "contents": {
+        "scope": "all 576595 IDs, skill IDs/evidence, salary, industry, experience and job type",
+        "method": "sum of per-row SHA256 including ID modulo 2^256; order independent, paired with verified unique IDs",
+        "non_location_fields_unchanged": true,
+        "before": {
+          "rows": 576595,
+          "order_independent_sum_sha256": "026932978887e672e75c9f02849842307a58fadfcf254f472e952ecd9a717854",
+          "examples": {
+            "81609": {
+              "raw": "47 Điện Biên Phủ, phường Đa Kao, quận 1, thành phố Hồ Chí Minh",
+              "labels": [],
+              "status": "ambiguous"
+            },
+            "140996": {
+              "raw": "Tầng 7- Số 7B, Tòa nhà Nice, 467 Điện Biên Phủ, Phường 25, Quận Bình Thạnh, Thành phố Hồ Chí Minh, Việt Nam",
+              "labels": [],
+              "status": "ambiguous"
+            },
+            "167910": {
+              "raw": "Số 94 đường Nguỵ Như Kon Tum - Phường Nhân Chính - Quận Thanh Xuân - Hà Nội",
+              "labels": [],
+              "status": "ambiguous"
+            },
+            "198938": {
+              "raw": "159 Điện Biên Phủ, Phường 15, Quận Bình Thạnh, TP.HCM",
+              "labels": [],
+              "status": "ambiguous"
+            }
+          }
+        },
+        "after": {
+          "rows": 576595,
+          "order_independent_sum_sha256": "026932978887e672e75c9f02849842307a58fadfcf254f472e952ecd9a717854",
+          "examples": {
+            "81609": {
+              "raw": "47 Điện Biên Phủ, phường Đa Kao, quận 1, thành phố Hồ Chí Minh",
+              "labels": [
+                "Hồ Chí Minh"
+              ],
+              "status": "resolved_explicit"
+            },
+            "140996": {
+              "raw": "Tầng 7- Số 7B, Tòa nhà Nice, 467 Điện Biên Phủ, Phường 25, Quận Bình Thạnh, Thành phố Hồ Chí Minh, Việt Nam",
+              "labels": [
+                "Hồ Chí Minh"
+              ],
+              "status": "resolved_explicit"
+            },
+            "167910": {
+              "raw": "Số 94 đường Nguỵ Như Kon Tum - Phường Nhân Chính - Quận Thanh Xuân - Hà Nội",
+              "labels": [
+                "Hà Nội"
+              ],
+              "status": "resolved_explicit"
+            },
+            "198938": {
+              "raw": "159 Điện Biên Phủ, Phường 15, Quận Bình Thạnh, TP.HCM",
+              "labels": [
+                "Hồ Chí Minh"
+              ],
+              "status": "resolved_explicit"
+            }
+          }
+        }
+      }
+    },
+    {
+      "artifact": "seed-skill-vocabulary.json",
+      "contents": [
+        {
+          "id": "skills/demo_python",
+          "name": "python",
+          "normalized_name": "python"
+        },
+        {
+          "id": "skills/demo_sql",
+          "name": "sql",
+          "normalized_name": "sql"
+        },
+        {
+          "id": "skills/demo_arango",
+          "name": "arango",
+          "normalized_name": "arango"
+        },
+        {
+          "id": "skills/demo_react",
+          "name": "react",
+          "normalized_name": "react"
+        }
+      ]
+    },
+    {
+      "artifact": "environment_validation-20261022.json",
+      "contents": {
+        "DATA_/tinix/data/raw/tinix_Data.parquet": {
+          "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+          "unchanged_from_baseline": true
+        },
+        "DATA_/tinix/data/raw/679c3a17347ff6ce769d9bf510c122a087493cf6/data.parquet": {
+          "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+          "unchanged_from_baseline": true
+        },
+        "DATA_/vietjobs-network/data/raw/vietjobs/VietJobs.csv": {
+          "sha256": "85862b06fda4e814fe0c1d8622f173d189c92758345f77df16d1232d0c49d477",
+          "unchanged_from_baseline": true
+        },
+        "vietjobs_readonly_survey": {
+          "rows": 48092,
+          "columns": [
+            "job_title",
+            "location",
+            "country",
+            "qualifications",
+            "technical_skills",
+            "soft_skills",
+            "languages_required",
+            "experience_required",
+            "salary",
+            "contract_type",
+            "working_hours",
+            "benefits",
+            "description",
+            "requirements_text",
+            "category",
+            "salary_min",
+            "salary_max",
+            "salary_avg"
+          ],
+          "empty_counts": {
+            "job_title": 0,
+            "location": 0,
+            "country": 0,
+            "qualifications": 370,
+            "technical_skills": 6437,
+            "soft_skills": 2641,
+            "languages_required": 35796,
+            "experience_required": 0,
+            "salary": 0,
+            "contract_type": 0,
+            "working_hours": 4982,
+            "benefits": 39,
+            "description": 0,
+            "requirements_text": 9,
+            "category": 0,
+            "salary_min": 0,
+            "salary_max": 0,
+            "salary_avg": 0
+          },
+          "denominator": 48092,
+          "transformed": false
+        },
+        "database": {
+          "database": "job_referral",
+          "collections_before": [
+            {
+              "name": "applications",
+              "type": "document",
+              "count": 1,
+              "seed_count": 1
+            },
+            {
+              "name": "audit_logs",
+              "type": "document",
+              "count": 22,
+              "seed_count": 7
+            },
+            {
+              "name": "auth_credentials",
+              "type": "document",
+              "count": 3,
+              "seed_count": 0
+            },
+            {
+              "name": "auth_families",
+              "type": "document",
+              "count": 7,
+              "seed_count": 0
+            },
+            {
+              "name": "auth_sessions",
+              "type": "document",
+              "count": 7,
+              "seed_count": 0
+            },
+            {
+              "name": "companies",
+              "type": "document",
+              "count": 3,
+              "seed_count": 3
+            },
+            {
+              "name": "connection_controls",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "connections",
+              "type": "edge",
+              "count": 18,
+              "seed_count": 18
+            },
+            {
+              "name": "has_skill",
+              "type": "edge",
+              "count": 7,
+              "seed_count": 4
+            },
+            {
+              "name": "idempotency_records",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "job_at_company",
+              "type": "edge",
+              "count": 6,
+              "seed_count": 6
+            },
+            {
+              "name": "job_requires_skill",
+              "type": "edge",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "jobs",
+              "type": "document",
+              "count": 6,
+              "seed_count": 6
+            },
+            {
+              "name": "migration_locks",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "notifications",
+              "type": "document",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "rate_limits",
+              "type": "document",
+              "count": 11,
+              "seed_count": 0
+            },
+            {
+              "name": "referral_requests",
+              "type": "document",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "schema_migrations",
+              "type": "document",
+              "count": 5,
+              "seed_count": 0
+            },
+            {
+              "name": "skills",
+              "type": "document",
+              "count": 4,
+              "seed_count": 4
+            },
+            {
+              "name": "users",
+              "type": "document",
+              "count": 27,
+              "seed_count": 24
+            },
+            {
+              "name": "works_at",
+              "type": "edge",
+              "count": 12,
+              "seed_count": 12
+            }
+          ],
+          "collections_after": [
+            {
+              "name": "applications",
+              "type": "document",
+              "count": 1,
+              "seed_count": 1
+            },
+            {
+              "name": "audit_logs",
+              "type": "document",
+              "count": 22,
+              "seed_count": 7
+            },
+            {
+              "name": "auth_credentials",
+              "type": "document",
+              "count": 3,
+              "seed_count": 0
+            },
+            {
+              "name": "auth_families",
+              "type": "document",
+              "count": 7,
+              "seed_count": 0
+            },
+            {
+              "name": "auth_sessions",
+              "type": "document",
+              "count": 7,
+              "seed_count": 0
+            },
+            {
+              "name": "companies",
+              "type": "document",
+              "count": 3,
+              "seed_count": 3
+            },
+            {
+              "name": "connection_controls",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "connections",
+              "type": "edge",
+              "count": 18,
+              "seed_count": 18
+            },
+            {
+              "name": "has_skill",
+              "type": "edge",
+              "count": 7,
+              "seed_count": 4
+            },
+            {
+              "name": "idempotency_records",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "job_at_company",
+              "type": "edge",
+              "count": 6,
+              "seed_count": 6
+            },
+            {
+              "name": "job_requires_skill",
+              "type": "edge",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "jobs",
+              "type": "document",
+              "count": 6,
+              "seed_count": 6
+            },
+            {
+              "name": "migration_locks",
+              "type": "document",
+              "count": 0,
+              "seed_count": 0
+            },
+            {
+              "name": "notifications",
+              "type": "document",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "rate_limits",
+              "type": "document",
+              "count": 11,
+              "seed_count": 0
+            },
+            {
+              "name": "referral_requests",
+              "type": "document",
+              "count": 7,
+              "seed_count": 7
+            },
+            {
+              "name": "schema_migrations",
+              "type": "document",
+              "count": 5,
+              "seed_count": 0
+            },
+            {
+              "name": "skills",
+              "type": "document",
+              "count": 4,
+              "seed_count": 4
+            },
+            {
+              "name": "users",
+              "type": "document",
+              "count": 27,
+              "seed_count": 24
+            },
+            {
+              "name": "works_at",
+              "type": "edge",
+              "count": 12,
+              "seed_count": 12
+            }
+          ],
+          "catalog_before": {
+            "total": 5,
+            "seed": 5,
+            "public": 0
+          },
+          "catalog_after": {
+            "total": 5,
+            "seed": 5,
+            "public": 0
+          },
+          "seed_fingerprints_unchanged": true,
+          "collection_counts_unchanged": true
+        },
+        "pilot_manifest_and_hashes_valid": true,
+        "guide_and_architecture_local_links_valid": true
+      }
+    }
+  ],
+  "removed": [
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-01",
+      "bytes": 8939,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-02",
+      "bytes": 263377337,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-03",
+      "bytes": 343827652,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\pilot-20261022-01",
+      "bytes": 262123,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\pilot-20261022-02",
+      "bytes": 570555,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\pilot-20261022-03",
+      "bytes": 570255,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\enriched-pilot-20261022-01",
+      "bytes": 895766,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\processed-20261022-01",
+      "bytes": 759886718,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04\\jobs.parquet.attempts",
+      "bytes": 0,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\full-20261022-04\\lineage.parquet.attempts",
+      "bytes": 0,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\processed-20261022-02\\jobs.parquet.attempts",
+      "bytes": 0,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\processed-20261022-02\\vertices.parquet.attempts",
+      "bytes": 0,
+      "kind": "directory"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\processed-20261022-02\\edges.parquet.attempts",
+      "bytes": 0,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\full-20261022-02",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\full-20261022-03",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\pilot-20261022-02",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\pilot-20261022-03",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\enriched-pilot-20261022-01",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\processed-20261022-01",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\full-20261022-04",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\spark-temp\\processed-20261022-02",
+      "bytes": 1524029,
+      "kind": "directory"
+    },
+    {
+      "path": "build\\profile_enrichment_input.py",
+      "bytes": 1599,
+      "kind": "file"
+    },
+    {
+      "path": "build\\review_tinix_full03.py",
+      "bytes": 2200,
+      "kind": "file"
+    },
+    {
+      "path": "build\\validate_tinix_normalization_context.py",
+      "bytes": 3031,
+      "kind": "file"
+    },
+    {
+      "path": "build\\verify_tinix_partition_run.py",
+      "bytes": 3607,
+      "kind": "file"
+    },
+    {
+      "path": "build\\verify_tinix_review.py",
+      "bytes": 3027,
+      "kind": "file"
+    },
+    {
+      "path": "build\\finalize_tinix_docs.py",
+      "bytes": 2284,
+      "kind": "file"
+    },
+    {
+      "path": "build\\huong-dan-tinix-final.md",
+      "bytes": 20312,
+      "kind": "file"
+    },
+    {
+      "path": "build\\cleanup_tinix_intermediate.py",
+      "bytes": 6632,
+      "kind": "file"
+    },
+    {
+      "path": "build\\check_enrichment_refresh.py",
+      "bytes": 2042,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-download-focus-2026-10-22.txt",
+      "bytes": 1422,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-e-drive-full02-2026-10-22.txt",
+      "bytes": 2864,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-full03-20261022.txt",
+      "bytes": 2866,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-normalization-profile-tasks-2026-10-22.txt",
+      "bytes": 2840,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-pilot-review-20261022.txt",
+      "bytes": 1161,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-silver-core-2026-10-22.txt",
+      "bytes": 5584,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-spark-guide-compatibility-2026-10-22.txt",
+      "bytes": 3366,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-spark-smoke-runtime-2026-10-22.txt",
+      "bytes": 3015,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-theory-review-2026-10-22.md",
+      "bytes": 3270,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-tinix-planning-2026-10-22.md",
+      "bytes": 4214,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-tinix-review-2026-10-22.md",
+      "bytes": 5061,
+      "kind": "file"
+    },
+    {
+      "path": "build\\journal-worker-writer-20261022.txt",
+      "bytes": 4382,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-after-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-after-enrichment-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-after-full02-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-after-full03-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-after-full04-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-before-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-before-full02-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-before-full04-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\database-during-full03-20261022.json",
+      "bytes": 5507,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\enrichment-input-profile.json",
+      "bytes": 591835,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\final-preservation-check.json",
+      "bytes": 224,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\full04-preservation-check.json",
+      "bytes": 224,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\refresh-semantic-check.json",
+      "bytes": 2352,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\seed-skill-vocabulary.json",
+      "bytes": 391,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\enriched-pilot01.log",
+      "bytes": 22036,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\full03.log",
+      "bytes": 45914,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\pilot02.log",
+      "bytes": 33486,
+      "kind": "file"
+    },
+    {
+      "path": "build\\tinix-normalization\\pilot03.log",
+      "bytes": 11640,
+      "kind": "file"
+    },
+    {
+      "path": "DATA_\\tinix\\data\\raw\\tinix_normalized\\environment_validation-20261022.json",
+      "bytes": 7431,
+      "kind": "file"
+    }
+  ],
+  "removed_bytes": 1382441452,
+  "diagnostic_evidence": [
+    {
+      "file": "full03.log",
+      "sha256": "9fe47fe96dfc5bedbde5cd7f59f46a529e4dc6242c59f6d0237c2e2d19d23d26",
+      "selected_lines": [
+        {
+          "line": 173,
+          "text": "Caused by: java.lang.OutOfMemoryError: Java heap space"
+        },
+        {
+          "line": 209,
+          "text": "TaskResultLost (result lost from block manager)"
+        },
+        {
+          "line": 227,
+          "text": "most recent failure: Lost task 0.0 in stage 378.0 (TID 266) (127.0.0.1 executor driver): TaskResultLost (result lost "
+        },
+        {
+          "line": 337,
+          "text": "most recent failure: Lost task 0.0 in stage 378.0 (TID 266) (127.0.0.1 executor driver): TaskResultLost (result lost "
+        }
+      ]
+    },
+    {
+      "file": "pilot02.log",
+      "sha256": "034fb450e5c9f99f5fbefd260091dd41caa5c1e0387f4b2c1cfc4f7b19dffbb3",
+      "selected_lines": [
+        {
+          "line": 125,
+          "text": ": java.lang.UnsatisfiedLinkError: 'boolean org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(java.lang.String, "
+        },
+        {
+          "line": 128,
+          "text": "\tat org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(Native Method)"
+        }
+      ]
+    },
+    {
+      "file": "enriched-pilot01.log",
+      "sha256": "586e3f425a370f6c15a8dbde6c2269c3e4ae80bb0f55017f52243e74ceb52747",
+      "selected_lines": [
+        {
+          "line": 236,
+          "text": "{\"status\": \"validated_enriched_graph\", \"rows\": 300, \"vertices\": 713, \"edges\": 1897, \"seconds\": 216.178}"
+        }
+      ]
+    }
+  ],
+  "code_hashes_at_cleanup": {
+    "pipelines\\tinix\\__init__.py": "37508c6d4ec02d59b15b210c0272421c8bc98c0822ae8a74f4a124cd72a2197f",
+    "pipelines\\tinix\\enrich.py": "8aeef7d41dc896e305b2bfd3d731f973be03fdd993febf7cc28417cd3b7dc7cc",
+    "pipelines\\tinix\\enrichment_rules.py": "2f0f8e58411333d984acccac1c4f770b79605f7d176758576a8a42c705e6d8f6",
+    "pipelines\\tinix\\normalize.py": "f8f6f42a804fb2388fa5a166ad30dbc35cc765b8f5e321ca2402c5ed504e03cb",
+    "pipelines\\tinix\\partition_writer.py": "6c5dc777378ce51d5f02c87286bc9573c45d54b402bfd6cc4827a834c70ea2e4",
+    "pipelines\\tinix\\rules.py": "9684a6fa04f2146aae4314276722306eee6db67a241f0cf9ba012206df615ac9",
+    "pipelines\\tinix\\verify.py": "16e541553259600c9ab4c8202fe8a062066216611bc63aacb00e49c71720ba1c"
+  }
+}

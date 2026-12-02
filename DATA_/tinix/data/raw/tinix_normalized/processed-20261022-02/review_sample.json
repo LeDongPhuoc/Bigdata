@@ -1,0 +1,4392 @@
+{
+  "purpose": "deterministic rule-review examples, not an accuracy estimate",
+  "evidence_offsets": "Python code points in NFC-normalized source field",
+  "records": [
+    {
+      "id": 14055,
+      "location": "Hà Nội",
+      "job_industry": "Thực tập",
+      "salary": "1000 nghìn/tuần",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Hà Nội => Hà Nội"
+          ],
+          "display": "Hà Nội",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Thực tập"
+          ],
+          "unresolved_tokens": [
+            "Thực tập"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "unknown_currency",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "Có khả năng giao tiếp tốt, ứng xử linh hoạt Có thể thực tập tối thiểu 6 tháng Vi tính văn p",
+            "polarity": "mention",
+            "start": 12,
+            "end": 21
+          },
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "excel",
+            "snippet": "ực tập tối thiểu 6 tháng Vi tính văn phòng, thành thạo excel. Sinh viên năm 3 hoặc năm cuối các chuyên ngành liên quan",
+            "polarity": "mention",
+            "start": 108,
+            "end": 113
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 43502,
+      "location": "Hồ Chí Minh",
+      "job_industry": "Lao động phổ thông Giúp việc nhà",
+      "salary": "12.000.000VNĐ",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Hồ Chí Minh => Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Lao động phổ thông Giúp việc nhà"
+          ],
+          "unresolved_tokens": [
+            "Lao động phổ thông Giúp việc nhà"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "12000000.00",
+          "max_original": "12000000.00",
+          "min_vnd": "12000000.00",
+          "max_vnd": "12000000.00",
+          "min_million_vnd": "12.000000",
+          "max_million_vnd": "12.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "single_value",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 3155,
+      "location": "Hồ Chí Minh",
+      "job_industry": "Vận tải - Lái xe/ Tài xế",
+      "salary": "13 - 17 triệu",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Hồ Chí Minh => Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Vận tải - Lái xe",
+            "Tài xế"
+          ],
+          "unresolved_tokens": [
+            "Vận tải - Lái xe",
+            "Tài xế"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "13000000.00",
+          "max_original": "17000000.00",
+          "min_vnd": "13000000.00",
+          "max_vnd": "17000000.00",
+          "min_million_vnd": "13.000000",
+          "max_million_vnd": "17.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 501279,
+      "location": "Tòa FLC, Đại Mỗ | P901, Tầng 9 Tòa nhà Sky City Tower A, Số 88 Láng Hạ, Phường Láng Hạ, Quận Đống đa, Hà Nội",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "6.000.000 - 8.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tòa FLC, Đại Mỗ",
+            "P901, Tầng 9 Tòa nhà Sky City Tower A, Số 88 Láng Hạ, Phường Láng Hạ, Quận Đống đa, Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "P901, Tầng 9 Tòa nhà Sky City Tower A, Số 88 Láng Hạ, Phường Láng Hạ, Quận Đống đa, Hà Nội => Hà Nội"
+          ],
+          "display": "Tòa FLC, Đại Mỗ; P901, Tầng 9 Tòa nhà Sky City Tower A, Số 88 Láng Hạ, Phường Láng Hạ, Quận Đống đa, Hà Nội",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "6000000.00",
+          "max_original": "8000000.00",
+          "min_vnd": "6000000.00",
+          "max_vnd": "8000000.00",
+          "min_million_vnd": "6.000000",
+          "max_million_vnd": "8.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "Giao tiếp",
+            "snippet": "CẤP trở lên hoặc đang chờ bằng, không vướng lịch học - Giao tiếp tốt, không sử dụng giọng địa phương - Có kinh nghiệm CSKH là lợi thế ",
+            "polarity": "mention",
+            "start": 72,
+            "end": 81
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 465351,
+      "location": "81-83, 85 Hàm Nghi | Tầng 21, toà Tây - Lotte Center Hà Nội, 54 Liễu Giai, Phường Giảng Võ, TP Hà Nội, Việt Nam",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "2.000.000 - 3.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "81-83, 85 Hàm Nghi",
+            "Tầng 21, toà Tây - Lotte Center Hà Nội, 54 Liễu Giai, Phường Giảng Võ, TP Hà Nội, Việt Nam"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Tầng 21, toà Tây - Lotte Center Hà Nội, 54 Liễu Giai, Phường Giảng Võ, TP Hà Nội, Việt Nam => Hà Nội"
+          ],
+          "display": "81-83, 85 Hàm Nghi; Tầng 21, toà Tây - Lotte Center Hà Nội, 54 Liễu Giai, Phường Giảng Võ, TP Hà Nội, Việt Nam",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "2000000.00",
+          "max_original": "3000000.00",
+          "min_vnd": "2000000.00",
+          "max_vnd": "3000000.00",
+          "min_million_vnd": "2.000000",
+          "max_million_vnd": "3.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": " Accounting Basic from university or above. Thành thạo tin học văn phòng (Microsoft Word, Excel). / Computer Literate, i.e. Microsoft Word, Ex",
+            "polarity": "mention",
+            "start": 110,
+            "end": 127
+          },
+          {
+            "skill_id": "word",
+            "field": "requirements",
+            "alias": "Microsoft Word",
+            "snippet": "rom university or above. Thành thạo tin học văn phòng (Microsoft Word, Excel). / Computer Literate, i.e. Microsoft Word, Excel. Có kiến thứ",
+            "polarity": "mention",
+            "start": 129,
+            "end": 143
+          },
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "Excel",
+            "snippet": "r above. Thành thạo tin học văn phòng (Microsoft Word, Excel). / Computer Literate, i.e. Microsoft Word, Excel. Có kiến thức về Hệ",
+            "polarity": "mention",
+            "start": 145,
+            "end": 150
+          },
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "ternational Accounting System is value added. Khả năng giao tiếp hiệu quả với nhân viên ở mọi bộ phận. / Ability to effectively commun",
+            "polarity": "mention",
+            "start": 331,
+            "end": 340
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 339686,
+      "location": "Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3 | Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3, Quận Bình Thạnh, Thành phố Hồ Chí Minh",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "4.000.000 - 5.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3",
+            "Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3, Quận Bình Thạnh, Thành phố Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3, Quận Bình Thạnh, Thành phố Hồ Chí Minh => Hồ Chí Minh"
+          ],
+          "display": "Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3; Phòng L304, Tầng 3, Tòa nhà ARC Real, Số 1D Nguyễn Duy, Phường 3, Quận Bình Thạnh, Thành phố Hồ Chí Minh",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "4000000.00",
+          "max_original": "5000000.00",
+          "min_vnd": "4000000.00",
+          "max_vnd": "5000000.00",
+          "min_million_vnd": "4.000000",
+          "max_million_vnd": "5.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "ngữ Năng động, nhanh nhạy, linh hoạt, sáng tạo Kỹ năng giao tiếp tốt, chủ động và có trách nhiệm, cẩn thận, nhiệt huyết với công việc",
+            "polarity": "mention",
+            "start": 112,
+            "end": 121
+          },
+          {
+            "skill_id": "english",
+            "field": "job_description",
+            "alias": "tiếng Anh",
+            "snippet": "Dịch thuật văn bản, tài liệu từ tiếng Anh sang tiếng Việt và ngược lại ; Hỗ trợ các phòng ban nội bộ trao đổi v",
+            "polarity": "mention",
+            "start": 32,
+            "end": 41
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 52303,
+      "location": "Quận 7 A 159 Đường số 9, Phường Tân Hưng Ho Chi Minh City Phú Quốc Sân bay Phú Quốc Kien Giang",
+      "job_industry": "Thực tập sinh",
+      "salary": "20000000 - 30000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Quận 7 A 159 Đường số 9, Phường Tân Hưng Ho Chi Minh City Phú Quốc Sân bay Phú Quốc Kien Giang"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Quận 7 A 159 Đường số 9, Phường Tân Hưng Ho Chi Minh City Phú Quốc Sân bay Phú Quốc Kien Giang => Hồ Chí Minh; Kiên Giang"
+          ],
+          "display": "Quận 7 A 159 Đường số 9, Phường Tân Hưng Ho Chi Minh City Phú Quốc Sân bay Phú Quốc Kien Giang",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Thực tập sinh"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "20000000.00",
+          "max_original": "30000000.00",
+          "min_vnd": "20000000.00",
+          "max_vnd": "30000000.00",
+          "min_million_vnd": "20.000000",
+          "max_million_vnd": "30.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "revit",
+            "field": "job_description",
+            "alias": "Revit",
+            "snippet": "ngành, ưu tiên ứng viên sử dụng tốt các phần mềm: CAD, Revit và các phần mềm ứng dụng văn phòng thông thường. Có khả năng làm việc",
+            "polarity": "mention",
+            "start": 918,
+            "end": 923
+          },
+          {
+            "skill_id": "teamwork",
+            "field": "job_description",
+            "alias": "làm việc nhóm",
+            "snippet": " phần mềm ứng dụng văn phòng thông thường. Có khả năng làm việc nhóm, có thể đi công tác xa theo chỉ đạo của cấp trên",
+            "polarity": "mention",
+            "start": 985,
+            "end": 998
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 336705,
+      "location": "VP Chính - Lô đất IN1-2, Khu Đô thị, Công nghiệp và Dịch vụ VSIP Hải Phòng, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Hòa Bình, Hải Phòng",
+      "job_industry": "Kỹ thuật ứng dụng / Cơ khí , Sản xuất / Vận hành sản xuất , Tiếng Nhật",
+      "salary": "Cạnh tranh",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "VP Chính - Lô đất IN1-2, Khu Đô thị, Công nghiệp và Dịch vụ VSIP Hải Phòng, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Hòa Bình, Hải Phòng"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: VP Chính - Lô đất IN1-2, Khu Đô thị, Công nghiệp và Dịch vụ VSIP Hải Phòng, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Hòa Bình, Hải Phòng => Hòa Bình; Hải Phòng"
+          ],
+          "display": "VP Chính - Lô đất IN1-2, Khu Đô thị, Công nghiệp và Dịch vụ VSIP Hải Phòng, thuộc Khu Kinh tế Đình Vũ – Cát Hải, Hòa Bình, Hải Phòng",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Kỹ thuật ứng dụng",
+            "Cơ khí",
+            "Sản xuất",
+            "Vận hành sản xuất",
+            "Tiếng Nhật"
+          ],
+          "unresolved_tokens": [
+            "Kỹ thuật ứng dụng",
+            "Cơ khí",
+            "Sản xuất",
+            "Vận hành sản xuất",
+            "Tiếng Nhật"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "unresolved"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "Excel",
+            "snippet": "hất lượng. - Sử dụng thành thạo máy vi tính văn phòng (Excel, word, power point…) - Ưu tiên ứng viên có khả năng sử dụng Tiếng Nhậ",
+            "polarity": "mention",
+            "start": 202,
+            "end": 207
+          },
+          {
+            "skill_id": "japanese",
+            "field": "requirements",
+            "alias": "Tiếng Nhật",
+            "snippet": ", power point…) - Ưu tiên ứng viên có khả năng sử dụng Tiếng Nhật - Mong muốn làm việc lâu dài tại Hải Phòng - Có khả năng đi làm ca, t",
+            "polarity": "mention",
+            "start": 268,
+            "end": 278
+          },
+          {
+            "skill_id": "excel",
+            "field": "job_description",
+            "alias": "Excel",
+            "snippet": "hất lượng. - Sử dụng thành thạo máy vi tính văn phòng (Excel, word, power point…) - Ưu tiên ứng viên có khả năng sử dụng Tiếng Nhậ",
+            "polarity": "mention",
+            "start": 549,
+            "end": 554
+          },
+          {
+            "skill_id": "japanese",
+            "field": "job_description",
+            "alias": "Tiếng Nhật",
+            "snippet": ", power point…) - Ưu tiên ứng viên có khả năng sử dụng Tiếng Nhật - Mong muốn làm việc lâu dài tại Hải Phòng - Có khả năng đi làm ca, t",
+            "polarity": "mention",
+            "start": 615,
+            "end": 625
+          },
+          {
+            "skill_id": "english",
+            "field": "job_description",
+            "alias": "tiếng Anh",
+            "snippet": "hình công việc - Các ứng viên quan tâm vui lòng gửi CV tiếng Anh/ tiếng Nhật online. - Nếu bạn vượt qua vòng tuyển chọn hồ sơ, công ty",
+            "polarity": "mention",
+            "start": 784,
+            "end": 793
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 108172,
+      "location": "Hồ Chí Minh Bình Dương",
+      "job_industry": "Điện tử viễn thông",
+      "salary": "10.000.000 - 15.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh Bình Dương"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Hồ Chí Minh Bình Dương => Bình Dương; Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh Bình Dương",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Điện tử viễn thông"
+          ],
+          "unresolved_tokens": [
+            "Điện tử viễn thông"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "10000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "10000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "10.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 510572,
+      "location": null,
+      "job_industry": "Khoa học - Kỹ thuật",
+      "salary": "7.000.000 - 30.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [
+            "engineering"
+          ],
+          "source_tokens": [
+            "Khoa học - Kỹ thuật"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "30000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "30000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "30.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": ". - Có kinh nghiệm làm việc tối thiểu 2 năm. - Ưu tiên giao tiếp tốt bằng tiếng Anh. - Địa điểm làm việc theo sự sắp xếp của công ty. ",
+            "polarity": "mention",
+            "start": 116,
+            "end": 125
+          },
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "tiếng Anh",
+            "snippet": "làm việc tối thiểu 2 năm. - Ưu tiên giao tiếp tốt bằng tiếng Anh. - Địa điểm làm việc theo sự sắp xếp của công ty. - Di chuyển và đi c",
+            "polarity": "mention",
+            "start": 135,
+            "end": 144
+          },
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "anh nhẹn, trung thực, chịu khó. - Sử dụng các ứng dụng tin học văn phòng.",
+            "polarity": "mention",
+            "start": 398,
+            "end": 415
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 166406,
+      "location": null,
+      "job_industry": "Ngân hàng / Tài chính - Đầu tư - Chứng Khoán",
+      "salary": "8.000.000 - 15.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [
+            "banking",
+            "finance"
+          ],
+          "source_tokens": [
+            "Ngân hàng",
+            "Tài chính - Đầu tư - Chứng Khoán"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "Tốt nghiệp cao đẳng trở lên Kỹ năng giao tiếp, xử lý tình huống, đàm phán và phát triển khách hàng Có kỹ năng sales",
+            "polarity": "mention",
+            "start": 36,
+            "end": 45
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": " cao đẳng trở lên Kỹ năng giao tiếp, xử lý tình huống, đàm phán và phát triển khách hàng Có kỹ năng sales, chịu học hỏi và năng động ",
+            "polarity": "mention",
+            "start": 65,
+            "end": 73
+          },
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "tiếng anh",
+            "snippet": "es, chịu học hỏi và năng động Kinh nghiệm Ngân hàng và tiếng anh là lợi thế",
+            "polarity": "mention",
+            "start": 168,
+            "end": 177
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 143258,
+      "location": null,
+      "job_industry": "IT Phần mềm",
+      "salary": "7.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [
+            "software"
+          ],
+          "source_tokens": [
+            "IT Phần mềm"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "anh nhẹn, trung thực, chịu khó. - Sử dụng các ứng dụng tin học văn phòng.",
+            "polarity": "mention",
+            "start": 322,
+            "end": 339
+          },
+          {
+            "skill_id": "problem_solving",
+            "field": "job_description",
+            "alias": "giải quyết vấn đề",
+            "snippet": "nh và các hệ thống CNTT khác. - Xác định, chẩn đoán và giải quyết vấn đề đối với yêu cầu của người sử dụng máy tính cá nhân, phần mềm máy tính",
+            "polarity": "mention",
+            "start": 320,
+            "end": 337
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 21488,
+      "location": "Hung Yen Số 32 Trần Phú, Phường Trần Hưng Đạo, TP Thái Bình. tỉnh Thái Bình Hung Yen",
+      "job_industry": "Bán sỉ - Bán lẻ - Quản lý cửa hàng",
+      "salary": "10000000 - 12000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hung Yen Số 32 Trần Phú, Phường Trần Hưng Đạo, TP Thái Bình. tỉnh Thái Bình Hung Yen"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Hung Yen Số 32 Trần Phú, Phường Trần Hưng Đạo, TP Thái Bình. tỉnh Thái Bình Hung Yen => Hưng Yên; Thái Bình"
+          ],
+          "display": "Hung Yen Số 32 Trần Phú, Phường Trần Hưng Đạo, TP Thái Bình. tỉnh Thái Bình Hung Yen",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "retail"
+          ],
+          "source_tokens": [
+            "Bán sỉ - Bán lẻ - Quản lý cửa hàng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "10000000.00",
+          "max_original": "12000000.00",
+          "min_vnd": "10000000.00",
+          "max_vnd": "12000000.00",
+          "min_million_vnd": "10.000000",
+          "max_million_vnd": "12.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "Tin học văn phòng",
+            "snippet": " THÂN - Nữ/Nam tuổi từ 20 - 35 2. PHẨM CHẤT, KỸ NĂNG - Tin học văn phòng thành thạo - Kỹ năng làm việc nhóm - Kỹ năng giao tiếp thuyết phục",
+            "polarity": "mention",
+            "start": 62,
+            "end": 79
+          },
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "làm việc nhóm",
+            "snippet": "CHẤT, KỸ NĂNG - Tin học văn phòng thành thạo - Kỹ năng làm việc nhóm - Kỹ năng giao tiếp thuyết phục",
+            "polarity": "mention",
+            "start": 101,
+            "end": 114
+          },
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "văn phòng thành thạo - Kỹ năng làm việc nhóm - Kỹ năng giao tiếp thuyết phục",
+            "polarity": "mention",
+            "start": 125,
+            "end": 134
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 297270,
+      "location": "Tuyên Quang, xóm Tân Khê, xã Tức Tranh, tĩnh Thái Nguyên",
+      "job_industry": "Nghề nghiệp khác",
+      "salary": "2.000.000 - 100.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tuyên Quang, xóm Tân Khê, xã Tức Tranh, tĩnh Thái Nguyên"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Tuyên Quang, xóm Tân Khê, xã Tức Tranh, tĩnh Thái Nguyên => Thái Nguyên; Tuyên Quang"
+          ],
+          "display": "Tuyên Quang, xóm Tân Khê, xã Tức Tranh, tĩnh Thái Nguyên",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "other"
+          ],
+          "source_tokens": [
+            "Nghề nghiệp khác"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "2000000.00",
+          "max_original": "100000000.00",
+          "min_vnd": "2000000.00",
+          "max_vnd": "100000000.00",
+          "min_million_vnd": "2.000000",
+          "max_million_vnd": "100.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 75729,
+      "location": "số 87A Hàm Nghi, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+      "job_industry": "Bán hàng - Kinh doanh",
+      "salary": "15.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "số 87A Hàm Nghi, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh, Việt Nam"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: số 87A Hàm Nghi, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh, Việt Nam => Hồ Chí Minh; Thái Bình"
+          ],
+          "display": "số 87A Hàm Nghi, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "source_tokens": [
+            "Bán hàng - Kinh doanh"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "15000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "15000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "15.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 48848,
+      "location": "Quận 5 Số 164B-166 Lê Hồng Phong, Phường Chợ Quán Ho Chi Minh City",
+      "job_industry": "Thực tập sinh",
+      "salary": "5000000 - 15000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Quận 5 Số 164B-166 Lê Hồng Phong, Phường Chợ Quán Ho Chi Minh City"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Quận 5 Số 164B-166 Lê Hồng Phong, Phường Chợ Quán Ho Chi Minh City",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Thực tập sinh"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "5000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "5000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "5.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 55149,
+      "location": "Hưng Hà CCN Thái Phương, xã Thái Phương Thai Binh",
+      "job_industry": "Hóa học - Hóa sinh",
+      "salary": "9000000 - 12000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hưng Hà CCN Thái Phương, xã Thái Phương Thai Binh"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Hưng Hà CCN Thái Phương, xã Thái Phương Thai Binh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Hóa học - Hóa sinh"
+          ],
+          "unresolved_tokens": [
+            "Hóa học - Hóa sinh"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "9000000.00",
+          "max_original": "12000000.00",
+          "min_vnd": "9000000.00",
+          "max_vnd": "12000000.00",
+          "min_million_vnd": "9.000000",
+          "max_million_vnd": "12.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "job_description",
+            "alias": "tin học văn phòng",
+            "snippet": "đọc hiểu tài liệu chuyên ngành là một lợi thế; Kỹ năng tin học văn phòng tốt, tư duy logic, chịu áp lực tốt; Kỹ năng thiết lập kế hoạch, phân ",
+            "polarity": "mention",
+            "start": 845,
+            "end": 862
+          },
+          {
+            "skill_id": "planning",
+            "field": "job_description",
+            "alias": "lập kế hoạch",
+            "snippet": "hòng tốt, tư duy logic, chịu áp lực tốt; Kỹ năng thiết lập kế hoạch, phân tích dữ liệu, giao tiếp xử lý tình huống tốt.",
+            "polarity": "mention",
+            "start": 913,
+            "end": 925
+          },
+          {
+            "skill_id": "communication",
+            "field": "job_description",
+            "alias": "giao tiếp",
+            "snippet": "ực tốt; Kỹ năng thiết lập kế hoạch, phân tích dữ liệu, giao tiếp xử lý tình huống tốt.",
+            "polarity": "mention",
+            "start": 946,
+            "end": 955
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 46281,
+      "location": "Hoàn Kiếm số 915 đường Hồng Hà, phường Chương Dương Ha Noi",
+      "job_industry": "Thực tập sinh",
+      "salary": "8000000 - 10000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hoàn Kiếm số 915 đường Hồng Hà, phường Chương Dương Ha Noi"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Hoàn Kiếm số 915 đường Hồng Hà, phường Chương Dương Ha Noi",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Thực tập sinh"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 61400,
+      "location": null,
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 15.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "hanh nhẹn, trung thực, chịu khó. -Sử dụng các ứng dụng tin học văn phòng.",
+            "polarity": "mention",
+            "start": 355,
+            "end": 372
+          },
+          {
+            "skill_id": "problem_solving",
+            "field": "job_description",
+            "alias": "giải quyết vấn đề",
+            "snippet": " khi có chỉ đạo từ cấp trên. – Xác định, chẩn đoán, và giải quyết vấn đề đối với yêu cầu của người sử dụng máy tính cá nhân, phần mềm máy tính",
+            "polarity": "mention",
+            "start": 285,
+            "end": 302
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 60637,
+      "location": null,
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "làm việc nhóm",
+            "snippet": "át thị trường - Có thể đi công tác - Làm việc độc lập, làm việc nhóm, năng động, nhiệt tình, trung thực",
+            "polarity": "mention",
+            "start": 323,
+            "end": 336
+          },
+          {
+            "skill_id": "leadership",
+            "field": "job_description",
+            "alias": "lãnh đạo",
+            "snippet": "c kết luận và đề xuất về chiến lược kinh doanh cho Ban lãnh đạo dựa trên các kết quả nghiên cứu thị trường - Làm việc tại các địa phư",
+            "polarity": "mention",
+            "start": 165,
+            "end": 173
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 61443,
+      "location": null,
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 15.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": null,
+          "status": "missing"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "hanh nhẹn, trung thực, chịu khó. -Sử dụng các ứng dụng tin học văn phòng.",
+            "polarity": "mention",
+            "start": 355,
+            "end": 372
+          },
+          {
+            "skill_id": "problem_solving",
+            "field": "job_description",
+            "alias": "giải quyết vấn đề",
+            "snippet": " khi có chỉ đạo từ cấp trên. – Xác định, chẩn đoán, và giải quyết vấn đề đối với yêu cầu của người sử dụng máy tính cá nhân, phần mềm máy tính",
+            "polarity": "mention",
+            "start": 285,
+            "end": 302
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 395113,
+      "location": "Miếu Đầm, Nam Từ liêm, Hà Nội | tầng 6, tòa nhà Pico Plaza, số 20, đường Cộng Hòa, phường 12, quận Tân Bình, TP HCM",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "2.500.000 - 4.500.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Miếu Đầm, Nam Từ liêm, Hà Nội",
+            "tầng 6, tòa nhà Pico Plaza, số 20, đường Cộng Hòa, phường 12, quận Tân Bình, TP HCM"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108",
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hà Nội",
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Miếu Đầm, Nam Từ liêm, Hà Nội => Hà Nội",
+            "tầng 6, tòa nhà Pico Plaza, số 20, đường Cộng Hòa, phường 12, quận Tân Bình, TP HCM => Hồ Chí Minh"
+          ],
+          "display": "Miếu Đầm, Nam Từ liêm, Hà Nội; tầng 6, tòa nhà Pico Plaza, số 20, đường Cộng Hòa, phường 12, quận Tân Bình, TP HCM",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "2500000.00",
+          "max_original": "4500000.00",
+          "min_vnd": "2500000.00",
+          "max_vnd": "4500000.00",
+          "min_million_vnd": "2.500000",
+          "max_million_vnd": "4.500000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 363221,
+      "location": "Quận Thanh Xuân, Hà Nội",
+      "job_industry": "Thư ký / Hành chánh , Nhân sự",
+      "salary": "18 triệu - 25 triệu",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Quận Thanh Xuân, Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Quận Thanh Xuân, Hà Nội => Hà Nội"
+          ],
+          "display": "Quận Thanh Xuân, Hà Nội",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "administration",
+            "hr"
+          ],
+          "source_tokens": [
+            "Thư ký",
+            "Hành chánh",
+            "Nhân sự"
+          ],
+          "unresolved_tokens": [
+            "Hành chánh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "18000000.00",
+          "max_original": "25000000.00",
+          "min_vnd": "18000000.00",
+          "max_vnd": "25000000.00",
+          "min_million_vnd": "18.000000",
+          "max_million_vnd": "25.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "unresolved"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": " khả năng nhìn nhận, đánh giá, có kỹ năng phỏng vấn và đàm phán tốt. - Ứng viên sử dụng thành thạo các hình thức tuyển dụng Social Me",
+            "polarity": "mention",
+            "start": 263,
+            "end": 271
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": " tổ chức phỏng vấn, đánh giá ứng viên. - Thương lượng, đàm phán chế độ, gửi thư mời nhận việc tới ứng viên. - Trong quá trình làm việ",
+            "polarity": "mention",
+            "start": 1151,
+            "end": 1159
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 499373,
+      "location": "36 Trần Văn Dư, Phường 13, Quận Tân Bình, Tp HCM.",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "6.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "36 Trần Văn Dư, Phường 13, Quận Tân Bình, Tp HCM."
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "36 Trần Văn Dư, Phường 13, Quận Tân Bình, Tp HCM. => Hồ Chí Minh"
+          ],
+          "display": "36 Trần Văn Dư, Phường 13, Quận Tân Bình, Tp HCM.",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "6000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "6000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "6.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 546182,
+      "location": "Tòa nhà Viễn Đông, số 10 ngõ 16 Hoàng câu | Tầng 6, phòng 606, Tòa nhà Viễn Đông, 36 Hoàng Cầu, Đống Đa",
+      "job_industry": "Xây dựng",
+      "salary": "8.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tòa nhà Viễn Đông, số 10 ngõ 16 Hoàng câu",
+            "Tầng 6, phòng 606, Tòa nhà Viễn Đông, 36 Hoàng Cầu, Đống Đa"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Tòa nhà Viễn Đông, số 10 ngõ 16 Hoàng câu; Tầng 6, phòng 606, Tòa nhà Viễn Đông, 36 Hoàng Cầu, Đống Đa",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "construction"
+          ],
+          "source_tokens": [
+            "Xây dựng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": " vực vật liệu xây dựng. • Ưu tiên ứng viên có khả năng giao tiếp bằng Tiếng Anh.tiếng trung. • Khả năng giải quyết vấn đề, xử lý tình ",
+            "polarity": "mention",
+            "start": 277,
+            "end": 286
+          },
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "Tiếng Anh",
+            "snippet": "ây dựng. • Ưu tiên ứng viên có khả năng giao tiếp bằng Tiếng Anh.tiếng trung. • Khả năng giải quyết vấn đề, xử lý tình huống phản hồi ",
+            "polarity": "mention",
+            "start": 292,
+            "end": 301
+          },
+          {
+            "skill_id": "chinese",
+            "field": "requirements",
+            "alias": "tiếng trung",
+            "snippet": " Ưu tiên ứng viên có khả năng giao tiếp bằng Tiếng Anh.tiếng trung. • Khả năng giải quyết vấn đề, xử lý tình huống phản hồi của khách hà",
+            "polarity": "mention",
+            "start": 302,
+            "end": 313
+          },
+          {
+            "skill_id": "problem_solving",
+            "field": "requirements",
+            "alias": "giải quyết vấn đề",
+            "snippet": " năng giao tiếp bằng Tiếng Anh.tiếng trung. • Khả năng giải quyết vấn đề, xử lý tình huống phản hồi của khách hàng. • Kỹ năng giao tiếp và làm",
+            "polarity": "mention",
+            "start": 326,
+            "end": 343
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": " với từng sảnphẩm và từng kênh bán hàng. • Thỏa thuận, đàm phán và ký kết hợp đồng thương mại, thu hồi công nợ. • Mở rộng, phát triển",
+            "polarity": "mention",
+            "start": 488,
+            "end": 496
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 520896,
+      "location": "online",
+      "job_industry": "Bán hàng - Kinh doanh",
+      "salary": "100.000 - 7.200.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "online"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "online",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "sales"
+          ],
+          "source_tokens": [
+            "Bán hàng - Kinh doanh"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "100000.00",
+          "max_original": "7200000.00",
+          "min_vnd": "100000.00",
+          "max_vnd": "7200000.00",
+          "min_million_vnd": "0.100000",
+          "max_million_vnd": "7.200000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [],
+          "status": "unresolved"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 230203,
+      "location": "Tầng 4 - Tòa nhà Nam Hải Lakeview, KĐT Vĩnh Hoàng | Tầng 4, Tòa nhà Nam Hải Lakeview, Lô 1-9A, Khu đô thị Vĩnh Hoàng, Phường Hoàng Văn Thụ, Quận Hoàng Mai",
+      "job_industry": "Chăm sóc khách hàng",
+      "salary": "8.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tầng 4 - Tòa nhà Nam Hải Lakeview, KĐT Vĩnh Hoàng",
+            "Tầng 4, Tòa nhà Nam Hải Lakeview, Lô 1-9A, Khu đô thị Vĩnh Hoàng, Phường Hoàng Văn Thụ, Quận Hoàng Mai"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Tầng 4 - Tòa nhà Nam Hải Lakeview, KĐT Vĩnh Hoàng; Tầng 4, Tòa nhà Nam Hải Lakeview, Lô 1-9A, Khu đô thị Vĩnh Hoàng, Phường Hoàng Văn Thụ, Quận Hoàng Mai",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "customer_service"
+          ],
+          "source_tokens": [
+            "Chăm sóc khách hàng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "facebook_ads",
+            "field": "job_description",
+            "alias": "Facebook ads",
+            "snippet": "ếp - Biết xây dựng và quản trị website, chạy quảng cáo Facebook ads, Tiktok,.. là 1 lợi thế - Thực hiện các công việc khác theo yêu cầu c",
+            "polarity": "mention",
+            "start": 527,
+            "end": 539
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 250680,
+      "location": "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa",
+      "job_industry": "Chưa xác định",
+      "salary": "10.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa => Hà Nội; Hồ Chí Minh"
+          ],
+          "display": "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "10000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "10000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "10.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": " hiểm, Tài chính – Ngân hàng, là một lợi thế - Kỹ năng giao tiếp và đàm phán - Kỹ năng tư vấn & chăm sóc khách hàng - Kỹ năng xây dựng",
+            "polarity": "mention",
+            "start": 182,
+            "end": 191
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": "ính – Ngân hàng, là một lợi thế - Kỹ năng giao tiếp và đàm phán - Kỹ năng tư vấn & chăm sóc khách hàng - Kỹ năng xây dựng mối quan hệ",
+            "polarity": "mention",
+            "start": 195,
+            "end": 203
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 172388,
+      "location": "7th & 15th Floor, Capital Tower, 109 Tran Hung Dao, Hoan Kiem, Hanoi. Lầu 29& 30, Lim Tower, 9-10 Tôn Đức Thắng, phường Bến Nghé, Quận 1, Tp.HCM.",
+      "job_industry": "Chưa xác định",
+      "salary": "15.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "7th & 15th Floor, Capital Tower, 109 Tran Hung Dao, Hoan Kiem, Hanoi. Lầu 29& 30, Lim Tower, 9-10 Tôn Đức Thắng, phường Bến Nghé, Quận 1, Tp.HCM."
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: 7th & 15th Floor, Capital Tower, 109 Tran Hung Dao, Hoan Kiem, Hanoi. Lầu 29& 30, Lim Tower, 9-10 Tôn Đức Thắng, phường Bến Nghé, Quận 1, Tp.HCM. => Hà Nội; Hồ Chí Minh"
+          ],
+          "display": "7th & 15th Floor, Capital Tower, 109 Tran Hung Dao, Hoan Kiem, Hanoi. Lầu 29& 30, Lim Tower, 9-10 Tôn Đức Thắng, phường Bến Nghé, Quận 1, Tp.HCM.",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "15000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "15000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "15.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "ản, kinh tế, hoặc các ngành nghề liên quan Có khả năng giao tiếp tốt và xử lý tình huống tốt Có kỹ năng đàm phán và thuyết phục khách ",
+            "polarity": "mention",
+            "start": 153,
+            "end": 162
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": " năng giao tiếp tốt và xử lý tình huống tốt Có kỹ năng đàm phán và thuyết phục khách hàng Ưu tiên ứng viên có kinh nghiệm làm việc li",
+            "polarity": "mention",
+            "start": 202,
+            "end": 210
+          },
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "Excel",
+            "snippet": "n làm việc tích cực và chấp nhận thử thách mới Kĩ năng Excel, tin học văn phòng tốt.",
+            "polarity": "mention",
+            "start": 456,
+            "end": 461
+          },
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "iệc tích cực và chấp nhận thử thách mới Kĩ năng Excel, tin học văn phòng tốt.",
+            "polarity": "mention",
+            "start": 463,
+            "end": 480
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": "hi giải quyết các khoản phải thu. Gặp mặt, trao đổi và đàm phán với khách hàng để có hướng giải quyết những khúc mắc của khách hàng P",
+            "polarity": "mention",
+            "start": 385,
+            "end": 393
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 78241,
+      "location": "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa",
+      "job_industry": "Chưa xác định",
+      "salary": "25.000.000 - 30.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa => Hà Nội; Hồ Chí Minh"
+          ],
+          "display": "HCM: Manulife Plaza, 75 Hoàng Văn Thái, P. Tân Phú, Q7, TP. Hồ Chí Minh - HN: 1152-1154 Đường Láng, phường Láng Thượng, quận Đống Đa",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "25000000.00",
+          "max_original": "30000000.00",
+          "min_vnd": "25000000.00",
+          "max_vnd": "30000000.00",
+          "min_million_vnd": "25.000000",
+          "max_million_vnd": "30.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "sale trong ngành Tài chính/Ngân hàng/Bảo hiểm -Kỹ năng giao tiếp và đàm phán. -Kỹ năng tư vấn bán hàng và chăm sóc khách hàng. -Kỹ năn",
+            "polarity": "mention",
+            "start": 195,
+            "end": 204
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": "ành Tài chính/Ngân hàng/Bảo hiểm -Kỹ năng giao tiếp và đàm phán. -Kỹ năng tư vấn bán hàng và chăm sóc khách hàng. -Kỹ năng xây dựng m",
+            "polarity": "mention",
+            "start": 208,
+            "end": 216
+          },
+          {
+            "skill_id": "planning",
+            "field": "requirements",
+            "alias": "lập kế hoạch",
+            "snippet": "óc khách hàng. -Kỹ năng xây dựng mối quan hệ. -Kỹ năng lập kế hoạch và quản lý thời gian. -Tác phong chuyên nghiệp, chịu được áp lực cao ",
+            "polarity": "mention",
+            "start": 307,
+            "end": 319
+          },
+          {
+            "skill_id": "time_management",
+            "field": "requirements",
+            "alias": "quản lý thời gian",
+            "snippet": "Kỹ năng xây dựng mối quan hệ. -Kỹ năng lập kế hoạch và quản lý thời gian. -Tác phong chuyên nghiệp, chịu được áp lực cao của công việc",
+            "polarity": "mention",
+            "start": 323,
+            "end": 340
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 389738,
+      "location": "số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố | Tòa nhà Lawrence S.Ting, số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố, Phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh, Việt Nam",
+      "job_industry": "Điện - Điện tử - Điện lạnh / Vận hành - Bảo trì - Bảo dưỡng",
+      "salary": "7.000.000 - 8.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố",
+            "Tòa nhà Lawrence S.Ting, số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố, Phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh, Việt Nam"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Tòa nhà Lawrence S.Ting, số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố, Phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh, Việt Nam => Hồ Chí Minh"
+          ],
+          "display": "số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố; Tòa nhà Lawrence S.Ting, số 801 đường Nguyễn Văn Linh, khu A-Đô thị mới Nam Thành Phố, Phường Tân Phú, Quận 7, Thành phố Hồ Chí Minh, Việt Nam",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "electrical",
+            "maintenance"
+          ],
+          "source_tokens": [
+            "Điện - Điện tử - Điện lạnh",
+            "Vận hành - Bảo trì - Bảo dưỡng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "8000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "8000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "8.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 315790,
+      "location": "Lầu 2, Tanimex, Lô 2, 5A, CN 13, KCN Tân Bình, Tây Thạnh | Lô 23, Đường Số 7, KCN Tân Đức, Đức Hòa Hạ, Đức Hòa, Long An, Việt Nam",
+      "job_industry": "Kế toán / Kiểm toán",
+      "salary": "9.000.000 - 11.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Lầu 2, Tanimex, Lô 2, 5A, CN 13, KCN Tân Bình, Tây Thạnh",
+            "Lô 23, Đường Số 7, KCN Tân Đức, Đức Hòa Hạ, Đức Hòa, Long An, Việt Nam"
+          ],
+          "ids": [
+            "fc01961aaf406192b72d95cd70596f94"
+          ],
+          "labels": [
+            "Long An"
+          ],
+          "evidence": [
+            "Lô 23, Đường Số 7, KCN Tân Đức, Đức Hòa Hạ, Đức Hòa, Long An, Việt Nam => Long An"
+          ],
+          "display": "Lầu 2, Tanimex, Lô 2, 5A, CN 13, KCN Tân Bình, Tây Thạnh; Lô 23, Đường Số 7, KCN Tân Đức, Đức Hòa Hạ, Đức Hòa, Long An, Việt Nam",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "accounting"
+          ],
+          "source_tokens": [
+            "Kế toán",
+            "Kiểm toán"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "9000000.00",
+          "max_original": "11000000.00",
+          "min_vnd": "9000000.00",
+          "max_vnd": "11000000.00",
+          "min_million_vnd": "9.000000",
+          "max_million_vnd": "11.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "g , đại học chuyên ngành kế toán. - Sử dụng thành thạo tin học văn phòng, ưu tiên biết xuất hóa đơn điện tử trên BKAV, biết sử dụng các phần m",
+            "polarity": "mention",
+            "start": 73,
+            "end": 90
+          },
+          {
+            "skill_id": "accounting_software",
+            "field": "requirements",
+            "alias": "phần mềm kế toán",
+            "snippet": " biết xuất hóa đơn điện tử trên BKAV, biết sử dụng các phần mềm kế toán Asia, Misa. - Kinh nghiệm 1 năm trở lên. - Nhanh nhẹn, hoạt bát, có t",
+            "polarity": "mention",
+            "start": 154,
+            "end": 170
+          },
+          {
+            "skill_id": "misa",
+            "field": "requirements",
+            "alias": "Misa",
+            "snippet": " tử trên BKAV, biết sử dụng các phần mềm kế toán Asia, Misa. - Kinh nghiệm 1 năm trở lên. - Nhanh nhẹn, hoạt bát, có tinh thần tr",
+            "polarity": "mention",
+            "start": 177,
+            "end": 181
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 215089,
+      "location": "84 Tân Hưng, Phường 12 | 12 Thuận Kiều, P.12, Quận 5, TP. HCM",
+      "job_industry": "Giáo dục - Đào tạo / Chăm sóc khách hàng",
+      "salary": "11.000.000 - 13.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "84 Tân Hưng, Phường 12",
+            "12 Thuận Kiều, P.12, Quận 5, TP. HCM"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "12 Thuận Kiều, P.12, Quận 5, TP. HCM => Hồ Chí Minh"
+          ],
+          "display": "84 Tân Hưng, Phường 12; 12 Thuận Kiều, P.12, Quận 5, TP. HCM",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [
+            "customer_service",
+            "education"
+          ],
+          "source_tokens": [
+            "Giáo dục - Đào tạo",
+            "Chăm sóc khách hàng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "11000000.00",
+          "max_original": "13000000.00",
+          "min_vnd": "11000000.00",
+          "max_vnd": "13000000.00",
+          "min_million_vnd": "11.000000",
+          "max_million_vnd": "13.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 469304,
+      "location": "20 Sông Thao. P2.",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "7.000.000 - 7.500.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "20 Sông Thao. P2."
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "20 Sông Thao. P2.",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "7500000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "7500000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "7.500000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "excel",
+            "field": "job_description",
+            "alias": "excel",
+            "snippet": "c văn phòng. Mô tả công việc: Scan bản vẽ cơ khí. Nhập excel quản lý đơn hàng Các công việc khác được giao",
+            "polarity": "mention",
+            "start": 118,
+            "end": 123
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 276009,
+      "location": "Số 30 đường Đồng Mới, KCN Trường An, Xã An Khánh | Số 18 nằm phía trong Khu TT Nhà hát chèo, Ngõ 169 Doãn Kế Thiện, Phường Mai Dịch, Quận Cầu Giấy",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "4.000.000 - 6.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Số 30 đường Đồng Mới, KCN Trường An, Xã An Khánh",
+            "Số 18 nằm phía trong Khu TT Nhà hát chèo, Ngõ 169 Doãn Kế Thiện, Phường Mai Dịch, Quận Cầu Giấy"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "Số 30 đường Đồng Mới, KCN Trường An, Xã An Khánh; Số 18 nằm phía trong Khu TT Nhà hát chèo, Ngõ 169 Doãn Kế Thiện, Phường Mai Dịch, Quận Cầu Giấy",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "4000000.00",
+          "max_original": "6000000.00",
+          "min_vnd": "4000000.00",
+          "max_vnd": "6000000.00",
+          "min_million_vnd": "4.000000",
+          "max_million_vnd": "6.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "làm việc nhóm",
+            "snippet": " tình trong công việc. – Có khả năng làm việc độc lập, làm việc nhóm, nhiệt huyết, chủ động sáng tạo trong công việc. – Thời hạn thực tập ",
+            "polarity": "mention",
+            "start": 284,
+            "end": 297
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 462711,
+      "location": "106/15 Trần Thị Trọng, phường 15",
+      "job_industry": "Thực tập sinh / Lao động phổ thông",
+      "salary": "1.000.000 - 3.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "106/15 Trần Thị Trọng, phường 15"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "106/15 Trần Thị Trọng, phường 15",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [
+            "general_labor"
+          ],
+          "source_tokens": [
+            "Thực tập sinh",
+            "Lao động phổ thông"
+          ],
+          "unresolved_tokens": [
+            "Thực tập sinh"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "1000000.00",
+          "max_original": "3000000.00",
+          "min_vnd": "1000000.00",
+          "max_vnd": "3000000.00",
+          "min_million_vnd": "1.000000",
+          "max_million_vnd": "3.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "phát triển nghề nghiệp trong lĩnh vực nhân sự. Kỹ năng giao tiếp tốt, khả năng làm việc nhóm và độc lập. Sử dụng thành thạo Microsoft ",
+            "polarity": "mention",
+            "start": 171,
+            "end": 180
+          },
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "làm việc nhóm",
+            "snippet": "rong lĩnh vực nhân sự. Kỹ năng giao tiếp tốt, khả năng làm việc nhóm và độc lập. Sử dụng thành thạo Microsoft Office (Word, Excel, PowerPo",
+            "polarity": "mention",
+            "start": 195,
+            "end": 208
+          },
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "Microsoft Office",
+            "snippet": " khả năng làm việc nhóm và độc lập. Sử dụng thành thạo Microsoft Office (Word, Excel, PowerPoint). Chăm chỉ, nhiệt tình, có trách nhiệm và họ",
+            "polarity": "mention",
+            "start": 240,
+            "end": 256
+          },
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "Excel",
+            "snippet": "và độc lập. Sử dụng thành thạo Microsoft Office (Word, Excel, PowerPoint). Chăm chỉ, nhiệt tình, có trách nhiệm và học hỏi nhanh.",
+            "polarity": "mention",
+            "start": 264,
+            "end": 269
+          },
+          {
+            "skill_id": "powerpoint",
+            "field": "requirements",
+            "alias": "PowerPoint",
+            "snippet": "lập. Sử dụng thành thạo Microsoft Office (Word, Excel, PowerPoint). Chăm chỉ, nhiệt tình, có trách nhiệm và học hỏi nhanh.",
+            "polarity": "mention",
+            "start": 271,
+            "end": 281
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 164465,
+      "location": "248A Nơ Trang Long, Phường 12, Quận Bình Thạnh",
+      "job_industry": "Chưa xác định",
+      "salary": "8.000.000 - 12.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "248A Nơ Trang Long, Phường 12, Quận Bình Thạnh"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "248A Nơ Trang Long, Phường 12, Quận Bình Thạnh",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "12000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "12000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "12.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [
+            "remote"
+          ],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "Giao tiếp",
+            "snippet": "hàng - Khả năng tư vấn, bán hàng, cắt liều theo bệnh - Giao tiếp tốt, nhanh nhẹn - Hiểu biết về GPP, Dược lý - Nếu ứng viên muốn vào v",
+            "polarity": "mention",
+            "start": 232,
+            "end": 241
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 76923,
+      "location": "43/9A Phan Văn Đối, xã Bà Điểm, Hóc Môn",
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "43/9A Phan Văn Đối, xã Bà Điểm, Hóc Môn"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "43/9A Phan Văn Đối, xã Bà Điểm, Hóc Môn",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "9.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 108795,
+      "location": "198 Hoàng Văn Thụ Phường 9 Phú Nhuận",
+      "job_industry": "Chưa xác định",
+      "salary": "6.000.000 - 8.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "198 Hoàng Văn Thụ Phường 9 Phú Nhuận"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [],
+          "display": "198 Hoàng Văn Thụ Phường 9 Phú Nhuận",
+          "status": "unresolved"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "6000000.00",
+          "max_original": "8000000.00",
+          "min_vnd": "6000000.00",
+          "max_vnd": "8000000.00",
+          "min_million_vnd": "6.000000",
+          "max_million_vnd": "8.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 604908,
+      "location": "Hồ Chí Minh: F-Town 3, 3 Võ Chí Công, Phường Long Thạnh Mỹ, TP. Thủ Đức, Ho Chi Minh City, Vietnam, Thủ Đức - Hà Nội: FPT Building, 17 Duy Tân Str., Cầu Giấy District, Hanoi, Cầu Giấy - Đà Nẵng: Tòa Nhà FPT Complex, Ðường Nam Kỳ Khởi Nghĩa, Phường Hoà Hải, Quận Ngũ Hành Sơn, TP.Ðà Nẵng, Ngũ Hành Sơn",
+      "job_industry": "Công nghệ Thông tin, Điện/Điện tử/Viễn thông, IoT/Embedded Engineer, Điện tử/Phần cứng, Embedded Engineer/Lập trình nhúng, Việc làm IT",
+      "salary": "Thỏa thuận",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh: F-Town 3, 3 Võ Chí Công, Phường Long Thạnh Mỹ, TP. Thủ Đức, Ho Chi Minh City, Vietnam, Thủ Đức - Hà Nội: FPT Building, 17 Duy Tân Str., Cầu Giấy District, Hanoi, Cầu Giấy - Đà Nẵng: Tòa Nhà FPT Complex, Ðường Nam Kỳ Khởi Nghĩa, Phường Hoà Hải, Quận Ngũ Hành Sơn, TP.Ðà Nẵng, Ngũ Hành Sơn"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Hồ Chí Minh: F-Town 3, 3 Võ Chí Công, Phường Long Thạnh Mỹ, TP. Thủ Đức, Ho Chi Minh City, Vietnam, Thủ Đức - Hà Nội: FPT Building, 17 Duy Tân Str., Cầu Giấy District, Hanoi, Cầu Giấy - Đà Nẵng: Tòa Nhà FPT Complex, Ðường Nam Kỳ Khởi Nghĩa, Phường Hoà Hải, Quận Ngũ Hành Sơn, TP.Ðà Nẵng, Ngũ Hành Sơn => Hà Nội; Hồ Chí Minh; Đà Nẵng"
+          ],
+          "display": "Hồ Chí Minh: F-Town 3, 3 Võ Chí Công, Phường Long Thạnh Mỹ, TP. Thủ Đức, Ho Chi Minh City, Vietnam, Thủ Đức - Hà Nội: FPT Building, 17 Duy Tân Str., Cầu Giấy District, Hanoi, Cầu Giấy - Đà Nẵng: Tòa Nhà FPT Complex, Ðường Nam Kỳ Khởi Nghĩa, Phường Hoà Hải, Quận Ngũ Hành Sơn, TP.Ðà Nẵng, Ngũ Hành Sơn",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "electrical",
+            "software"
+          ],
+          "source_tokens": [
+            "Công nghệ Thông tin",
+            "Điện",
+            "Điện tử",
+            "Viễn thông",
+            "IoT",
+            "Embedded Engineer",
+            "Phần cứng",
+            "Lập trình nhúng",
+            "Việc làm IT"
+          ],
+          "unresolved_tokens": [
+            "Viễn thông",
+            "IoT",
+            "Embedded Engineer",
+            "Phần cứng",
+            "Lập trình nhúng"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": false,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [],
+          "status": "missing"
+        },
+        "skills": [
+          {
+            "skill_id": "problem_solving",
+            "field": "requirements",
+            "alias": "problem solving",
+            "snippet": "• Ability to troubleshoot issues to resolution. Strong problem solving and root cause analysis skills. • Ability and ease with using lab too",
+            "polarity": "mention",
+            "start": 422,
+            "end": 437
+          },
+          {
+            "skill_id": "git",
+            "field": "requirements",
+            "alias": "GIT",
+            "snippet": "xperience with configuration management software (SVN, GIT) • Ability to analyze / study new technical, new hardware. • Excellen",
+            "polarity": "mention",
+            "start": 618,
+            "end": 621
+          },
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "teamwork",
+            "snippet": "alyze / study new technical, new hardware. • Excellent teamwork and communication skills. Nice to have: • Overall understanding of au",
+            "polarity": "mention",
+            "start": 693,
+            "end": 701
+          },
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "communication skills",
+            "snippet": " new technical, new hardware. • Excellent teamwork and communication skills. Nice to have: • Overall understanding of automotive system • Good at",
+            "polarity": "mention",
+            "start": 706,
+            "end": 726
+          },
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "English",
+            "snippet": "• Overall understanding of automotive system • Good at English communication Kỹ năng yêu cầu: Tiếng Anh, Embedded",
+            "polarity": "mention",
+            "start": 797,
+            "end": 804
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 43568,
+      "location": "Hồ Chí Minh Bình Dương Tiền Giang",
+      "job_industry": "Vận tải - Lái xe/ Tài xế, Vật tư/Thiết bị/Mua hàng, Thống kê, Giao thông/Vận tải/Thủy lợi/Cầu đường, Giao nhận/ Vận chuyển/ Kho bãi",
+      "salary": "8 - 15 triệu",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh Bình Dương Tiền Giang"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Hồ Chí Minh Bình Dương Tiền Giang => Bình Dương; Hồ Chí Minh"
+          ],
+          "display": "Hồ Chí Minh Bình Dương Tiền Giang",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "logistics",
+            "transport"
+          ],
+          "source_tokens": [
+            "Vận tải - Lái xe",
+            "Tài xế",
+            "Vật tư",
+            "Thiết bị",
+            "Mua hàng",
+            "Thống kê",
+            "Giao thông",
+            "Vận tải",
+            "Thủy lợi",
+            "Cầu đường",
+            "Giao nhận",
+            "Vận chuyển",
+            "Kho bãi"
+          ],
+          "unresolved_tokens": [
+            "Vận tải - Lái xe",
+            "Tài xế",
+            "Thống kê",
+            "Giao thông",
+            "Thủy lợi",
+            "Cầu đường"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": "Tìm kiếm & làm việc với nhà cung cấp Lấy báo giá, đàm phán giá và thời gian giao hàng Lên đơn đặt hàng, theo dõi tiến độ Phối hợ",
+            "polarity": "mention",
+            "start": 50,
+            "end": 58
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 603287,
+      "location": "Thị xã Kỳ Anh, Hà Tĩnh Thành phố Hạ Long, Thị xã Quảng Yên, Quảng Ninh",
+      "job_industry": "Kỹ thuật ứng dụng / Cơ khí , Bảo trì / Sửa chữa",
+      "salary": "Cạnh tranh",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Thị xã Kỳ Anh, Hà Tĩnh Thành phố Hạ Long, Thị xã Quảng Yên, Quảng Ninh"
+          ],
+          "ids": [],
+          "labels": [],
+          "evidence": [
+            "AMBIGUOUS: Thị xã Kỳ Anh, Hà Tĩnh Thành phố Hạ Long, Thị xã Quảng Yên, Quảng Ninh => Hà Tĩnh; Quảng Ninh"
+          ],
+          "display": "Thị xã Kỳ Anh, Hà Tĩnh Thành phố Hạ Long, Thị xã Quảng Yên, Quảng Ninh",
+          "status": "ambiguous"
+        },
+        "industries": {
+          "ids": [
+            "maintenance"
+          ],
+          "source_tokens": [
+            "Kỹ thuật ứng dụng",
+            "Cơ khí",
+            "Bảo trì",
+            "Sửa chữa"
+          ],
+          "unresolved_tokens": [
+            "Kỹ thuật ứng dụng",
+            "Cơ khí",
+            "Sửa chữa"
+          ],
+          "status": "partial"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "unresolved"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 275787,
+      "location": "767 Phan Văn Trị, Phường 7 | 140/23 Lê Đức Thọ, Phường 6, Quận Gò Vấp, TP Hồ Chí Minh",
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 13.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "767 Phan Văn Trị, Phường 7",
+            "140/23 Lê Đức Thọ, Phường 6, Quận Gò Vấp, TP Hồ Chí Minh"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "140/23 Lê Đức Thọ, Phường 6, Quận Gò Vấp, TP Hồ Chí Minh => Hồ Chí Minh"
+          ],
+          "display": "767 Phan Văn Trị, Phường 7; 140/23 Lê Đức Thọ, Phường 6, Quận Gò Vấp, TP Hồ Chí Minh",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "13000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "13000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "13.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [],
+          "status": "unresolved"
+        },
+        "skills": [
+          {
+            "skill_id": "photoshop",
+            "field": "job_description",
+            "alias": "Photoshop",
+            "snippet": " công ty - Sử dụng thành thạo các phần mềm thiết Adobe Photoshop, Corel Draw, AI… - Có trách nhiệm cao, tự giác, biết chịu khó. - Nhan",
+            "polarity": "mention",
+            "start": 335,
+            "end": 344
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 388444,
+      "location": "Tòa nhà Nowzone, 235 Nguyễn Văn Cừ, phường Nguyễn Cư Trinh | Toà Nhà SaiGon Centre tháp 2, 67 Lê Lợi - Phường Bến Nghé - Quận 1 - TP Hồ Chí Minh.",
+      "job_industry": "Chưa xác định",
+      "salary": "40.000.000 - 70.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tòa nhà Nowzone, 235 Nguyễn Văn Cừ, phường Nguyễn Cư Trinh",
+            "Toà Nhà SaiGon Centre tháp 2, 67 Lê Lợi - Phường Bến Nghé - Quận 1 - TP Hồ Chí Minh."
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Toà Nhà SaiGon Centre tháp 2, 67 Lê Lợi - Phường Bến Nghé - Quận 1 - TP Hồ Chí Minh. => Hồ Chí Minh"
+          ],
+          "display": "Tòa nhà Nowzone, 235 Nguyễn Văn Cừ, phường Nguyễn Cư Trinh; Toà Nhà SaiGon Centre tháp 2, 67 Lê Lợi - Phường Bến Nghé - Quận 1 - TP Hồ Chí Minh.",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "40000000.00",
+          "max_original": "70000000.00",
+          "min_vnd": "40000000.00",
+          "max_vnd": "70000000.00",
+          "min_million_vnd": "40.000000",
+          "max_million_vnd": "70.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "g nguồn khách hàng tiềm năng. - Tự tin, khéo léo trong giao tiếp, kỹ năng thuyết trình và ngoại hình sáng là một lợi thế - Ưu tiên ứng",
+            "polarity": "mention",
+            "start": 339,
+            "end": 348
+          },
+          {
+            "skill_id": "presentation",
+            "field": "requirements",
+            "alias": "thuyết trình",
+            "snippet": "tiềm năng. - Tự tin, khéo léo trong giao tiếp, kỹ năng thuyết trình và ngoại hình sáng là một lợi thế - Ưu tiên ứng viên có tham vọng về ",
+            "polarity": "mention",
+            "start": 358,
+            "end": 370
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 439659,
+      "location": "486A Trương Công Định P8 Thành Phố Vũng Tàu | Số 486A Trương Công Định, Phường 8, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu",
+      "job_industry": "Chưa xác định",
+      "salary": "7.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "486A Trương Công Định P8 Thành Phố Vũng Tàu",
+            "Số 486A Trương Công Định, Phường 8, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu"
+          ],
+          "ids": [
+            "dd1f4688d2ee5bd07514f54cef1dcfbe"
+          ],
+          "labels": [
+            "Bà Rịa Vũng Tàu"
+          ],
+          "evidence": [
+            "Số 486A Trương Công Định, Phường 8, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu => Bà Rịa Vũng Tàu"
+          ],
+          "display": "486A Trương Công Định P8 Thành Phố Vũng Tàu; Số 486A Trương Công Định, Phường 8, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "7000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "7000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "7.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "excel",
+            "snippet": "Có kỹ năng excel và ứng dụng tốt - Độ tuổi từ 20 - 35 - Ưu tiên có kinh nghiệm kế toán",
+            "polarity": "mention",
+            "start": 11,
+            "end": 16
+          },
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": "c bạn ứng viên mới ra trường - Thành thạo word, excel, tin học văn phòng, phần mềm kế toán - Nhanh nhẹn, cẩn thận về mặt số liệu, chăm chỉ nhi",
+            "polarity": "mention",
+            "start": 205,
+            "end": 222
+          },
+          {
+            "skill_id": "accounting_software",
+            "field": "requirements",
+            "alias": "phần mềm kế toán",
+            "snippet": "ra trường - Thành thạo word, excel, tin học văn phòng, phần mềm kế toán - Nhanh nhẹn, cẩn thận về mặt số liệu, chăm chỉ nhiệt tình. - Có kỹ n",
+            "polarity": "mention",
+            "start": 224,
+            "end": 240
+          },
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "thận về mặt số liệu, chăm chỉ nhiệt tình. - Có kỹ năng giao tiếp, sắp xếp công việc hiệu quả - Chịu được áp lực công việc cao",
+            "polarity": "mention",
+            "start": 314,
+            "end": 323
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": "ên quan đến các dịch vụ, dự án của Công ty; - Tham gia đàm phán các hợp đồng thương mại, theo dõi các hợp đồng dự án/dịch vụ mà Công ",
+            "polarity": "mention",
+            "start": 292,
+            "end": 300
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 10719,
+      "location": "Hà Nội; Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế",
+      "job_industry": "Việc làm cấp cao",
+      "salary": "Đang cập nhật",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hà Nội",
+            "Hồ Chí Minh",
+            "Đà Nẵng",
+            "Huế, Thừa Thiên Huế"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108",
+            "12edbf4d533bd5b899368d6302dd2d2f",
+            "7425964aa234b00966101e911db99981"
+          ],
+          "labels": [
+            "Hà Nội",
+            "Hồ Chí Minh",
+            "Đà Nẵng"
+          ],
+          "evidence": [
+            "Hà Nội => Hà Nội",
+            "Hồ Chí Minh => Hồ Chí Minh",
+            "Đà Nẵng => Đà Nẵng",
+            "AMBIGUOUS: Huế, Thừa Thiên Huế => Huế; Thừa Thiên Huế"
+          ],
+          "display": "Hà Nội; Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Việc làm cấp cao"
+          ],
+          "unresolved_tokens": [
+            "Việc làm cấp cao"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "unresolved"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "leadership",
+            "field": "job_description",
+            "alias": "LÃNH ĐẠO",
+            "snippet": "KHỞI ĐẦU HÀNH TRÌNH LÃNH ĐẠO TRONG NGÀNH GIẢI TRÍ – DU LỊCH VinWonders – thương hiệu vui chơi giải",
+            "polarity": "mention",
+            "start": 20,
+            "end": 28
+          },
+          {
+            "skill_id": "planning",
+            "field": "job_description",
+            "alias": "lập kế hoạch",
+            "snippet": "vui chơi, dịch vụ khách hàng…) theo checklist Tham gia lập kế hoạch vận hành ngắn hạn (ngày/tuần/tháng) cùng quản lý Theo dõi và cập nhật",
+            "polarity": "mention",
+            "start": 855,
+            "end": 867
+          },
+          {
+            "skill_id": "communication",
+            "field": "job_description",
+            "alias": "Giao tiếp",
+            "snippet": "h Định hướng phát triển trong ngành dịch vụ / vận hành Giao tiếp tốt, tư duy dịch vụ khách hàng Tốt nghiệp Đại học (QTKD, Du lịch – Kh",
+            "polarity": "mention",
+            "start": 1614,
+            "end": 1623
+          },
+          {
+            "skill_id": "english",
+            "field": "job_description",
+            "alias": "tiếng Anh",
+            "snippet": " học (QTKD, Du lịch – Khách sạn, Kinh tế…) Sử dụng tốt tiếng Anh & tin học văn phòng 1–3 năm kinh nghiệm liên quan Chủ động, sẵn sàng ",
+            "polarity": "mention",
+            "start": 1724,
+            "end": 1733
+          },
+          {
+            "skill_id": "office",
+            "field": "job_description",
+            "alias": "tin học văn phòng",
+            "snippet": "Du lịch – Khách sạn, Kinh tế…) Sử dụng tốt tiếng Anh & tin học văn phòng 1–3 năm kinh nghiệm liên quan Chủ động, sẵn sàng học hỏi & thích môi ",
+            "polarity": "mention",
+            "start": 1736,
+            "end": 1753
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "job_description",
+            "alias": "đàm phán",
+            "snippet": "h vụ trong hệ sinh thái của Tập đoàn. Thu nhập đầu vào đàm phán theo năng lực, kết quả đánh giá qua các vòng phỏng vấn. Hưởng đầy đủ ",
+            "polarity": "mention",
+            "start": 2079,
+            "end": 2087
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 13458,
+      "location": "Hà Nội; Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế",
+      "job_industry": "Thực tập",
+      "salary": "Đang cập nhật",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hà Nội",
+            "Hồ Chí Minh",
+            "Đà Nẵng",
+            "Huế, Thừa Thiên Huế"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108",
+            "12edbf4d533bd5b899368d6302dd2d2f",
+            "7425964aa234b00966101e911db99981"
+          ],
+          "labels": [
+            "Hà Nội",
+            "Hồ Chí Minh",
+            "Đà Nẵng"
+          ],
+          "evidence": [
+            "Hà Nội => Hà Nội",
+            "Hồ Chí Minh => Hồ Chí Minh",
+            "Đà Nẵng => Đà Nẵng",
+            "AMBIGUOUS: Huế, Thừa Thiên Huế => Huế; Thừa Thiên Huế"
+          ],
+          "display": "Hà Nội; Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Thực tập"
+          ],
+          "unresolved_tokens": [
+            "Thực tập"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [
+            "remote"
+          ],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 811,
+      "location": "Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế; Hà Nội",
+      "job_industry": "Làm bán thời gian",
+      "salary": "Đang cập nhật",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hồ Chí Minh",
+            "Đà Nẵng",
+            "Huế, Thừa Thiên Huế",
+            "Hà Nội"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f",
+            "7425964aa234b00966101e911db99981",
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hồ Chí Minh",
+            "Đà Nẵng",
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Hồ Chí Minh => Hồ Chí Minh",
+            "Đà Nẵng => Đà Nẵng",
+            "AMBIGUOUS: Huế, Thừa Thiên Huế => Huế; Thừa Thiên Huế",
+            "Hà Nội => Hà Nội"
+          ],
+          "display": "Hồ Chí Minh; Đà Nẵng; Huế, Thừa Thiên Huế; Hà Nội",
+          "status": "partial"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [
+            "Làm bán thời gian"
+          ],
+          "unresolved_tokens": [
+            "Làm bán thời gian"
+          ],
+          "status": "unresolved"
+        },
+        "salary": {
+          "min_original": null,
+          "max_original": null,
+          "min_vnd": null,
+          "max_vnd": null,
+          "min_million_vnd": null,
+          "max_million_vnd": null,
+          "currency": null,
+          "pay_period": null,
+          "gross_net": null,
+          "status": "negotiable_or_unspecified",
+          "fx_status": "not_applicable",
+          "lower_inclusive": null,
+          "upper_inclusive": null
+        },
+        "experience": {
+          "min_years": null,
+          "max_years": null,
+          "lower_inclusive": null,
+          "upper_inclusive": null,
+          "status": "missing"
+        },
+        "job_type": {
+          "contract_types": [],
+          "work_modes": [
+            "remote"
+          ],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 203351,
+      "location": "Phòng 19, Tầng 7, Toà nhà Charmvit Tower, 117 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+      "job_industry": "Chăm sóc khách hàng",
+      "salary": "12.000.000 - 20.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Phòng 19, Tầng 7, Toà nhà Charmvit Tower, 117 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Phòng 19, Tầng 7, Toà nhà Charmvit Tower, 117 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam => Hà Nội"
+          ],
+          "display": "Phòng 19, Tầng 7, Toà nhà Charmvit Tower, 117 Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "customer_service"
+          ],
+          "source_tokens": [
+            "Chăm sóc khách hàng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "12000000.00",
+          "max_original": "20000000.00",
+          "min_vnd": "12000000.00",
+          "max_vnd": "20000000.00",
+          "min_million_vnd": "12.000000",
+          "max_million_vnd": "20.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "tiếng anh",
+            "snippet": "ện, điện nhẹ là lợi thế - Trình độ ngoại ngữ: Nghe nói tiếng anh căn bản, đọc hiểu tài liệu kỹ thuật Tiếng Anh là lợi thế - Trình độ v",
+            "polarity": "mention",
+            "start": 242,
+            "end": 251
+          },
+          {
+            "skill_id": "office",
+            "field": "requirements",
+            "alias": "tin học văn phòng",
+            "snippet": " Anh là lợi thế - Trình độ vi tính: Sử dụng thành thạo tin học văn phòng MS Office, biết AutoCAD là lợi thế… - Có kỹ năng giao tiếp, đàm phán ",
+            "polarity": "mention",
+            "start": 348,
+            "end": 365
+          },
+          {
+            "skill_id": "autocad",
+            "field": "requirements",
+            "alias": "AutoCAD",
+            "snippet": ": Sử dụng thành thạo tin học văn phòng MS Office, biết AutoCAD là lợi thế… - Có kỹ năng giao tiếp, đàm phán tốt - Năng động nhiệt tì",
+            "polarity": "mention",
+            "start": 382,
+            "end": 389
+          },
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "phòng MS Office, biết AutoCAD là lợi thế… - Có kỹ năng giao tiếp, đàm phán tốt - Năng động nhiệt tình, có trách nhiệm với công việc, c",
+            "polarity": "mention",
+            "start": 415,
+            "end": 424
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": "fice, biết AutoCAD là lợi thế… - Có kỹ năng giao tiếp, đàm phán tốt - Năng động nhiệt tình, có trách nhiệm với công việc, có tham vọn",
+            "polarity": "mention",
+            "start": 426,
+            "end": 434
+          },
+          {
+            "skill_id": "presentation",
+            "field": "job_description",
+            "alias": "thuyết trình",
+            "snippet": "án cho đến khi ký hợp đồng - Xây dựng tài liệu, tư vấn thuyết trình các sản phẩm và giải pháp của công ty - Tìm kiếm khách hàng mới, xây ",
+            "polarity": "mention",
+            "start": 580,
+            "end": 592
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 37753,
+      "location": "Ha Noi P 1702, Tòa nhà HH2 Bắc Hà, Lê Văn Lương, Hà Nội Ha Noi",
+      "job_industry": "Marketing",
+      "salary": "8000000 - 25000000 VND MONTH",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Ha Noi P 1702, Tòa nhà HH2 Bắc Hà, Lê Văn Lương, Hà Nội Ha Noi"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Ha Noi P 1702, Tòa nhà HH2 Bắc Hà, Lê Văn Lương, Hà Nội Ha Noi => Hà Nội"
+          ],
+          "display": "Ha Noi P 1702, Tòa nhà HH2 Bắc Hà, Lê Văn Lương, Hà Nội Ha Noi",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "marketing"
+          ],
+          "source_tokens": [
+            "Marketing"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "8000000.00",
+          "max_original": "25000000.00",
+          "min_vnd": "8000000.00",
+          "max_vnd": "25000000.00",
+          "min_million_vnd": "8.000000",
+          "max_million_vnd": "25.000000",
+          "currency": "VND",
+          "pay_period": "month",
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "1.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [],
+        "skill_status": "no_positive_dictionary_match"
+      }
+    },
+    {
+      "id": 537538,
+      "location": "Đường D2 khu công nghiệp đất cuốc, huyện bắc tân uyên, bình dương | 289B/1 tổ 5, khu phố 1A, Phường An Phú, Thành phố Thuận An, Tỉnh Bình Dương, Việt Nam",
+      "job_industry": "Chăm sóc khách hàng",
+      "salary": "10.000.000 - 14.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Đường D2 khu công nghiệp đất cuốc, huyện bắc tân uyên, bình dương",
+            "289B/1 tổ 5, khu phố 1A, Phường An Phú, Thành phố Thuận An, Tỉnh Bình Dương, Việt Nam"
+          ],
+          "ids": [
+            "ef18dea04b562775442ce0c65caceaae"
+          ],
+          "labels": [
+            "Bình Dương"
+          ],
+          "evidence": [
+            "Đường D2 khu công nghiệp đất cuốc, huyện bắc tân uyên, bình dương => Bình Dương",
+            "289B/1 tổ 5, khu phố 1A, Phường An Phú, Thành phố Thuận An, Tỉnh Bình Dương, Việt Nam => Bình Dương"
+          ],
+          "display": "Đường D2 khu công nghiệp đất cuốc, huyện bắc tân uyên, bình dương; 289B/1 tổ 5, khu phố 1A, Phường An Phú, Thành phố Thuận An, Tỉnh Bình Dương, Việt Nam",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [
+            "customer_service"
+          ],
+          "source_tokens": [
+            "Chăm sóc khách hàng"
+          ],
+          "unresolved_tokens": [],
+          "status": "mapped"
+        },
+        "salary": {
+          "min_original": "10000000.00",
+          "max_original": "14000000.00",
+          "min_vnd": "10000000.00",
+          "max_vnd": "14000000.00",
+          "min_million_vnd": "10.000000",
+          "max_million_vnd": "14.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "ăm trong lĩnh vực kế toán và thu hồi công nợ - Kỹ năng giao tiếp, đàm phán tốt, kiên nhẫn, cứng rắn và có khả năng xử lý tình huống li",
+            "polarity": "mention",
+            "start": 186,
+            "end": 195
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": "nh vực kế toán và thu hồi công nợ - Kỹ năng giao tiếp, đàm phán tốt, kiên nhẫn, cứng rắn và có khả năng xử lý tình huống linh hoạt. -",
+            "polarity": "mention",
+            "start": 197,
+            "end": 205
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 182756,
+      "location": "Tòa nhà Park 9, số 8 Phan Đình Giót, phường 2, Tân Bình, TPHCM",
+      "job_industry": "Chưa xác định",
+      "salary": "25.000.000 - 50.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Tòa nhà Park 9, số 8 Phan Đình Giót, phường 2, Tân Bình, TPHCM"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Tòa nhà Park 9, số 8 Phan Đình Giót, phường 2, Tân Bình, TPHCM => Hồ Chí Minh"
+          ],
+          "display": "Tòa nhà Park 9, số 8 Phan Đình Giót, phường 2, Tân Bình, TPHCM",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "25000000.00",
+          "max_original": "50000000.00",
+          "min_vnd": "25000000.00",
+          "max_vnd": "50000000.00",
+          "min_million_vnd": "25.000000",
+          "max_million_vnd": "50.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "3.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "internship"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": "g, chăm sóc khách hàng, kế toán, tài chính. - Kỹ năng: giao tiếp, đàm phán và thuyết phục, chăm sóc khách hàng tốt là ưu thế",
+            "polarity": "mention",
+            "start": 137,
+            "end": 146
+          },
+          {
+            "skill_id": "negotiation",
+            "field": "requirements",
+            "alias": "đàm phán",
+            "snippet": " khách hàng, kế toán, tài chính. - Kỹ năng: giao tiếp, đàm phán và thuyết phục, chăm sóc khách hàng tốt là ưu thế",
+            "polarity": "mention",
+            "start": 148,
+            "end": 156
+          },
+          {
+            "skill_id": "planning",
+            "field": "job_description",
+            "alias": "Lập kế hoạch",
+            "snippet": "Lập kế hoạch kinh doanh. - Tổ chức đội nhóm phát triển doanh số hoàn thành chỉ tiê",
+            "polarity": "mention",
+            "start": 0,
+            "end": 12
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 258421,
+      "location": "Số R4-42(84) Đường Số 2, Hưng Gia 5, Phường Tân Phong, Quận 7, Thành phố Hồ Chí Minh, Việt Nam | 96/7 Bành Văn Trân, Phường 7, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam",
+      "job_industry": "Chưa xác định",
+      "salary": "5.000.000 - 10.000.000 VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Số R4-42(84) Đường Số 2, Hưng Gia 5, Phường Tân Phong, Quận 7, Thành phố Hồ Chí Minh, Việt Nam",
+            "96/7 Bành Văn Trân, Phường 7, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam"
+          ],
+          "ids": [
+            "12edbf4d533bd5b899368d6302dd2d2f"
+          ],
+          "labels": [
+            "Hồ Chí Minh"
+          ],
+          "evidence": [
+            "Số R4-42(84) Đường Số 2, Hưng Gia 5, Phường Tân Phong, Quận 7, Thành phố Hồ Chí Minh, Việt Nam => Hồ Chí Minh",
+            "96/7 Bành Văn Trân, Phường 7, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam => Hồ Chí Minh"
+          ],
+          "display": "Số R4-42(84) Đường Số 2, Hưng Gia 5, Phường Tân Phong, Quận 7, Thành phố Hồ Chí Minh, Việt Nam; 96/7 Bành Văn Trân, Phường 7, Quận Tân Bình, Thành phố Hồ Chí Minh, Việt Nam",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "5000000.00",
+          "max_original": "10000000.00",
+          "min_vnd": "5000000.00",
+          "max_vnd": "10000000.00",
+          "min_million_vnd": "5.000000",
+          "max_million_vnd": "10.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "4.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "communication",
+            "field": "requirements",
+            "alias": "giao tiếp",
+            "snippet": " kê. - Có tác phong làm việc chuyên nghiệp, có kỷ năng giao tiếp tốt, hòa đồng vui vẻ, ham học hỏi, có tinh thần cầu tiến và luôn phấn",
+            "polarity": "mention",
+            "start": 238,
+            "end": 247
+          },
+          {
+            "skill_id": "teamwork",
+            "field": "requirements",
+            "alias": "làm việc nhóm",
+            "snippet": "n trung thành với lợi ích của công ty. - Có kỹ năng về làm việc nhóm & làm việc độc lập. - Tiếng Anh giao tiếp tốt. - Yêu Cầu: Nữ/Nam - Tố",
+            "polarity": "mention",
+            "start": 423,
+            "end": 436
+          },
+          {
+            "skill_id": "english",
+            "field": "requirements",
+            "alias": "Tiếng Anh",
+            "snippet": "y. - Có kỹ năng về làm việc nhóm & làm việc độc lập. - Tiếng Anh giao tiếp tốt. - Yêu Cầu: Nữ/Nam - Tốt nghiệp Cao Đẳng, Đại Học ngành",
+            "polarity": "mention",
+            "start": 459,
+            "end": 468
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    },
+    {
+      "id": 50733,
+      "location": "Hà Nội",
+      "job_industry": "Chưa xác định",
+      "salary": "12 - 15 triệu VND",
+      "normalized_v2": {
+        "locations": {
+          "segments": [
+            "Hà Nội"
+          ],
+          "ids": [
+            "512682c5eee80a0f2c9c4f800c270108"
+          ],
+          "labels": [
+            "Hà Nội"
+          ],
+          "evidence": [
+            "Hà Nội => Hà Nội"
+          ],
+          "display": "Hà Nội",
+          "status": "resolved_explicit"
+        },
+        "industries": {
+          "ids": [],
+          "source_tokens": [],
+          "unresolved_tokens": [],
+          "status": "missing"
+        },
+        "salary": {
+          "min_original": "12000000.00",
+          "max_original": "15000000.00",
+          "min_vnd": "12000000.00",
+          "max_vnd": "15000000.00",
+          "min_million_vnd": "12.000000",
+          "max_million_vnd": "15.000000",
+          "currency": "VND",
+          "pay_period": null,
+          "gross_net": null,
+          "status": "range",
+          "fx_status": "not_required",
+          "lower_inclusive": true,
+          "upper_inclusive": true
+        },
+        "experience": {
+          "min_years": "2.00",
+          "max_years": null,
+          "lower_inclusive": true,
+          "upper_inclusive": null,
+          "status": "lower_bound_from_label"
+        },
+        "job_type": {
+          "contract_types": [
+            "full_time"
+          ],
+          "work_modes": [],
+          "status": "mapped"
+        },
+        "skills": [
+          {
+            "skill_id": "excel",
+            "field": "requirements",
+            "alias": "Excel",
+            "snippet": "ĐT, biết sử dụng AI ứng dụng vào công việc, thành thạo Excel online. Năng lực & kỹ năng Kỹ năng tổng hợp, phân tích và xử lý số li",
+            "polarity": "mention",
+            "start": 273,
+            "end": 278
+          },
+          {
+            "skill_id": "accounting_software",
+            "field": "requirements",
+            "alias": "phần mềm kế toán",
+            "snippet": "hợp, phân tích và xử lý số liệu nhanh nhạy. Thành thạo phần mềm kế toán (Misa/Fast...) và Excel. Chịu được áp lực công việc. Phẩm chất cá nhâ",
+            "polarity": "mention",
+            "start": 374,
+            "end": 390
+          },
+          {
+            "skill_id": "misa",
+            "field": "requirements",
+            "alias": "Misa",
+            "snippet": "xử lý số liệu nhanh nhạy. Thành thạo phần mềm kế toán (Misa/Fast...) và Excel. Chịu được áp lực công việc. Phẩm chất cá nhân Trun",
+            "polarity": "mention",
+            "start": 392,
+            "end": 396
+          },
+          {
+            "skill_id": "accounting_software",
+            "field": "job_description",
+            "alias": "phần mềm kế toán",
+            "snippet": "các nghiệp vụ nội bộ phát sinh chính xác, kịp thời vào phần mềm kế toán. Quản lý hệ thống chứng từ, sổ sách kế toán đảm bảo tuân thủ quy định",
+            "polarity": "mention",
+            "start": 574,
+            "end": 590
+          }
+        ],
+        "skill_status": "dictionary_mentions_found"
+      }
+    }
+  ]
+}

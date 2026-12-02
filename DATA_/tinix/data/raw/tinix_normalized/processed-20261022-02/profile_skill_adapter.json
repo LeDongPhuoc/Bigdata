@@ -1,0 +1,10 @@
+{
+  "status": "proposed_mapping_not_applied_to_database",
+  "mapping": {
+    "skills/demo_python": "tn_skills/python",
+    "skills/demo_sql": "tn_skills/sql",
+    "skills/demo_arango": "tn_skills/arango",
+    "skills/demo_react": "tn_skills/react"
+  },
+  "policy": "No seed graph edges or user profile changes; API adapter still required"
+}

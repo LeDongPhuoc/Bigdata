@@ -1,0 +1,2 @@
+# Keep Parquet datasets in Git LFS without changing their bytes.
+*.parquet filter=lfs diff=lfs merge=lfs -text

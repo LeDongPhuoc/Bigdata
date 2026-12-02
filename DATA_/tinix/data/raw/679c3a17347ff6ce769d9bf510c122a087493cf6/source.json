@@ -1,0 +1,12 @@
+{
+  "dataset": "tinixai/vietnamese-job-descriptions",
+  "revision": "679c3a17347ff6ce769d9bf510c122a087493cf6",
+  "url": "https://huggingface.co/datasets/tinixai/vietnamese-job-descriptions/resolve/679c3a17347ff6ce769d9bf510c122a087493cf6/data.parquet",
+  "metadata_url": "https://huggingface.co/api/datasets/tinixai/vietnamese-job-descriptions/tree/679c3a17347ff6ce769d9bf510c122a087493cf6",
+  "bytes": 293171544,
+  "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+  "license_declared_by_dataset": "cc-by-nc-4.0",
+  "verification": "matched upstream LFS SHA-256 and file size",
+  "spark_processed": false,
+  "database_imported": false
+}

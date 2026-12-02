@@ -1,0 +1,131 @@
+{
+  "status": "staging_validated",
+  "database": "tinix_staging_20261025",
+  "graph": "tinix_network",
+  "manifest_sha256": "85994fcd875447d637a3c3922af8e814ade2ec7e0ce30339aad2db89c82658cf",
+  "schema_version": "tinix-arango-staging-v1",
+  "source_verification": {
+    "run": "processed-20261022-02",
+    "status": "validated_enriched_graph",
+    "parts_checked": 64,
+    "hashes_and_counts_verified": true,
+    "database_written": false
+  },
+  "import_results": {
+    "tn_company_labels": {
+      "created": 109197,
+      "ignored": 0
+    },
+    "tn_skills": {
+      "created": 63,
+      "ignored": 0
+    },
+    "tn_industries": {
+      "created": 39,
+      "ignored": 0
+    },
+    "tn_locations": {
+      "created": 64,
+      "ignored": 0
+    },
+    "tn_jobs": {
+      "created": 576595,
+      "ignored": 0
+    },
+    "tn_job_company_labels": {
+      "created": 576489,
+      "ignored": 0
+    },
+    "tn_job_locations": {
+      "created": 535011,
+      "ignored": 0
+    },
+    "tn_job_industries": {
+      "created": 691160,
+      "ignored": 0
+    },
+    "tn_job_skills": {
+      "created": 996073,
+      "ignored": 0
+    }
+  },
+  "validation": {
+    "counts": {
+      "tn_company_labels": 109197,
+      "tn_industries": 39,
+      "tn_job_company_labels": 576489,
+      "tn_job_industries": 691160,
+      "tn_job_locations": 535011,
+      "tn_job_skills": 996073,
+      "tn_jobs": 576595,
+      "tn_locations": 64,
+      "tn_skills": 63
+    },
+    "endpoints": {
+      "tn_job_skills": {
+        "checked": 996073,
+        "missing_endpoints": 0
+      },
+      "tn_job_locations": {
+        "checked": 535011,
+        "missing_endpoints": 0
+      },
+      "tn_job_industries": {
+        "checked": 691160,
+        "missing_endpoints": 0
+      },
+      "tn_job_company_labels": {
+        "checked": 576489,
+        "missing_endpoints": 0
+      }
+    },
+    "years": {
+      "2025": 151280,
+      "2024": 148283,
+      "2023": 123505,
+      "2022": 107016,
+      "2026": 46511
+    },
+    "spark_aql_counts_equal": true,
+    "metrics_compared": {
+      "skills": 63,
+      "industries": 39,
+      "locations": 64
+    },
+    "traversal_sample": [
+      {
+        "skill": "office",
+        "relation": "mentions_skill"
+      },
+      {
+        "skill": "english",
+        "relation": "mentions_skill"
+      },
+      {
+        "skill": "negotiation",
+        "relation": "mentions_skill"
+      },
+      {
+        "skill": "communication",
+        "relation": "mentions_skill"
+      },
+      {
+        "skill": "autocad",
+        "relation": "mentions_skill"
+      },
+      {
+        "skill": "presentation",
+        "relation": "mentions_skill"
+      }
+    ],
+    "year_filter_uses_index": true
+  },
+  "duration_seconds": 590.679,
+  "application_database_written": false,
+  "publishable": false,
+  "not_complete": [
+    "API/UI integration",
+    "salary outlier review",
+    "skill accuracy evaluation"
+  ]
+}

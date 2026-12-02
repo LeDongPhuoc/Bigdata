@@ -1,0 +1,189 @@
+{
+  "rows_raw": 606878,
+  "representative_contents": 576595,
+  "duplicate_extra_rows": 30283,
+  "counts": {
+    "jobs": 576595,
+    "distinct_ids": 576595,
+    "search_eligible": 576575,
+    "source_rows_via_duplicates": 606878
+  },
+  "lineage_rows": 606878,
+  "dangling_lineage": 0,
+  "source_nulls": {
+    "id": 0,
+    "job_title": 20,
+    "company_name": 106,
+    "salary": 1,
+    "location": 9,
+    "job_type": 0,
+    "job_industry": 0,
+    "experience_level": 0,
+    "education_level": 0,
+    "job_position": 447,
+    "job_description": 27,
+    "benefits": 3937,
+    "requirements": 3736,
+    "year": 0
+  },
+  "representative_distributions": {
+    "year": [
+      {
+        "value": 2025,
+        "count": 151280
+      },
+      {
+        "value": 2024,
+        "count": 148283
+      },
+      {
+        "value": 2023,
+        "count": 123505
+      },
+      {
+        "value": 2022,
+        "count": 107016
+      },
+      {
+        "value": 2026,
+        "count": 46511
+      }
+    ],
+    "normalized.salary.status": [
+      {
+        "value": "range",
+        "count": 515840
+      },
+      {
+        "value": "unresolved",
+        "count": 39918
+      },
+      {
+        "value": "negotiable_or_unspecified",
+        "count": 8907
+      },
+      {
+        "value": "nonpositive_bound",
+        "count": 7405
+      },
+      {
+        "value": "unknown_currency",
+        "count": 2114
+      },
+      {
+        "value": "single_value",
+        "count": 2006
+      },
+      {
+        "value": "one_sided",
+        "count": 346
+      },
+      {
+        "value": "ambiguous_bounds",
+        "count": 52
+      },
+      {
+        "value": "reversed_bounds",
+        "count": 3
+      },
+      {
+        "value": "ambiguous_separators",
+        "count": 2
+      },
+      {
+        "value": "ambiguous_period",
+        "count": 1
+      },
+      {
+        "value": "missing",
+        "count": 1
+      }
+    ],
+    "normalized.salary.fx_status": [
+      {
+        "value": "not_required",
+        "count": 518006
+      },
+      {
+        "value": "not_applicable",
+        "count": 58403
+      },
+      {
+        "value": "pending_rate_confirmation",
+        "count": 186
+      }
+    ],
+    "normalized.salary.pay_period": [
+      {
+        "value": null,
+        "count": 576452
+      },
+      {
+        "value": "month",
+        "count": 60
+      },
+      {
+        "value": "day",
+        "count": 45
+      },
+      {
+        "value": "hour",
+        "count": 37
+      },
+      {
+        "value": "year",
+        "count": 1
+      }
+    ],
+    "normalized.locations.status": [
+      {
+        "value": "unresolved",
+        "count": 560597
+      },
+      {
+        "value": "resolved_labels",
+        "count": 15989
+      },
+      {
+        "value": "missing",
+        "count": 9
+      }
+    ],
+    "normalized.industries.status": [
+      {
+        "value": "mapped",
+        "count": 304333
+      },
+      {
+        "value": "unresolved",
+        "count": 248051
+      },
+      {
+        "value": "missing",
+        "count": 24211
+      }
+    ],
+    "normalized.experience.status": [
+      {
+        "value": "lower_bound_from_label",
+        "count": 542287
+      },
+      {
+        "value": "missing",
+        "count": 19252
+      },
+      {
+        "value": "upper_bound",
+        "count": 6923
+      },
+      {
+        "value": "unresolved",
+        "count": 5465
+      },
+      {
+        "value": "range",
+        "count": 2668
+      }
+    ]
+  }
+}
