@@ -97,7 +97,7 @@ export function NetworkPage() {
   const page = tab === "connections" ? direct : requests;
   return (
     <>
-      <Heading eyebrow="MẠNG LƯỚI CỦA BẠN" title="Những người mở ra cơ hội">
+      <Heading title="Kết nối">
         Kết nối trực tiếp đã được chấp nhận và được phép chia sẻ với bạn.
       </Heading>
       <div className="network-layout">
@@ -302,16 +302,21 @@ export function NetworkPage() {
                 <input
                   id="invite-id"
                   required
-                  pattern="[A-Za-z0-9_-]{1,128}"
+                  pattern="[A-Za-z0-9_\-]{1,128}"
                   maxLength={128}
                   value={target}
-                  onChange={(event) => setTarget(event.target.value)}
+                  disabled={invite.isPending}
+                  onChange={(event) => {
+                    setTarget(event.target.value);
+                    setPreviewId("");
+                    invite.reset();
+                  }}
                   placeholder="Mã hồ sơ"
                 />
               </Field>
               <button
                 className="button secondary full"
-                disabled={target.trim() === user.id}
+                disabled={invite.isPending || target.trim() === user.id}
               >
                 Xem người nhận
               </button>

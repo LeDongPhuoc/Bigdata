@@ -3,14 +3,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { z } from "zod";
-import {
-  ArrowUpRight,
-  Network,
-  ShieldCheck,
-  Route,
-  Eye,
-  EyeOff,
-} from "lucide-react";
+import { Network, Eye, EyeOff } from "lucide-react";
 import { useState } from "react";
 import { api } from "../../lib/api";
 import { session, useSession } from "../../lib/session";
@@ -66,8 +59,8 @@ export function AuthPage({ register = false }: { register?: boolean }) {
   });
   if (current) return <Navigate to="/" replace />;
   return (
-    <main className="auth-page">
-      <section className="auth-story">
+    <main className="auth-page auth-compact">
+      <header className="auth-story">
         <Link to="/login" className="brand">
           <span className="brand-mark">
             <Network size={24} />
@@ -76,50 +69,10 @@ export function AuthPage({ register = false }: { register?: boolean }) {
             nối<span className="brand-dot">.</span>
           </span>
         </Link>
-        <div className="auth-story-copy">
-          <span className="eyebrow">CƠ HỘI BẮT ĐẦU TỪ KẾT NỐI</span>
-          <h1>
-            Một mối nối.
-            <br />
-            Một bước tiến mới.
-          </h1>
-          <p>
-            Tìm công việc phù hợp và những người có thể giúp bạn mở cánh cửa
-            tiếp theo.
-          </p>
-          <div className="auth-network" aria-hidden="true">
-            <span className="orbit-line one" />
-            <span className="orbit-line two" />
-            <span className="orbit-person a">Bạn</span>
-            <span className="orbit-person b">Kết nối</span>
-            <span className="orbit-person c">
-              <ArrowUpRight size={28} />
-            </span>
-            <span className="orbit-person d">Cơ hội</span>
-          </div>
-        </div>
-        <div className="auth-points">
-          <span>
-            <Route size={18} />
-            Đường giới thiệu rõ ràng
-          </span>
-          <span>
-            <ShieldCheck size={18} />
-            Quyền riêng tư do bạn chọn
-          </span>
-        </div>
-      </section>
+      </header>
       <section className="auth-form-wrap">
         <div className="auth-form">
-          <span className="eyebrow">JOB REFERRAL NETWORK</span>
-          <h2>
-            {register ? "Bắt đầu mạng lưới của bạn" : "Chào mừng bạn trở lại"}
-          </h2>
-          <p className="subtitle">
-            {register
-              ? "Tạo hồ sơ, kết nối và khám phá cơ hội mới."
-              : "Đăng nhập để tiếp tục hành trình nghề nghiệp."}
-          </p>
+          <h1>{register ? "Tạo tài khoản" : "Đăng nhập"}</h1>
           <form
             onSubmit={form.handleSubmit((v) => mutation.mutate(v))}
             noValidate
@@ -191,7 +144,6 @@ export function AuthPage({ register = false }: { register?: boolean }) {
                 : register
                   ? "Tạo tài khoản"
                   : "Đăng nhập"}
-              <ArrowUpRight size={18} />
             </PendingButton>
           </form>
           <p className="auth-switch">
@@ -199,10 +151,6 @@ export function AuthPage({ register = false }: { register?: boolean }) {
             <Link to={register ? "/login" : "/register"}>
               {register ? "Đăng nhập" : "Tạo tài khoản"}
             </Link>
-          </p>
-          <p className="auth-note">
-            <ShieldCheck size={16} />
-            Bạn kiểm soát thông tin được chia sẻ trong mạng lưới.
           </p>
         </div>
       </section>

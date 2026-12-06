@@ -112,7 +112,7 @@ def test_cv_matching_splits_legacy_entries_and_uses_published_aliases(api_client
     assert client.get(f"/api/v1/workspace/resumes/{key}").json()["skills"] == [raw]
 
 
-def test_cv_in_another_industry_keeps_explicit_profile_industry(api_client, dataset_db):
+def test_cv_matching_is_independent_of_profile_industry(api_client, dataset_db):
     client, app = api_client
     dataset_db.collection("tn_skills").insert({"_key": "excel", "label": "Excel"})
     dataset_db.collection("tn_industries").insert({"_key": "accounting", "label": "Kế toán"})
@@ -150,10 +150,11 @@ def test_cv_in_another_industry_keeps_explicit_profile_industry(api_client, data
     assert created.status_code == 201
     params = {"version": VERSION, "resume_id": created.json()["id"]}
     matches = client.get("/api/v1/tinix/profile-matches", params=params).json()
-    assert matches["industry"] == "Kế toán" and matches["industry_status"] == "matched"
+    assert matches["basis"] == "resume" and matches["criteria_used"] == ["declared_skill_mentions"]
     assert [r["id"] for r in matches["items"]] == ["j4"]
     app.state.db.collection("users").update(
-        {"_key": "demo_a", "profile": {**user["profile"], "industry": "Công nghệ thông tin"}}
+        {"_key": "demo_a", "profile": {**user["profile"], "industry": "Ngành ngoài danh mục"}}
     )
     mismatch = client.get("/api/v1/tinix/profile-matches", params=params).json()
-    assert mismatch["industry"] == "Công nghệ thông tin" and mismatch["items"] == []
+    assert mismatch["industry_status"] == "not_declared"
+    assert mismatch["items"] == matches["items"]

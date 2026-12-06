@@ -52,7 +52,7 @@ async function login(page: Page, letter = "a", navigate = true) {
   await page.getByLabel("Mật khẩu", { exact: true }).fill(password);
   await page.getByRole("button", { name: "Đăng nhập", exact: true }).click();
   await expect(page).toHaveURL(/\/$/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Chào");
+  await expect(page.locator(".home-job-search")).toBeVisible();
 }
 async function authed(
   page: Page,
@@ -305,10 +305,10 @@ test("gợi ý theo hồ sơ: lưu Java PostgreSQL AWS, thấy kỹ năng khớp
   }
   await page.goto("/");
   await expect(page.locator(".opportunity-card").first()).toBeVisible();
-  await page.getByRole("link", { name: "Xem tất cả", exact: true }).click();
+  await page.getByRole("link", { name: "Xem gợi ý", exact: true }).click();
   await expect(page).toHaveURL(/\/explore\/career$/);
   await expect(
-    page.getByRole("heading", { name: "Công việc dành cho bạn" }),
+    page.getByRole("heading", { name: "Việc làm gợi ý" }),
   ).toBeVisible();
   await expect(page.getByText("Java", { exact: true }).first()).toBeVisible();
   await expect(
@@ -849,7 +849,7 @@ for (const viewport of [
       await expect(
         page.getByRole("button", { name: "Đăng xuất", exact: true }),
       ).toBeVisible();
-      await page.getByRole("link", { name: "Mạng lưới", exact: true }).click();
+      await page.getByRole("link", { name: "Kết nối", exact: true }).click();
       await expect(page).toHaveURL(/\/network$/);
       await expect(
         page.getByRole("button", { name: "Mở menu" }),

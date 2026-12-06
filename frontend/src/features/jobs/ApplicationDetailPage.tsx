@@ -87,6 +87,16 @@ export function ApplicationDetailPage() {
   return (
     <div className="career-workspace">
       <div className="no-print">
+        <Link
+          className="back-link"
+          to={
+            owner
+              ? "/applications"
+              : "/recruitment?" + new URLSearchParams({ job: item.job_id })
+          }
+        >
+          {owner ? "Về đơn ứng tuyển của tôi" : "Về danh sách ứng viên của tin"}
+        </Link>
         <Heading
           eyebrow={owner ? "ĐƠN CỦA BẠN" : "TIẾP NHẬN ỨNG VIÊN"}
           title="Chi tiết đơn ứng tuyển"
@@ -124,7 +134,7 @@ export function ApplicationDetailPage() {
                   {next.label}
                 </button>
               ))}
-            {owner && item.status === "rejected" && item.consent && (
+            {owner && item.consent && (
               <button
                 className="button secondary"
                 disabled={change.isPending}
@@ -133,12 +143,6 @@ export function ApplicationDetailPage() {
                 Dừng chia sẻ hồ sơ
               </button>
             )}
-            <Link
-              className="button secondary"
-              to={owner ? "/applications" : "/recruitment"}
-            >
-              Về danh sách đơn
-            </Link>
           </div>
           {change.isError && (
             <ErrorState
@@ -172,8 +176,8 @@ export function ApplicationDetailPage() {
         </>
       ) : item.has_resume && item.consent && withdrawing ? null : (
         <p className="panel">
-          {item.status === "withdrawn"
-            ? "CV chia sẻ của đơn đã được thu hồi."
+          {!item.consent
+            ? "Hồ sơ của đơn không còn được chia sẻ."
             : "Đơn không đính kèm bản CV trong hệ thống."}
         </p>
       )}

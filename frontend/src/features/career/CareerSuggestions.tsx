@@ -11,18 +11,15 @@ type Matches = {
   mapped_skills: { id: string; label: string }[];
   unmapped_skills: string[];
   skill_labels: Record<string, string>;
-  candidate_limit_per_skill: number;
   industry: string;
   industry_status: string;
   profile_skills_count: number;
-  basis: "profile" | "resume";
 };
 export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
   const meta = useSource();
   const resumes = useResumes(),
     [search, setSearch] = useSearchParams();
   const resumeId = compact ? "" : search.get("resume") || "";
-  const selectedResume = resumes.data?.items.find((r) => r.id === resumeId);
   const editSkillsPath = resumeId
     ? `/cv?id=${encodeURIComponent(resumeId)}`
     : "/profile";
@@ -45,12 +42,17 @@ export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
     <div className="career-workspace">
       {!compact && (
         <section className="panel">
-          <h1>Công việc dành cho bạn</h1>
-          <p>Chọn kỹ năng từ hồ sơ hoặc một bản CV để khám phá việc làm.</p>
+          <h1>Việc làm gợi ý</h1>
+          <p>Tin tham khảo từ Tinix, chưa xác nhận còn tuyển.</p>
+          <p>
+            {resumeId
+              ? "Gợi ý dựa trên kỹ năng của CV đang chọn."
+              : "Gợi ý dựa trên kỹ năng và ngành trong hồ sơ nghề nghiệp."}
+          </p>
           <label>
-            Kỹ năng dùng để đối chiếu
+            Lấy kỹ năng từ
             <select
-              aria-label="Kỹ năng dùng để đối chiếu"
+              aria-label="Lấy kỹ năng từ"
               value={resumeId}
               onChange={(e) => {
                 const next = new URLSearchParams(search);
@@ -75,9 +77,9 @@ export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
             </Link>
             <Link
               className="button secondary"
-              to={resumeId ? "/profile" : "/cv"}
+              to={resumeId ? "/jobs" : "/cv"}
             >
-              {resumeId ? "Đổi ngành trong hồ sơ" : "Chuẩn bị CV"}
+              {resumeId ? "Tìm theo từ khóa" : "Chuẩn bị CV"}
             </Link>
           </div>
         </section>
@@ -89,50 +91,28 @@ export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
       ) : (
         <>
           {!compact && (
-            <section
-              className="panel match-context"
-              aria-label="Tiêu chí gợi ý"
-            >
-              <h2>Nội dung đang dùng để gợi ý</h2>
-              <p>
-                Kỹ năng từ:{" "}
-                <strong>
-                  {results.data.basis === "resume"
-                    ? selectedResume?.name || "CV đã chọn"
-                    : "Hồ sơ nghề nghiệp"}
-                </strong>
-                .
-                {resumeId &&
-                  " Kỹ năng trong hồ sơ không tự bổ sung vào CV này."}
-              </p>
-              <p>
-                {results.data.industry_status === "matched"
-                  ? `Ngành lọc từ hồ sơ: ${results.data.industry}.`
-                  : industryUnavailable
-                    ? `Ngành trong hồ sơ: ${results.data.industry}. Nguồn tham khảo chưa đối chiếu được ngành này; hệ thống không tự chuyển sang ngành khác.`
-                    : "Hồ sơ chưa khai ngành; hiện đối chiếu theo kỹ năng."}
-                {resumeId &&
-                  " Chọn CV khác không tự thay đổi ngành trong hồ sơ."}
-              </p>
-              <h3>Kỹ năng đã nhận diện</h3>
-              <div className="skill-chips">
-                {results.data.mapped_skills.map((s) => (
-                  <span key={s.id} className="skill-chip">
-                    {s.label}
-                  </span>
-                ))}
-                {noMappedSkills && <span>Chưa có kỹ năng được đối chiếu.</span>}
-              </div>
-              {!!results.data.unmapped_skills.length && (
-                <p>
-                  Chưa nhận diện:{" "}
-                  <strong>{results.data.unmapped_skills.join("; ")}</strong>.
-                  Nội dung vẫn được giữ. Hãy nhập riêng từng kỹ năng; ví dụ
-                  Python; Java hoặc Excel; MISA. Kỹ năng ngoài danh mục hiện tại
-                  chưa được dùng để gợi ý.
-                </p>
-              )}
-            </section>
+            <p className="source-note">
+              {resumeId
+                ? null
+                : industryUnavailable
+                ? 'Chưa có gợi ý cho ngành "' +
+                  results.data.industry +
+                  '" trong hồ sơ.'
+                : results.data.industry_status === "matched"
+                  ? "Ngành trong hồ sơ: " + results.data.industry
+                  : "Bạn có thể thêm ngành trong hồ sơ để thu hẹp kết quả."}
+              {results.data.unmapped_skills.length > 0 &&
+                ` Kỹ năng chưa dùng được: ${results.data.unmapped_skills.join(", ")}.`}
+            </p>
+          )}
+          {!compact && !noMappedSkills && (
+            <div className="skill-chips" aria-label="Kỹ năng dùng để gợi ý">
+              {results.data.mapped_skills.map((skill) => (
+                <span className="skill-chip" key={skill.id}>
+                  {skill.label}
+                </span>
+              ))}
+            </div>
           )}
           {!results.data.items.length ? (
             <Empty
@@ -149,10 +129,10 @@ export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
               }
             >
               {noSkills || noMappedSkills
-                ? `Bổ sung từng kỹ năng vào ${resumeId ? "CV đang chọn" : "hồ sơ nghề nghiệp"} để bắt đầu đối chiếu.`
+                ? `Bổ sung từng kỹ năng vào ${resumeId ? "CV đang chọn" : "hồ sơ nghề nghiệp"} để xem gợi ý.`
                 : industryUnavailable
                   ? "Kiểm tra ngành trong hồ sơ hoặc tra cứu công việc theo từ khóa."
-                  : "Chưa có kết quả trong phạm vi gợi ý hiện tại. Bạn có thể tra cứu thêm theo vị trí hoặc ngành nghề."}
+                  : "Thử tìm theo vị trí hoặc ngành nghề."}
               <div className="workspace-actions">
                 <Link
                   to={
@@ -186,32 +166,6 @@ export function CareerSuggestions({ compact = false }: { compact?: boolean }) {
                 </div>
               ))}
             </div>
-          )}
-          {!compact && (
-            <details className="panel" style={{ marginTop: 24 }}>
-              <summary>Cách gợi ý công việc</summary>
-              <p>
-                Đối chiếu từng kỹ năng đã khai báo, gồm tên tương đương trong từ
-                điển; không tự đọc kỹ năng từ phần giới thiệu hoặc kinh nghiệm.
-                Ngành lấy từ hồ sơ; ngành đã khai nhưng chưa đối chiếu được sẽ
-                không có gợi ý. Xếp theo số kỹ năng trùng trong tập ứng viên
-                giới hạn{" "}
-                {results.data.candidate_limit_per_skill.toLocaleString("vi-VN")}{" "}
-                liên kết mỗi kỹ năng. Địa điểm, mức lương và kinh nghiệm chưa
-                tham gia điểm.
-              </p>
-              {!!results.data.unmapped_skills.length && (
-                <p>
-                  Kỹ năng đã lưu nhưng chưa có đối chiếu:{" "}
-                  {results.data.unmapped_skills.join("; ")}.
-                </p>
-              )}
-              <p>
-                Tin tham khảo là dữ liệu lịch sử. Điểm phù hợp không phải xác
-                suất được tuyển.
-              </p>
-              <Link to="/data-process">Nguồn dữ liệu và phương pháp</Link>
-            </details>
           )}
         </>
       )}

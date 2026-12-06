@@ -1,8 +1,9 @@
 """Bounded, attributed catalog queries and explainable preview calculations."""
 
+import unicodedata
+
 from backend.core.errors import ApiError
 from backend.core.repository import Repository
-from database.raw_vietjobs import normalized
 
 WEIGHTS = {"skills": 0.5, "experience": 0.2, "location": 0.2, "work_mode": 0.1}
 DEFAULT_TOP_K = 10
@@ -13,10 +14,10 @@ def location_matches(preference, location):
     aliases = {"hcm": "hồ chí minh", "tp hcm": "hồ chí minh", "hanoi": "hà nội"}
 
     def token(value):
-        text = normalized(value)
+        text = " ".join(unicodedata.normalize("NFC", value or "").split()).casefold()
         return aliases.get(text, text)
 
-    return token(preference) in {token(part) for part in location.split(",") if normalized(part)}
+    return token(preference) in {token(part) for part in location.split(",") if part.strip()}
 
 
 def catalog(db):
@@ -39,7 +40,7 @@ def catalog(db):
         job["origin"] = (
             "seed" if job["id"].startswith("demo_") else "public" if job["source"] else "local"
         )
-    return {**result, "truncated": result["total"] > 1000, "vietjobs_loaded": False}
+    return {**result, "truncated": result["total"] > 1000}
 
 
 def similar(jobs, job_id, limit=6):

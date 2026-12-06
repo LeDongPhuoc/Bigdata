@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useSearchParams } from "react-router-dom";
 import { Search } from "lucide-react";
@@ -16,6 +16,7 @@ export function DiscoveryPage() {
     location = search.get("location") || "",
     after = search.get("after") || "";
   const [draft, setDraft] = useState(keyword);
+  useEffect(() => setDraft(keyword), [keyword]);
   const jobs = useQuery({
     queryKey: [
       "discover",
@@ -47,17 +48,12 @@ export function DiscoveryPage() {
   };
   return (
     <div className="career-workspace">
-      <Heading
-        eyebrow="KHÁM PHÁ NGHỀ NGHIỆP"
-        title="Tìm công việc phù hợp với bạn"
-      >
-        Tìm theo vị trí, công ty, lĩnh vực và nơi bạn muốn làm việc.
-      </Heading>
+      <Heading title="Tìm việc làm" />
       <form
         className="discovery-search panel"
         onSubmit={(e) => {
           e.preventDefault();
-          filter("keyword", draft);
+          filter("keyword", draft.trim());
         }}
       >
         <label>
@@ -105,14 +101,14 @@ export function DiscoveryPage() {
         </label>
         <button className="button primary">Tìm kiếm</button>
       </form>
-      <div className="section-heading">
-        <h2>{keyword ? `Kết quả cho “${keyword}”` : "Khám phá công việc"}</h2>
+      <div className="section-heading discovery-results">
+        <h2>{keyword ? `Kết quả cho “${keyword}”` : "Tin tuyển dụng tham khảo"}</h2>
         <div className="workspace-links">
           <Link to="/explore/career">Dành cho bạn</Link>
-          <Link to="/saved">Việc đã lưu</Link>
-          <Link to="/jobs?source=internal">Tin có thể ứng tuyển</Link>
+          <Link to="/jobs?source=internal">Việc đang tuyển</Link>
         </div>
       </div>
+      <p className="source-note">Tin tham khảo từ Tinix, chưa xác nhận còn tuyển.</p>
       {metadata.isError ? (
         <ErrorState
           error={metadata.error}
@@ -156,12 +152,6 @@ export function DiscoveryPage() {
           </div>
         </>
       )}
-      <p className="source-footnote">
-        Các vị trí gắn nhãn Tham khảo giúp bạn tìm hiểu yêu cầu nghề nghiệp từ
-        dữ liệu tuyển dụng lịch sử.{" "}
-        <Link to="/market">Khám phá thị trường</Link> ·{" "}
-        <Link to="/data-process">Thông tin dữ liệu</Link>
-      </p>
     </div>
   );
 }

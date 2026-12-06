@@ -11,7 +11,7 @@ def test_catalog_auth_projection_and_preserves_seed(client, db, login):
     result = client.get("/api/v1/exploration/catalog", headers=headers)
     assert result.status_code == 200, result.text
     data = result.json()
-    assert data["total"] == 5 and not data["truncated"] and not data["vietjobs_loaded"]
+    assert data["total"] == 5 and not data["truncated"]
     assert "demo_closed" not in {j["id"] for j in data["items"]}
     assert all(j["origin"] == "seed" for j in data["items"])
     backend = next(j for j in data["items"] if j["id"] == "demo_backend")

@@ -104,12 +104,6 @@ def match_declared_skills(own, dictionary, aliases):
 @router.get("/profile-matches")
 def profile_matches(request: Request, actor: Actor, version: Version, resume_id: Key | None = None):
     db, scope = dataset(request, version)
-    own = ProfileRepository(request.app.state.db).query(
-        "FOR e IN has_skill FILTER e._from==@user LET s=DOCUMENT(e._to) "
-        "FILTER s.status=='active' RETURN {name:s.name,slug:s.normalized_name}",
-        user=actor["_id"],
-    )
-    basis = "profile"
     if resume_id:
         from backend.modules.workspace.service import owned
 
@@ -118,12 +112,20 @@ def profile_matches(request: Request, actor: Actor, version: Version, resume_id:
             {"name": name, "slug": name.casefold().replace(" ", "-")} for name in resume["skills"]
         ]
         basis = "resume"
+        industry_text = ""
+    else:
+        own = ProfileRepository(request.app.state.db).query(
+            "FOR e IN has_skill FILTER e._from==@user LET s=DOCUMENT(e._to) "
+            "FILTER s.status=='active' RETURN {name:s.name,slug:s.normalized_name}",
+            user=actor["_id"],
+        )
+        basis = "profile"
+        industry_text = actor.get("profile", {}).get("industry", "").strip()
     dictionary = {row["_key"]: row["label"] for row in db.collection("tn_skills").all()}
     rules_doc = db.collection("tn_analytics").get("rules")
     rules = (rules_doc or {}).get("data", {})
     mapped, unmapped = match_declared_skills(own, dictionary, rules.get("skills", {}))
     per_skill = max(200, min(5000, 30000 // max(1, len(mapped))))
-    industry_text = actor.get("profile", {}).get("industry", "").strip()
     sectors = rules.get("sectors", {})
     sector_keys = (
         [

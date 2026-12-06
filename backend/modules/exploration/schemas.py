@@ -32,7 +32,6 @@ class ExplorationCatalog(Schema):
     total: int
     items: list[CatalogJob]
     truncated: bool
-    vietjobs_loaded: bool
 
 
 class ScoreComponent(Schema):
@@ -70,3 +69,12 @@ class ExplorationSimilar(Schema):
     truncated: bool
     strategy: str
     catalog_total: int
+
+
+class ExplorationPolicy(Schema):
+    weights: dict[str, float]
+    default_limit: int = Field(ge=1)
+    maximum_limit: int = Field(ge=1)
+    skill_comparison: str
+    location_comparison: str
+    calibrated: bool

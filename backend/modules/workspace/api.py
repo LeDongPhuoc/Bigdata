@@ -1,4 +1,6 @@
-from fastapi import APIRouter, Request, Response
+from typing import Annotated
+
+from fastapi import APIRouter, Query, Request, Response
 
 from backend.core.dependencies import Actor, Limit, Match, Offset, page, tagged
 from backend.core.errors import missing
@@ -55,10 +57,21 @@ def remove_resume(resume_id: Key, request: Request, actor: Actor, if_match: Matc
 
 
 @router.get("/saved")
-def saved(request: Request, actor: Actor, offset: Offset = 0, limit: Limit = 20):
-    return page(
-        service(request).list(actor, "saved_opportunities", offset, limit), offset, limit, view
-    )
+def saved(
+    request: Request,
+    actor: Actor,
+    offset: Offset = 0,
+    limit: Limit = 20,
+    job_id: Key | None = None,
+    version: Annotated[str | None, Query(pattern=r"^[0-9a-f]{64}$")] = None,
+):
+    filters = {}
+    if job_id is not None:
+        filters["source_job_id"] = job_id
+    if version is not None:
+        filters["source_version"] = version
+    rows = service(request).list(actor, "saved_opportunities", offset, limit, **filters)
+    return page(rows, offset, limit, view)
 
 
 @router.post("/saved", status_code=201)

@@ -30,7 +30,7 @@ export function RecruitmentPage() {
   const applications = useQuery({
     ...privateQuery,
     queryKey: ["applications", "inbox", selected, offset],
-    enabled: !!selected,
+    enabled: !!selected && !!jobs.data?.items.length,
     staleTime: 0,
     queryFn: ({ signal }) =>
       api<Page<Application>>(
@@ -40,7 +40,7 @@ export function RecruitmentPage() {
   });
   return (
     <div className="career-workspace">
-      <Heading eyebrow="KHÔNG GIAN TUYỂN DỤNG" title="Tiếp nhận ứng viên">
+      <Heading title="Tiếp nhận ứng viên">
         Xem hồ sơ đã gửi và cập nhật tiến độ tuyển chọn của đơn vị bạn quản lý.
       </Heading>
       {jobs.isPending ? (
@@ -64,6 +64,12 @@ export function RecruitmentPage() {
                   setOffset(0);
                 }}
               >
+                {selected &&
+                  !jobs.data.items.some((job) => job.id === selected) && (
+                    <option value={selected} disabled>
+                      Tin t? ???ng d?n ?ang m?
+                    </option>
+                  )}
                 {jobs.data.items.map((job) => (
                   <option key={job.id} value={job.id}>
                     {job.title}

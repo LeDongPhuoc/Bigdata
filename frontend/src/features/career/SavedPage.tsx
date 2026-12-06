@@ -19,7 +19,7 @@ export function SavedPage() {
   });
   return (
     <div className="career-workspace">
-      <Heading eyebrow="KHÔNG GIAN CỦA BẠN" title="Việc đã lưu">
+      <Heading title="Việc đã lưu">
         Theo dõi vị trí bạn quan tâm và chuẩn bị hồ sơ cho bước tiếp theo.
       </Heading>
       {saved.isPending ? (
@@ -144,9 +144,16 @@ function SavedItem({ item, resumes }: { item: Saved; resumes: Resume[] }) {
         </button>
         <Link
           className="button secondary"
-          to={resume ? `/cv?id=${resume}` : `/cv?job=${item.source_job_id}`}
+          to={{
+            pathname: "/cv",
+            search: new URLSearchParams({
+              job: item.source_job_id,
+              version: item.source_version,
+              ...(resume ? { id: resume } : {}),
+            }).toString(),
+          }}
         >
-          Soạn CV
+          {resume ? "Mở CV đã chọn" : "Chuẩn bị CV"}
         </Link>
         <button
           disabled={change.isPending}

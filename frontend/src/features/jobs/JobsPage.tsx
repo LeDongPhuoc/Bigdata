@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useRef, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import { Search, SlidersHorizontal } from "lucide-react";
 import { api, params } from "../../lib/api";
 import type { Job, Page } from "../../lib/types";
@@ -19,8 +19,12 @@ import { useMe } from "../../lib/query";
 import { RecommendedJobs } from "./RecommendedJobs";
 import { DiscoveryPage } from "../career/DiscoveryPage";
 
+const rehearsal = import.meta.env.VITE_DEMO_MODE === "1";
+
 export function JobsPage() {
   const [search] = useSearchParams();
+  if (!rehearsal && search.get("view") === "recommended")
+    return <Navigate to="/explore/career" replace />;
   if (
     search.get("source") === "internal" ||
     search.get("view") === "recommended" ||
@@ -45,6 +49,7 @@ function InternalJobsPage() {
     level: search.get("level") || "",
     company_id: search.get("company_id") || "",
   };
+  const hasFilters = Object.values(filters).some(Boolean);
   const [draft, setDraft] = useState(filters.q);
   const editingDraft = useRef(false);
   useEffect(() => {
@@ -58,9 +63,18 @@ function InternalJobsPage() {
   const jobs = useQuery({
     queryKey: ["jobs", "search", filters, offset],
     queryFn: ({ signal }) =>
-      api<Page<Job>>("/jobs" + params({ ...filters, offset, limit: 12 }), {
-        signal,
-      }),
+      api<Page<Job>>(
+        "/jobs" +
+          params({
+            ...filters,
+            offset,
+            limit: 12,
+            ...(!rehearsal && { exclude_demo: 1 }),
+          }),
+        {
+          signal,
+        },
+      ),
     enabled: !recommended,
   });
   const update = (name: string, value: string) => {
@@ -68,24 +82,16 @@ function InternalJobsPage() {
     // Start from the current URL so a cleared filter cannot reappear from a stale render.
     const next = new URLSearchParams(window.location.search);
     value ? next.set(name, value) : next.delete(name);
+    if (!recommended) next.set("source", "internal");
     next.delete("offset");
     setSearch(next);
   };
   return (
     <>
-      <Heading eyebrow="ỨNG TUYỂN & GIỚI THIỆU" title="Việc làm trong hệ thống">
-        Chọn vị trí, gửi hồ sơ và theo dõi phản hồi từ đơn vị tuyển dụng.
+      <Heading title="Việc đang tuyển">
+        <Link to="/jobs">Xem thêm tin tham khảo</Link>
       </Heading>
-      <div className="notice">
-        <p>
-          Không gian minh họa quy trình ứng tuyển và giới thiệu với các tin do
-          hệ thống quản lý.
-        </p>
-        <Link to="/explore/career">Gợi ý theo hồ sơ</Link>
-        {" · "}
-        <Link to="/market">Thị trường & kỹ năng</Link>
-      </div>
-      {candidate && (
+      {rehearsal && candidate && (
         <nav className="job-view-options" aria-label="Chọn danh sách việc làm">
           <Link
             className={`button ${recommended ? "secondary" : "primary"}`}
@@ -185,11 +191,15 @@ function InternalJobsPage() {
               disabled={companies.isPending || companies.isError}
             >
               <option value="">Tất cả doanh nghiệp</option>
-              {companies.data?.items.map((company) => (
-                <option key={company.id} value={company.id}>
-                  {company.name}
-                </option>
-              ))}
+              {companies.data?.items
+                .filter(
+                  (company) => rehearsal || !company.id.startsWith("demo_"),
+                )
+                .map((company) => (
+                  <option key={company.id} value={company.id}>
+                    {company.name}
+                  </option>
+                ))}
             </select>
           </Field>
           {companies.isError && (
@@ -276,11 +286,22 @@ function InternalJobsPage() {
               />
             </>
           ) : (
-            <Empty title="Chưa tìm thấy công việc phù hợp">
-              <p>Thử từ khóa khác hoặc bớt điều kiện lọc.</p>
-              <button className="button secondary" onClick={resetSearch}>
-                Xóa điều kiện tìm kiếm
-              </button>
+            <Empty
+              title={
+                hasFilters
+                  ? "Chưa tìm thấy công việc phù hợp"
+                  : "Chưa có tin đang tuyển"
+              }
+            >
+              {hasFilters ? (
+                <button className="button secondary" onClick={resetSearch}>
+                  Xóa điều kiện tìm kiếm
+                </button>
+              ) : (
+                <Link className="button secondary" to="/jobs">
+                  Xem tin tham khảo
+                </Link>
+              )}
             </Empty>
           )}
         </section>

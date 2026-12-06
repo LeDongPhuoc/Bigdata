@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useParams } from "react-router-dom";
 import {
   ArrowLeft,
   ArrowRight,
@@ -21,6 +21,7 @@ export function JobDetailPage() {
   const { jobId = "" } = useParams(),
     user = useMe().data!,
     job = useJob(jobId);
+  const from = useLocation().state?.fromJobs;
   const company = useQuery({
     queryKey: ["companies", "detail", job.data?.company_id],
     queryFn: ({ signal }) =>
@@ -56,7 +57,14 @@ export function JobDetailPage() {
     match = matching.data?.items[0];
   return (
     <>
-      <Link className="back-link" to="/jobs?source=internal">
+      <Link
+        className="back-link"
+        to={
+          typeof from === "string" && /^\/jobs\?/.test(from)
+            ? from
+            : "/jobs?source=internal"
+        }
+      >
         <ArrowLeft size={16} />
         Danh sách việc làm
       </Link>
@@ -159,7 +167,7 @@ export function JobDetailPage() {
           {!data.source &&
             data.status === "open" &&
             user.roles.includes("candidate") && (
-              <ApplyToInternalJob jobId={data.id} />
+              <ApplyToInternalJob key={data.id} jobId={data.id} />
             )}
           <section className="panel referral-callout">
             <Network size={29} />

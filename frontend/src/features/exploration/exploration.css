@@ -1,98 +1,6 @@
 .exploration {
   --explore-ink: #173e35;
 }
-.raw-context {
-  display: flex;
-  gap: 16px;
-  padding: 24px;
-}
-.raw-context svg {
-  flex-shrink: 0;
-}
-.raw-context p {
-  margin-top: 10px;
-  font-size: 13px;
-}
-.raw-context code {
-  overflow-wrap: anywhere;
-  font-size: 11px;
-}
-.raw-quality {
-  padding: 25px;
-  margin: 25px 0;
-}
-.raw-quality ul {
-  margin: 16px 0;
-  padding-left: 22px;
-}
-.raw-quality li {
-  margin: 8px 0;
-}
-.raw-quality p {
-  margin: 14px 0;
-  font-size: 13px;
-}
-.raw-table-wrap {
-  overflow-x: auto;
-  margin-top: 22px;
-}
-.raw-table {
-  border-collapse: collapse;
-  width: 100%;
-  min-width: 500px;
-  font-size: 12px;
-}
-.raw-table caption {
-  text-align: left;
-  font-weight: 600;
-  margin-bottom: 10px;
-}
-.raw-table th,
-.raw-table td {
-  padding: 10px;
-  text-align: left;
-  border-bottom: 1px solid var(--line);
-}
-.raw-filters {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  padding: 22px;
-  margin: 18px 0;
-}
-.raw-unique {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-}
-.raw-title-link {
-  text-align: left;
-  color: var(--brand);
-  font: inherit;
-  font-weight: 600;
-}
-.raw-warning {
-  color: #765415;
-}
-.raw-original {
-  padding: 25px;
-  margin-top: 24px;
-}
-.raw-original summary {
-  cursor: pointer;
-  font-weight: 600;
-}
-.raw-original dl > div {
-  padding-top: 16px;
-  margin-top: 16px;
-  border-top: 1px solid var(--line);
-}
-.raw-original dd {
-  margin: 10px 0 0;
-  overflow-wrap: anywhere;
-  font-size: 13px;
-}
 .explore-title {
   display: flex;
   justify-content: space-between;
@@ -298,20 +206,6 @@
   margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-}
-.explore-next {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  justify-content: space-between;
-  margin-top: 28px;
-  padding: 25px;
-}
-.explore-next p {
-  margin-top: 7px;
-  font-size: 13px;
-  max-width: 650px;
-  color: var(--muted);
 }
 .explore-pagination {
   align-items: center;
@@ -570,9 +464,6 @@
   }
 }
 @media (max-width: 760px) {
-  .raw-filters {
-    grid-template-columns: 1fr;
-  }
   .exploration .job-grid {
     grid-template-columns: 1fr;
   }
@@ -610,10 +501,6 @@
   }
   .explore-metrics .panel {
     padding: 16px;
-  }
-  .explore-next {
-    align-items: flex-start;
-    flex-direction: column;
   }
   .explore-gap {
     grid-template-columns: 1fr;

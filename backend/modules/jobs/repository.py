@@ -34,10 +34,12 @@ class JobRepository(Repository):
         )
 
     def browse(
-        self, offset, limit, company_id=None, *, q="", location="", work_mode=None, level=None
+        self, offset, limit, company_id=None, *, q="", location="", work_mode=None,
+        level=None, exclude_demo=False
     ):
         return self.query(
             "FOR j IN jobs FILTER j.status == 'open' "
+            "AND (NOT @exclude_demo OR NOT STARTS_WITH(j._key, 'demo_')) "
             "AND (@mode == null OR j.work_mode == @mode) "
             "AND (@level == null OR j.level == @level) "
             "AND (@location == '' OR CONTAINS(LOWER(j.location), @location)) "
@@ -51,6 +53,7 @@ class JobRepository(Repository):
             "AND CONTAINS(LOWER(skill.name), @q) LIMIT 1 RETURN 1)) > 0) "
             "SORT j.published_at DESC,j._key ASC LIMIT @offset,@count RETURN j",
             company=company_id,
+            exclude_demo=exclude_demo,
             q=q,
             location=location,
             mode=work_mode,

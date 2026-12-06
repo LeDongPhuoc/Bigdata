@@ -11,14 +11,11 @@ import { useEffect, useRef, useState } from "react";
 import {
   Bell,
   BriefcaseBusiness,
-  ChevronRight,
   LayoutDashboard,
   LogOut,
   Menu,
   Network,
   Send,
-  ShieldCheck,
-  Compass,
   Bookmark,
   FileText,
   UserRound,
@@ -31,15 +28,14 @@ import { initials } from "../lib/format";
 import { ErrorState, Loading } from "./ui";
 
 const navigation = [
-  { to: "/", label: "Tổng quan", icon: LayoutDashboard, end: true },
+  { to: "/", label: "Trang chủ", icon: LayoutDashboard, end: true },
   { to: "/jobs", label: "Tìm việc làm", icon: BriefcaseBusiness },
   { to: "/saved", label: "Việc đã lưu", icon: Bookmark },
   { to: "/cv", label: "CV của tôi", icon: FileText },
-  { to: "/market", label: "Thị trường & kỹ năng", icon: Compass },
   { to: "/applications", label: "Đơn ứng tuyển", icon: Send },
   { to: "/recruitment", label: "Tiếp nhận ứng viên", icon: BriefcaseBusiness },
-  { to: "/network", label: "Mạng lưới", icon: Network },
-  { to: "/referrals", label: "Yêu cầu giới thiệu", icon: Send },
+  { to: "/network", label: "Kết nối", icon: Network },
+  { to: "/referrals", label: "Giới thiệu", icon: Send },
   { to: "/profile", label: "Hồ sơ của tôi", icon: UserRound },
 ];
 export function Shell() {
@@ -168,7 +164,6 @@ export function Shell() {
         >
           <X />
         </button>
-        <p className="nav-label">KHÔNG GIAN CỦA BẠN</p>
         <nav>
           {navigation
             .filter(
@@ -190,18 +185,6 @@ export function Shell() {
               </NavLink>
             ))}
         </nav>
-        <Link
-          to="/profile/privacy"
-          className="sidebar-tip"
-          onClick={() => setMenu(false)}
-        >
-          <ShieldCheck size={23} />
-          <strong>Kết nối theo cách của bạn</strong>
-          <p>Chọn thông tin bạn muốn chia sẻ.</p>
-          <span>
-            Quản lý quyền riêng tư <ChevronRight size={15} />
-          </span>
-        </Link>
         <div className="sidebar-footer">
           <Link to="/profile" className="user-link">
             <span className="avatar">{initials(user.display_name)}</span>
@@ -241,7 +224,6 @@ export function Shell() {
               <Menu size={22} />
             </button>
             <span className="workspace-name">
-              Mạng lưới nghề nghiệp <span>/</span>{" "}
               <strong>
                 {navigation.find((item) =>
                   item.to === "/"
@@ -252,11 +234,6 @@ export function Shell() {
             </span>
           </div>
           <div className="topbar-end">
-            <span className="live-indicator">
-              {import.meta.env.VITE_DEMO_MODE === "1"
-                ? "Không gian diễn tập"
-                : "Không gian cá nhân"}
-            </span>
             <Link
               to="/notifications"
               className="icon-button"
@@ -277,8 +254,8 @@ export function Shell() {
           <Outlet />
         </main>
         <footer className="page-footer">
-          <span>nối. — Cơ hội từ những kết nối</span>
-          <Link to="/data-process">Nguồn & phương pháp</Link>
+          <Link to="/market">Kỹ năng theo ngành</Link>
+          <Link to="/data-process">Nguồn dữ liệu</Link>
           <Link to="/profile/privacy">Quyền riêng tư</Link>
         </footer>
       </div>

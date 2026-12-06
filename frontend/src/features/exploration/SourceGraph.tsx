@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { Background, Controls, ReactFlow, type Node } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
+import "./exploration.css";
 import { api } from "../../lib/api";
 import { ErrorState, Loading } from "../../components/ui";
 

@@ -19,8 +19,6 @@ export function errorMessage(error: unknown): string {
     duplicate_email: "Email đã được đăng ký. Hãy đăng nhập bằng tài khoản này.",
     refresh_reuse: "Phiên đăng nhập đã hết hiệu lực. Vui lòng đăng nhập lại.",
     idempotency_conflict: "Nội dung đã thay đổi. Vui lòng tạo yêu cầu mới.",
-    raw_dataset_unavailable:
-      "Chưa đọc được CSV VietJobs. Kiểm tra file nguồn và cấu hình đường dẫn raw trên máy chủ.",
     tinix_unavailable:
       "Chưa đọc được dữ liệu tuyển dụng đã chuẩn hóa. Kiểm tra kết nối và trạng thái xác nhận nguồn trên máy chủ.",
     tinix_version_changed:

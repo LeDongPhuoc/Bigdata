@@ -24,7 +24,6 @@ from backend.modules.companies.api import router as companies_router
 from backend.modules.connections.api import router as connections_router
 from backend.modules.exploration.api import router as exploration_router
 from backend.modules.exploration.career_api import router as career_router
-from backend.modules.exploration.raw_api import router as raw_exploration_router
 from backend.modules.exploration.tinix_api import router as tinix_router
 from backend.modules.graph.api import router as graph_router
 from backend.modules.jobs.api import router as jobs_router
@@ -189,7 +188,6 @@ def create_app(config=None, *, db=None):
         admin_router,
         audit_router,
         exploration_router,
-        raw_exploration_router,
         tinix_router,
         career_router,
         workspace_router,

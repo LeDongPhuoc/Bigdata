@@ -56,8 +56,7 @@ export function ProfilePage() {
   return (
     <>
       <Heading
-        eyebrow="HỒ SƠ CÁ NHÂN"
-        title="Để cơ hội tìm thấy bạn"
+        title="Hồ sơ của tôi"
         action={
           <Link className="button secondary" to="/profile/privacy">
             <ShieldCheck size={17} />
@@ -105,7 +104,14 @@ function ProfileEditor({ user }: { user: User }) {
       setRevision(next.revision);
       form.reset(values(next));
       queryClient.setQueryData(["me"], next);
-      await invalidate("profile", "matching", "paths", "jobs", "publicProfile");
+      await invalidate(
+        "profile",
+        "matching",
+        "paths",
+        "jobs",
+        "publicProfile",
+        "careerMatches",
+      );
     },
   });
   const reload = useMutation({
@@ -383,14 +389,16 @@ function SkillsEditor({ candidate }: { candidate: boolean }) {
       {candidate && (
         <div>
           <Link className="text-link" to="/explore/career">
-            Việc phù hợp với hồ sơ
+            Xem gợi ý theo kỹ năng trong hồ sơ
           </Link>
-          <p>
-            <Link to="/jobs?view=recommended">
-              Gợi ý trong danh mục ứng tuyển
-            </Link>
-            <small> · Vị trí có thể gửi đơn</small>
-          </p>
+          {import.meta.env.VITE_DEMO_MODE === "1" && (
+            <p>
+              <Link to="/jobs?view=recommended">
+                Gợi ý trong danh mục ứng tuyển
+              </Link>
+              <small> · Vị trí có thể gửi đơn</small>
+            </p>
+          )}
         </div>
       )}
       {own.isPending ? (

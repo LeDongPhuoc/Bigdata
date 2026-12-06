@@ -1,6 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent,
+  type RefObject,
+} from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { api } from "../../lib/api";
 import { useMe } from "../../lib/query";
 import { Heading, ErrorState, Loading, Empty } from "../../components/ui";
@@ -23,13 +29,48 @@ export function ResumePage() {
   const resumes = useResumes(),
     [search, setSearch] = useSearchParams(),
     me = useMe().data!;
-  const selected = resumes.data?.items.find((r) => r.id === search.get("id"));
+  const { state } = useLocation();
+  const [justSaved, setJustSaved] = useState("");
+  const nextStep = useRef<HTMLDivElement>(null);
+  const dirtyDraft = useRef(false);
+  const confirmLeavingDraft = () =>
+    !dirtyDraft.current ||
+    window.confirm(
+      "CV có thay đổi chưa lưu. Bạn muốn rời đi và bỏ các thay đổi này?",
+    );
+  const guardDraftLink = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (
+      event.button === 0 &&
+      !event.metaKey &&
+      !event.ctrlKey &&
+      !event.shiftKey &&
+      !event.altKey &&
+      !confirmLeavingDraft()
+    ) {
+      event.preventDefault();
+    }
+  };
+  const id = search.get("id");
+  const job = search.get("job");
+  const version = search.get("version");
+  const applicationJob = search.get("applicationJob");
+  const changeResume = (value: string) => {
+    const next = new URLSearchParams(search);
+    next.set("id", value || "new");
+    setSearch(next, { state });
+  };
+  const selected = id
+    ? resumes.data?.items.find((r) => r.id === id)
+    : resumes.data?.items[0];
+  useEffect(() => {
+    if (justSaved && justSaved === selected?.id) nextStep.current?.focus();
+  }, [justSaved, selected?.id]);
   if (resumes.isPending) return <Loading />;
   if (resumes.isError) return <ErrorState error={resumes.error} />;
-  if (search.get("id") && !selected)
+  if (id && id !== "new" && !selected)
     return (
       <Empty title="Bản CV không còn khả dụng">
-        <Link to="/cv">Về danh sách CV</Link>
+        <Link to="/cv">Về CV của tôi</Link>
       </Empty>
     );
   const blank: Resume = {
@@ -48,8 +89,9 @@ export function ResumePage() {
   };
   return (
     <div className="career-workspace">
-      <Heading eyebrow="HỒ SƠ ỨNG TUYỂN" title="CV của bạn">
-        Soạn nội dung theo chuyên môn, lưu bản riêng và xuất PDF khi cần.
+      <Heading title="CV của tôi">
+        Soạn CV riêng cho từng vị trí. Bạn có thể xuất PDF, đính kèm khi ứng
+        tuyển hoặc dùng kỹ năng trong CV để xem gợi ý việc làm.
       </Heading>
       <div className="workspace-actions no-print">
         <label>
@@ -57,9 +99,11 @@ export function ResumePage() {
           <select
             aria-label="Chọn bản CV"
             value={selected?.id || ""}
-            onChange={(e) =>
-              setSearch(e.target.value ? { id: e.target.value } : {})
-            }
+            onChange={(e) => {
+              if (!confirmLeavingDraft()) return;
+              setJustSaved("");
+              changeResume(e.target.value);
+            }}
           >
             <option value="">Tạo CV mới</option>
             {resumes.data.items.map((r) => (
@@ -73,27 +117,85 @@ export function ResumePage() {
           Tối đa 5 bản CV. Chỉ bạn có quyền đọc và chỉnh sửa.
         </span>
       </div>
-      {search.has("job") && (
-        <p className="notice no-print">
-          Bạn đang chuẩn bị hồ sơ cho một vị trí đã chọn.{" "}
-          <Link to={`/opportunities/${search.get("job")}`}>
-            Xem lại yêu cầu công việc
-          </Link>
+      {justSaved && justSaved === selected?.id && (
+        <p className="notice no-print" role="status">
+          Đã lưu CV “{selected.name}”.
         </p>
+      )}
+      {(applicationJob || job) && (
+        <div
+          ref={nextStep}
+          tabIndex={-1}
+          className="notice no-print workspace-links"
+        >
+          {applicationJob ? (
+            <Link
+              to={{
+                pathname: "/jobs/" + encodeURIComponent(applicationJob),
+                search: selected
+                  ? new URLSearchParams({ resume: selected.id }).toString()
+                  : "",
+                hash: "#apply",
+              }}
+              state={state}
+              onClick={guardDraftLink}
+            >
+              Quay lại ứng tuyển
+            </Link>
+          ) : (
+            <Link
+              to={{
+                pathname: "/opportunities/" + encodeURIComponent(job!),
+                search: version
+                  ? new URLSearchParams({ version }).toString()
+                  : "",
+              }}
+              state={state}
+              onClick={guardDraftLink}
+            >
+              Xem lại yêu cầu công việc
+            </Link>
+          )}
+          {job && (
+            <Link to="/saved" onClick={guardDraftLink}>
+              Về việc đã lưu
+            </Link>
+          )}
+          <Link
+            to={
+              selected
+                ? "/cv?" + new URLSearchParams({ id: selected.id })
+                : "/cv"
+            }
+            onClick={(event) => {
+              guardDraftLink(event);
+              if (!event.defaultPrevented) setJustSaved("");
+            }}
+          >
+            Về CV của tôi
+          </Link>
+        </div>
       )}
       <ResumeEditor
         key={selected ? selected.id + selected.revision : "new"}
         initial={selected || blank}
-        onSaved={(r) => setSearch({ id: r.id })}
+        dirtyDraft={dirtyDraft}
+        onSaved={(r) => {
+          dirtyDraft.current = false;
+          setJustSaved(r.id);
+          changeResume(r.id);
+        }}
       />
     </div>
   );
 }
 function ResumeEditor({
   initial,
+  dirtyDraft,
   onSaved,
 }: {
   initial: Resume;
+  dirtyDraft: RefObject<boolean>;
   onSaved: (r: Resume) => void;
 }) {
   const mounted = useRef(true);
@@ -109,6 +211,12 @@ function ResumeEditor({
   const hasUnsavedChanges =
     JSON.stringify({ ...draft, skills: skillEntries(skillText) }) !==
     JSON.stringify(initial);
+  useEffect(() => {
+    dirtyDraft.current = hasUnsavedChanges;
+    return () => {
+      dirtyDraft.current = false;
+    };
+  }, [dirtyDraft, hasUnsavedChanges]);
   const change = (key: keyof Resume, value: string) =>
     setDraft((old) => ({ ...old, [key]: value }));
   const save = useMutation({
@@ -303,11 +411,7 @@ function ResumeEditor({
             placeholder="Kế toán thuế; Excel; giao tiếp…"
           />
         </label>
-        <small>
-          Nhập từng kỹ năng, cách nhau bằng dấu ; hoặc dấu phẩy. Ví dụ: C++; C#;
-          Python; Java hoặc Excel; MISA. Tránh nhập cả câu giới thiệu vào ô này.
-          Nội dung trong phần giới thiệu không tự chuyển thành kỹ năng.
-        </small>
+        <small>Tách các kỹ năng bằng dấu phẩy hoặc chấm phẩy.</small>
         {sections("experience", "Kinh nghiệm", 20)}
         {sections("education", "Học vấn", 10)}
         <div className="workspace-actions">
@@ -350,13 +454,11 @@ function ResumeEditor({
         {initial.id && hasUnsavedChanges && (
           <p role="status">Lưu thay đổi CV trước khi tìm việc theo bản này.</p>
         )}
-        {save.isSuccess && <p role="status">Đã lưu CV.</p>}
         {(save.isError || remove.isError) && (
           <ErrorState error={save.error || remove.error} />
         )}
         <p className="source-footnote">
-          Chọn “Lưu dưới dạng PDF” trong cửa sổ in. Nội dung xuất là bản xem
-          trước hiện tại; hãy lưu CV để dùng lại trong hệ thống.
+          Để tải CV, chọn “Lưu dưới dạng PDF” trong cửa sổ in.
         </p>
       </form>
       <ResumePreview

@@ -129,8 +129,7 @@ export function SkillGraph({
         </span>
       </div>
       <p className="muted">
-        Quan hệ từ yêu cầu kỹ năng trong catalog; chưa phải graph VietJobs sau
-        Spark.{" "}
+        Quan hệ từ yêu cầu kỹ năng trong catalog.{" "}
         {graph.truncated
           ? "Đã giới hạn 10 kỹ năng và 5 việc liên quan."
           : "Hiển thị các việc liên quan có kỹ năng chung."}

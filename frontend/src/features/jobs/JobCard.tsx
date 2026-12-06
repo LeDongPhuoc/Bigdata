@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowUpRight, Building2, MapPin, Wallet } from "lucide-react";
 import type { Company, JobPreview, MatchResult } from "../../lib/types";
 import { levels, money, workModes } from "../../lib/format";
@@ -13,6 +13,9 @@ export function JobCard({
   company?: Company;
   matching?: MatchResult;
 }) {
+  const { pathname, search } = useLocation();
+  const state =
+    pathname === "/jobs" ? { fromJobs: pathname + search } : undefined;
   return (
     <article className="job-card">
       <div className="job-card-top">
@@ -22,11 +25,14 @@ export function JobCard({
         <div>
           <p className="company-name">{company?.name || "Doanh nghiệp"}</p>
           <h3>
-            <Link to={`/jobs/${job.id}`}>{job.title}</Link>
+            <Link to={`/jobs/${job.id}`} state={state}>
+              {job.title}
+            </Link>
           </h3>
         </div>
         <Link
           to={`/jobs/${job.id}`}
+          state={state}
           className="icon-button job-open"
           aria-label={`Xem ${job.title}`}
         >

@@ -30,8 +30,8 @@ class Workspace:
     def __init__(self, db, request_id):
         self.db, self.request_id = db, request_id
 
-    def list(self, actor, collection, offset, limit):
-        return repo(self.db, collection).listing({"user_id": actor["_id"]}, offset, limit)
+    def list(self, actor, collection, offset, limit, **filters):
+        return repo(self.db, collection).listing({**filters, "user_id": actor["_id"]}, offset, limit)
 
     def resume(self, actor, data, key=None, supplied=None):
         with transaction(self.db) as tx:

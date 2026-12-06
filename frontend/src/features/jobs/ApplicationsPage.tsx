@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import type { components } from "../../lib/api.generated";
 import type { Page, Job } from "../../lib/types";
 import { api } from "../../lib/api";
@@ -27,9 +27,16 @@ const states = applicationStates;
 
 export function ApplyToInternalJob({ jobId }: { jobId: string }) {
   const [consent, setConsent] = useState(false);
-  const [resumeId, setResumeId] = useState("");
+  const [search, setSearch] = useSearchParams();
+  const resumeId = search.get("resume") || "";
+  const { hash, state } = useLocation();
+  useEffect(() => {
+    if (hash === "#apply") document.getElementById("apply")?.scrollIntoView();
+  }, [hash]);
   const resumes = useResumes();
   const cache = useQueryClient();
+  const resumeUnavailable =
+    !!resumeId && !resumes.data?.items.some((r) => r.id === resumeId);
   const existing = useQuery({
     queryKey: ["applications", "job", jobId],
     queryFn: ({ signal }) =>
@@ -46,7 +53,7 @@ export function ApplyToInternalJob({ jobId }: { jobId: string }) {
     onSuccess: () => cache.invalidateQueries({ queryKey: ["applications"] }),
   });
   return (
-    <section className="panel" aria-label="Ứng tuyển tin nội bộ">
+    <section id="apply" className="panel" aria-label="Ứng tuyển tin nội bộ">
       <h2>Ứng tuyển vị trí này</h2>
       <p>Chọn một bản CV đã lưu để gửi cùng đơn ứng tuyển.</p>
       {existing.isPending ? (
@@ -71,7 +78,7 @@ export function ApplyToInternalJob({ jobId }: { jobId: string }) {
         <form
           onSubmit={(event) => {
             event.preventDefault();
-            if (consent) submit.mutate();
+            if (consent && !resumeUnavailable) submit.mutate();
           }}
         >
           <label>
@@ -79,9 +86,19 @@ export function ApplyToInternalJob({ jobId }: { jobId: string }) {
             <select
               aria-label="CV đính kèm"
               value={resumeId}
-              onChange={(e) => setResumeId(e.target.value)}
+              onChange={(e) => {
+                const next = new URLSearchParams(search);
+                if (e.target.value) next.set("resume", e.target.value);
+                else next.delete("resume");
+                setSearch(next, { replace: true, state });
+              }}
             >
               <option value="">Gửi đơn không đính kèm CV</option>
+              {resumeUnavailable && (
+                <option value={resumeId} disabled>
+                  CV đã chọn không còn khả dụng
+                </option>
+              )}
               {resumes.data?.items.map((resume) => (
                 <option key={resume.id} value={resume.id}>
                   {resume.name}
@@ -89,12 +106,22 @@ export function ApplyToInternalJob({ jobId }: { jobId: string }) {
               ))}
             </select>
           </label>
-          <Link className="text-link" to="/cv">
+          <Link
+            className="text-link"
+            state={state}
+            to={{
+              pathname: "/cv",
+              search: new URLSearchParams({
+                applicationJob: jobId,
+                ...(resumeId && !resumeUnavailable ? { id: resumeId } : {}),
+              }).toString(),
+            }}
+          >
             Soạn hoặc cập nhật CV
           </Link>
           <p className="muted">
             CV đã chọn sẽ được chia sẻ cùng đơn. Sửa CV sau khi gửi không đổi
-            bản đã nộp; rút đơn để dừng chia sẻ.
+            bản đã nộp. Bạn có thể dừng chia sẻ trong chi tiết đơn.
           </p>
           {resumes.isError && (
             <ErrorState
@@ -114,16 +141,25 @@ export function ApplyToInternalJob({ jobId }: { jobId: string }) {
           <button
             className="button primary full"
             type="submit"
-            disabled={!consent || submit.isPending}
+            disabled={!consent || resumeUnavailable || submit.isPending}
           >
             {submit.isPending ? "Đang gửi…" : "Gửi đơn ứng tuyển"}
           </button>
         </form>
       )}
       {submit.isError && <ErrorState error={submit.error} />}
-      <Link className="text-link" to="/applications">
-        Theo dõi đơn ứng tuyển của tôi
-      </Link>
+      <div className="workspace-links">
+        {(submit.data || existing.data?.items[0]) && (
+          <Link
+            to={"/applications/" + (submit.data || existing.data!.items[0]).id}
+          >
+            Xem chi tiết đơn
+          </Link>
+        )}
+        <Link className="text-link" to="/applications">
+          Theo dõi đơn ứng tuyển của tôi
+        </Link>
+      </div>
     </section>
   );
 }
@@ -198,7 +234,7 @@ export function ApplicationsPage() {
   });
   return (
     <>
-      <Heading eyebrow="HỒ SƠ ỨNG TUYỂN" title="Đơn ứng tuyển của tôi">
+      <Heading title="Đơn ứng tuyển của tôi">
         Theo dõi hồ sơ đã gửi và tiến độ tuyển chọn.
       </Heading>
       {applications.isPending ? (

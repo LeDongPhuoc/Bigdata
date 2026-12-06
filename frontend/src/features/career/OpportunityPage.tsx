@@ -1,17 +1,33 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { lazy, Suspense, useState } from "react";
+import {
+  Link,
+  useLocation,
+  useParams,
+  useSearchParams,
+} from "react-router-dom";
 import { Bookmark, FileText, MapPin, Building2 } from "lucide-react";
-import { api } from "../../lib/api";
+import { api, params } from "../../lib/api";
+import { privateQuery } from "../../lib/query";
 import { Empty, ErrorState, Loading } from "../../components/ui";
 import { OpportunityCard } from "./OpportunityCard";
-import { useSource, type Opportunity, type Saved } from "./data";
+import { useSource, type Listing, type Opportunity, type Saved } from "./data";
 import "./career.css";
+
+const SourceGraph = lazy(() =>
+  import("../exploration/SourceGraph").then((module) => ({
+    default: module.SourceGraph,
+  })),
+);
 
 export function OpportunityPage() {
   const { jobId } = useParams(),
     meta = useSource(),
     cache = useQueryClient();
   const [search] = useSearchParams();
+  const [graphJobId, setGraphJobId] = useState<string>();
+  const { state } = useLocation();
+  const from = state?.fromJobs;
   const version = search.get("version") || meta.data?.version;
   const detail = useQuery({
     queryKey: ["opportunity", version, jobId],
@@ -31,13 +47,29 @@ export function OpportunityPage() {
         { signal },
       ),
   });
+  const savedKey = ["workspace", "saved", "job", jobId, version];
+  const saved = useQuery({
+    ...privateQuery,
+    queryKey: savedKey,
+    enabled: !!detail.data && !!jobId && !!version,
+    queryFn: ({ signal }) =>
+      api<Listing<Saved>>(
+        "/workspace/saved" + params({ job_id: jobId, version, limit: 1 }),
+        { signal },
+      ),
+  });
+  const savedItem = saved.data?.items[0];
   const save = useMutation({
     mutationFn: () =>
       api<Saved>("/workspace/saved", {
         method: "POST",
         body: { job_id: jobId, version },
       }),
-    onSuccess: () => {
+    onSuccess: (item) => {
+      cache.setQueryData<Listing<Saved>>(savedKey, {
+        items: [item],
+        has_more: false,
+      });
       void cache.invalidateQueries({ queryKey: ["workspace", "saved"] });
     },
   });
@@ -51,7 +83,14 @@ export function OpportunityPage() {
   );
   return (
     <div className="career-workspace">
-      <Link className="text-link" to="/jobs">
+      <Link
+        className="text-link"
+        to={
+          typeof from === "string" && /^\/jobs(?:\?|$)/.test(from)
+            ? from
+            : "/jobs"
+        }
+      >
         ← Tìm việc làm
       </Link>
       <section className="panel opportunity-heading">
@@ -67,22 +106,32 @@ export function OpportunityPage() {
         <div className="workspace-actions">
           <button
             className="button primary"
-            disabled={save.isPending}
+            disabled={save.isPending || saved.isPending || !!savedItem}
             onClick={() => save.mutate()}
           >
             <Bookmark size={17} />
-            {save.isSuccess ? "Đã lưu công việc" : "Lưu công việc"}
+            {savedItem ? "Đã lưu công việc" : "Lưu công việc"}
           </button>
-          <Link className="button secondary" to={`/cv?job=${jobId}`}>
+          <Link
+            className="button secondary"
+            to={{
+              pathname: "/cv",
+              search: new URLSearchParams({
+                job: jobId!,
+                version: version!,
+                ...(savedItem?.resume_id ? { id: savedItem.resume_id } : {}),
+              }).toString(),
+            }}
+            state={state}
+          >
             <FileText size={17} />
             Chuẩn bị CV
           </Link>
-          {save.isSuccess && <Link to="/saved">Xem việc đã lưu</Link>}
+          {savedItem && <Link to="/saved">Xem việc đã lưu</Link>}
         </div>
         {save.isError && <ErrorState error={save.error} />}
         <p className="source-footnote">
-          Tin tuyển dụng lịch sử, chưa xác nhận còn tuyển. Bạn có thể lưu và
-          chuẩn bị hồ sơ; hệ thống không gửi CV đến công ty từ tin này.
+          Tin tham khảo từ Tinix, chưa xác nhận còn tuyển.
         </p>
       </section>
       <div className="opportunity-detail-grid">
@@ -124,21 +173,34 @@ export function OpportunityPage() {
                   </span>
                 ))
               ) : (
-                <p>Chưa có kỹ năng được nhận diện.</p>
+                <p>Tin này chưa có thông tin kỹ năng.</p>
               )}
             </div>
-            <Link
-              className="text-link"
-              to={`/explore/relationships?job=${jobId}`}
-            >
-              Khám phá quan hệ kỹ năng
-            </Link>
           </section>
         </aside>
       </div>
       <div className="section-heading">
         <h2>Công việc có kỹ năng tương đồng</h2>
+        {jobId && version && skills.length > 0 && (
+          <button
+            type="button"
+            className="button secondary"
+            aria-expanded={graphJobId === jobId}
+            onClick={() =>
+              setGraphJobId(graphJobId === jobId ? undefined : jobId)
+            }
+          >
+            {graphJobId === jobId ? "Ẩn đồ thị kỹ năng" : "Xem đồ thị kỹ năng"}
+          </button>
+        )}
       </div>
+      {jobId && version && graphJobId === jobId && (
+        <div className="panel">
+          <Suspense fallback={<Loading />}>
+            <SourceGraph id={jobId} version={version} />
+          </Suspense>
+        </div>
+      )}
       {related.isPending ? (
         <Loading />
       ) : related.isError ? (

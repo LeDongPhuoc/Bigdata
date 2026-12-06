@@ -23,7 +23,6 @@ import { api } from "../../lib/api";
 import { Badge, Empty, ErrorState, Field, Loading } from "../../components/ui";
 import { money, workModes } from "../../lib/format";
 import { SkillGraph } from "./SkillGraph";
-import { RawDataPage } from "./RawDataPage";
 import { RecruitmentAnalyticsPage } from "./RecruitmentAnalyticsPage";
 import { CareerSuggestions as CareerPage } from "../career/CareerSuggestions";
 import type { Catalog, CatalogJob, Ranking, Similar } from "./types";
@@ -75,12 +74,6 @@ const catalogTabs = [
     to: "/explore/analytics",
     label: "Thống kê catalog",
     icon: BarChart3,
-    end: false,
-  },
-  {
-    to: "/explore/data",
-    label: "Dữ liệu VietJobs",
-    icon: Database,
     end: false,
   },
 ];
@@ -188,15 +181,26 @@ export function ExplorePage() {
     "browse",
     "relationships",
   ].includes(tab);
+  const rehearsal = import.meta.env.VITE_DEMO_MODE === "1";
+  const legacyDataRoute = tab === "data";
+  const redirect =
+    rehearsal || tab === "career"
+      ? null
+      : tab === "browse" || tab === "jobs"
+        ? "/jobs"
+        : "/market";
   const profileDiscovery = tab === "career";
   const [sharedSearch] = useSearchParams();
   const catalog = useQuery({
     queryKey: ["exploration", "catalog"],
     queryFn: ({ signal }) => api<Catalog>("/exploration/catalog", { signal }),
-    enabled: tab !== "data" && !datasetAnalytics && !profileDiscovery,
+    enabled:
+      !redirect && !legacyDataRoute && !datasetAnalytics && !profileDiscovery,
   });
+  if (redirect) return <Navigate to={redirect} replace />;
   if (profileDiscovery) return <CareerPage />;
-  if (!routeTab && !jobId) return <Navigate to="/explore/insights" replace />;
+  if (legacyDataRoute || (!routeTab && !jobId))
+    return <Navigate to="/explore/insights" replace />;
   return (
     <div className="exploration">
       <div className="explore-title">
@@ -231,7 +235,7 @@ export function ExplorePage() {
         className="catalog-navigation"
         open={!datasetAnalytics && !profileDiscovery}
       >
-        <summary>Catalog tham khảo và dữ liệu khảo sát cũ</summary>
+        <summary>Catalog tham khảo</summary>
         <nav className="explore-tabs" aria-label="Catalog tham khảo">
           {catalogTabs.map((t) => (
             <NavLink
@@ -252,16 +256,12 @@ export function ExplorePage() {
           <strong>
             {datasetAnalytics || profileDiscovery
               ? "Dữ liệu tuyển dụng lịch sử, tách biệt dữ liệu minh họa."
-              : tab === "data"
-                ? "Đang kiểm tra CSV VietJobs gốc."
-                : "Đang dùng catalog hiện có, gồm dữ liệu seed."}
+              : "Đang dùng catalog hiện có, gồm dữ liệu seed."}
           </strong>
           <p>
             {datasetAnalytics || profileDiscovery
               ? "Dữ liệu lịch sử tách khỏi seed. Bộ lọc và phân trang được xử lý trên server; không tải toàn bộ dữ liệu về trình duyệt."
-              : tab === "data"
-                ? "Đọc raw bằng Python để khảo sát. Chưa nhập VietJobs vào ArangoDB, chưa xử lý bằng Spark; dữ liệu seed được giữ riêng."
-                : "Tab này dùng catalog tham khảo, chưa phải toàn bộ dữ liệu nguồn đã chuẩn hóa. Mở Phân tích tuyển dụng để xem dữ liệu được xử lý bằng Spark và truy vấn qua ArangoDB."}
+              : "Tab này dùng catalog tham khảo, chưa phải toàn bộ dữ liệu nguồn đã chuẩn hóa. Mở Phân tích tuyển dụng để xem dữ liệu được xử lý bằng Spark và truy vấn qua ArangoDB."}
           </p>
         </div>
         <Link to="/jobs?source=internal" className="text-link">
@@ -280,8 +280,6 @@ export function ExplorePage() {
                 : "analytics"
           }
         />
-      ) : tab === "data" ? (
-        <RawDataPage />
       ) : catalog.isPending ? (
         <Loading label="Đang đọc catalog việc làm…" />
       ) : catalog.isError ? (
@@ -383,16 +381,6 @@ function Overview({ catalog }: { catalog: Catalog }) {
           Các chức năng cũ vẫn có tại không gian cá nhân.
         </Empty>
       )}
-      <div className="explore-next panel">
-        <div>
-          <h2>Sẵn sàng cho bước dữ liệu VietJobs</h2>
-          <p>
-            Giao diện này cho phép kiểm tra luồng sử dụng trước. Ngành nghề,
-            loại hợp đồng và dữ liệu chuẩn hóa sẽ được bổ sung khi nối pipeline.
-          </p>
-        </div>
-        <Badge>Chưa nhập VietJobs</Badge>
-      </div>
     </>
   );
 }
@@ -505,10 +493,7 @@ function SearchJobs({ jobs }: { jobs: CatalogJob[] }) {
           <button className="button secondary full" onClick={reset}>
             Xóa bộ lọc
           </button>
-          <p className="filter-note">
-            Lọc trên catalog đã tải từ API. Ngành nghề sẽ có khi kết nối
-            VietJobs.
-          </p>
+          <p className="filter-note">Lọc trên catalog đã tải.</p>
         </aside>
         <section>
           <div className="results-heading">
@@ -856,8 +841,7 @@ function Recommendations({ jobs }: { jobs: CatalogJob[] }) {
           {policy.data
             ? `Kỹ năng ${policy.data.weights.skills * 100}% · kinh nghiệm ${policy.data.weights.experience * 100}% · địa điểm ${policy.data.weights.location * 100}% · hình thức ${policy.data.weights.work_mode * 100}%.`
             : "Đang tải thông số đối chiếu…"}{" "}
-          Tiêu chí chưa chọn được bỏ khỏi tổng trọng số. Điểm thử nghiệm chưa
-          được hiệu chỉnh bằng đánh giá trên VietJobs.
+          Tiêu chí chưa chọn được bỏ khỏi tổng trọng số.
         </p>
       </form>
       <section>
@@ -1096,12 +1080,12 @@ function Analytics({ jobs }: { jobs: CatalogJob[] }) {
         <Bars
           title="Phân bố địa điểm"
           rows={tally(scope.map((j) => j.location))}
-          note="Địa điểm nguyên văn của catalog hiện có, chưa chuẩn hóa VietJobs."
+          note="Địa điểm theo catalog hiện có."
         />
         <Bars
           title="Hình thức làm việc"
           rows={tally(scope.map((j) => workModes[j.work_mode] || j.work_mode))}
-          note="Hình thức làm việc của tin; chưa phải loại hợp đồng VietJobs."
+          note="Hình thức làm việc theo catalog hiện có."
         />
         <Bars
           title="Yêu cầu kinh nghiệm"

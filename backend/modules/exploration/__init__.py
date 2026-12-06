@@ -1,1 +1,1 @@
-"""Read-only job exploration on the current catalog, before VietJobs ETL."""
+"""Read-only job exploration on the current catalog."""

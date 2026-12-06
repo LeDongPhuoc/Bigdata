@@ -22,6 +22,7 @@ def listing(
     work_mode: Literal["remote", "hybrid", "onsite", "unspecified"] | None = None,
     level: Literal["junior", "mid", "senior", "lead", "unspecified"] | None = None,
     company_id: Key | None = None,
+    exclude_demo: bool = False,
 ):
     service = JobService(*context(request))
     rows = JobRepository(service.db).browse(
@@ -32,6 +33,7 @@ def listing(
         location=location.strip().lower(),
         work_mode=work_mode,
         level=level,
+        exclude_demo=exclude_demo,
     )
     return page(rows, offset, limit, service.view)
 

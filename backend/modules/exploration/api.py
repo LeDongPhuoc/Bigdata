@@ -5,9 +5,9 @@ from pydantic import Field, model_validator
 
 from backend.core.dependencies import Actor
 from backend.core.schemas import Key, Schema
-from backend.modules.exploration.raw_schemas import ExplorationPolicy
 from backend.modules.exploration.schemas import (
     ExplorationCatalog,
+    ExplorationPolicy,
     ExplorationRanking,
     ExplorationSimilar,
 )
